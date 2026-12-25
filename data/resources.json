@@ -1,1 +1,10 @@
-
+{
+  "announcements": [
+    {
+      "title": "Welcome to JKSSB MTS Free Study Hub",
+      "message": "New PDFs appear automatically after they are uploaded to GitHub.",
+      "date": "2026"
+    }
+  ],
+  "subjects": []
+}
