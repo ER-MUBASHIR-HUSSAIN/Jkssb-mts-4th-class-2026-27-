@@ -5,21 +5,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#ffff00">
-<meta name="description" content="JKSSB MTS 4th Class 2026-27 Study Material and Previous Year Question Papers.">
+<meta name="description" content="JKSSB MTS 4th Class 2026-27 study material and previous year question papers.">
 <title>JKSSB MTS 4TH CLASS 2026-27</title>
 
 <style>
-:root {
-  --magenta:#ff00ff;
-  --lime:#00ff00;
-  --yellow:#ffff00;
-  --blue:#0000ff;
-  --coral:#ff6b6b;
-  --teal:#4ecdc4;
-  --black:#000;
+:root{
+  --magenta:#FF00FF;
+  --lime:#00FF00;
+  --yellow:#FFFF00;
+  --blue:#0000FF;
+  --coral:#FF6B6B;
+  --teal:#4ECDC4;
+  --black:#000000;
 }
+
 *{box-sizing:border-box}
+
 html{scroll-behavior:smooth}
+
 body{
   margin:0;
   background:var(--yellow);
@@ -27,30 +30,41 @@ body{
   font-family:Impact,"Arial Black",sans-serif;
   overflow-x:hidden;
 }
+
 button,input{font:inherit}
+
 a{color:inherit}
-button:focus-visible,a:focus-visible,input:focus-visible{
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible{
   outline:4px solid var(--blue);
   outline-offset:4px;
 }
+
 .video-bg{
   position:fixed;
   inset:0;
-  z-index:-3;
   width:100%;
   height:100%;
   object-fit:cover;
+  z-index:-3;
 }
+
 .video-shade{
   position:fixed;
   inset:0;
   z-index:-2;
-  background:rgba(255,255,0,.77);
+  background:rgba(255,255,0,.78);
 }
+
 .page{
   width:min(1100px,94%);
   margin:auto;
 }
+
+/* HEADER */
+
 .topbar{
   display:flex;
   align-items:center;
@@ -59,69 +73,99 @@ button:focus-visible,a:focus-visible,input:focus-visible{
   flex-wrap:wrap;
   padding:15px 0;
 }
+
 .brand{
   display:flex;
   align-items:center;
   gap:12px;
 }
+
 .logo{
-  width:62px;
-  height:62px;
+  width:60px;
+  height:60px;
   object-fit:cover;
   border:4px solid black;
   border-radius:50%;
   box-shadow:4px 4px 0 var(--magenta);
 }
-.brand-name{font-size:17px;line-height:1.1}
-.brand-name small{display:block;font-size:12px;margin-top:5px}
-.telegram,.action{
+
+.brand-name{
+  font-size:17px;
+  line-height:1.2;
+}
+
+.brand-name small{
+  display:block;
+  font-size:12px;
+  margin-top:5px;
+}
+
+.telegram,
+.sponsored,
+.action,
+.back-button{
   display:inline-block;
+  padding:11px 15px;
   border:3px solid black;
   background:var(--blue);
   color:white;
-  padding:12px 16px;
   text-decoration:none;
   box-shadow:5px 5px 0 black;
   font-weight:900;
   text-transform:uppercase;
+  cursor:pointer;
 }
-.telegram:hover,.action:hover{
+
+.telegram:hover,
+.sponsored:hover,
+.action:hover,
+.back-button:hover{
   background:var(--magenta);
   animation:jitter .15s steps(2) infinite;
 }
+
+/* HERO */
+
 .hero{
   position:relative;
   text-align:center;
-  padding:48px 12px 35px;
+  padding:45px 10px 35px;
 }
-.sticker{
-  position:absolute;
-  font-size:clamp(35px,7vw,65px);
-  filter:drop-shadow(4px 4px 0 black);
-  pointer-events:none;
-}
-.s1{top:12px;left:3%;transform:rotate(-15deg)}
-.s2{top:30px;right:4%;transform:rotate(14deg)}
-.s3{bottom:8px;right:12%;transform:rotate(-10deg)}
+
 .headline{
-  font-size:clamp(35px,8vw,76px);
+  font-size:clamp(36px,8vw,76px);
   line-height:1;
   text-transform:uppercase;
   transform:rotate(-2deg);
   text-shadow:5px 5px 0 var(--magenta);
   margin:15px 0;
 }
+
 .hero p{
-  font-family:Arial,sans-serif;
-  font-weight:900;
-  font-size:15px;
-  line-height:1.5;
+  display:inline-block;
   background:white;
   border:3px solid black;
   padding:12px;
-  display:inline-block;
   box-shadow:5px 5px 0 black;
+  font-family:Arial,sans-serif;
+  font-weight:900;
+  font-size:14px;
+  line-height:1.5;
 }
+
+.sticker{
+  position:absolute;
+  font-size:clamp(35px,7vw,65px);
+  filter:drop-shadow(4px 4px 0 black);
+  pointer-events:none;
+}
+
+.s1{top:10px;left:3%;transform:rotate(-15deg)}
+.s2{top:25px;right:4%;transform:rotate(14deg)}
+.s3{bottom:5px;right:12%;transform:rotate(-10deg)}
+
+/* MARQUEE */
+
 .marquee{
   overflow:hidden;
   background:black;
@@ -129,6 +173,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{
   border-block:4px solid var(--magenta);
   padding:9px 0;
 }
+
 .marquee-track{
   display:flex;
   width:max-content;
@@ -136,7 +181,11 @@ button:focus-visible,a:focus-visible,input:focus-visible{
   font-size:clamp(22px,5vw,34px);
   animation:marquee 15s linear infinite;
 }
+
 .marquee-track span{padding-right:30px}
+
+/* GENERAL SECTIONS */
+
 .section-title{
   display:inline-block;
   background:var(--magenta);
@@ -147,89 +196,224 @@ button:focus-visible,a:focus-visible,input:focus-visible{
   transform:rotate(-1deg);
   margin:28px 0 18px;
 }
-.controls{
+
+.subject-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:16px;
+}
+
+.subject-card{
+  display:block;
+  text-align:left;
+  width:100%;
+  min-height:125px;
+  padding:19px;
+  border:4px solid black;
+  background:var(--teal);
+  box-shadow:6px 6px 0 black;
+  transform:rotate(-1deg);
+  color:black;
+  cursor:pointer;
+}
+
+.subject-card:nth-child(even){
+  background:var(--coral);
+  transform:rotate(1deg);
+}
+
+.subject-card:nth-child(3n){
+  background:var(--magenta);
+}
+
+.subject-card:hover{
+  transform:rotate(2deg) scale(1.025);
+}
+
+.subject-card h3{
+  font-size:22px;
+  margin:0 0 9px;
+}
+
+.subject-card p{
+  font-family:Arial,sans-serif;
+  font-weight:bold;
+  font-size:13px;
+  margin:0;
+}
+
+.open-label{
+  display:block;
+  margin-top:12px;
+  font-size:13px;
+}
+
+/* PAGE VIEWS */
+
+.content-view{
+  min-height:50vh;
+}
+
+.view-heading{
+  background:var(--lime);
+  border:4px solid black;
+  padding:18px;
+  box-shadow:6px 6px 0 black;
+  margin:25px 0;
+}
+
+.view-heading h1{
+  font-size:clamp(25px,6vw,40px);
+  margin:0 0 8px;
+}
+
+.view-heading p{
+  font-family:Arial,sans-serif;
+  font-size:14px;
+  font-weight:bold;
+  margin:0;
+}
+
+.back-row{
+  margin:25px 0;
+}
+
+/* SEARCH */
+
+.search-box{
   background:white;
   border:4px solid black;
-  box-shadow:7px 7px 0 black;
-  padding:15px;
+  padding:14px;
+  box-shadow:6px 6px 0 black;
   margin:20px 0;
 }
+
+.search-box label{
+  display:block;
+  margin-bottom:9px;
+}
+
 .search{
   width:100%;
-  padding:14px;
+  padding:13px;
   border:3px solid black;
   background:var(--yellow);
   font-family:Arial,sans-serif;
   font-size:16px;
   font-weight:bold;
 }
-.filters{
-  display:flex;
-  gap:9px;
-  flex-wrap:wrap;
-  margin-top:12px;
-}
-.filter{
-  padding:10px 14px;
-  background:var(--black);
-  color:white;
-  border:2px solid black;
-  cursor:pointer;
-}
-.filter.active{background:var(--magenta);color:black}
-.subject-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
-  gap:15px;
-}
-.subject{
-  padding:18px;
-  border:4px solid black;
-  background:var(--teal);
-  box-shadow:6px 6px 0 black;
-  transform:rotate(-1deg);
-  min-height:105px;
-}
-.subject:nth-child(even){background:var(--coral);transform:rotate(1deg)}
-.subject:nth-child(3n){background:var(--magenta)}
-.subject h3{margin:0 0 8px;font-size:21px}
-.subject p{font-family:Arial,sans-serif;font-size:13px;font-weight:bold;margin:0}
+
+/* PDF CARDS */
+
 .paper-list{
   display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
   gap:16px;
 }
+
 .paper{
-  background:white;
+  min-width:0;
+  background:var(--teal);
   border:4px solid black;
   padding:16px;
   box-shadow:6px 6px 0 black;
   overflow-wrap:anywhere;
 }
-.paper:nth-child(even){background:var(--teal)}
+
+.paper:nth-child(even){background:var(--coral)}
 .paper:nth-child(3n){background:#ffb4f4}
-.paper h3{font-size:19px;margin:0 0 9px}
-.paper p{
-  font-family:Arial,sans-serif;
-  font-weight:bold;
-  font-size:13px;
+
+.paper h3{
+  font-size:18px;
+  line-height:1.4;
+  margin:0 0 13px;
+  overflow-wrap:anywhere;
 }
-.paper-actions{display:flex;gap:9px;flex-wrap:wrap}
+
+.paper-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:9px;
+}
+
 .action{
-  font-size:13px;
   padding:10px;
-  cursor:pointer;
+  font-size:13px;
+  box-shadow:3px 3px 0 black;
 }
-.download{background:var(--black)}
-.status{
+
+.action.download{background:black}
+
+.empty-message{
   background:white;
   border:3px dashed black;
   padding:18px;
-  margin:15px 0;
+  font-family:Arial,sans-serif;
+  font-weight:bold;
+  line-height:1.5;
+  grid-column:1/-1;
+}
+
+.status{
+  background:white;
+  border:3px dashed black;
+  padding:15px;
+  margin:20px 0;
   font-family:Arial,sans-serif;
   font-weight:bold;
   line-height:1.5;
 }
+
+/* ADS */
+
+.ad-label{
+  display:block;
+  font-family:Arial,sans-serif;
+  font-size:11px;
+  font-weight:bold;
+  color:#333;
+  margin-bottom:7px;
+  text-transform:uppercase;
+}
+
+.ad-box{
+  background:rgba(255,255,255,.9);
+  border:2px dashed #555;
+  padding:12px;
+  margin:22px 0;
+  text-align:center;
+  min-height:70px;
+  overflow:hidden;
+}
+
+.ad-box iframe,
+.ad-box img{
+  max-width:100%;
+}
+
+.sponsored-box{
+  text-align:center;
+  background:var(--coral);
+  border:4px solid black;
+  box-shadow:6px 6px 0 black;
+  padding:18px;
+  margin:25px 0;
+}
+
+.sponsored-box h3{
+  margin:0 0 9px;
+  font-size:22px;
+}
+
+.sponsored-box p{
+  font-family:Arial,sans-serif;
+  font-weight:bold;
+  font-size:13px;
+  line-height:1.5;
+}
+
+/* TELEGRAM */
+
 .telegram-box{
   text-align:center;
   background:var(--lime);
@@ -238,39 +422,63 @@ button:focus-visible,a:focus-visible,input:focus-visible{
   padding:22px;
   margin:35px 0;
 }
-.telegram-box h2{font-size:28px;margin:0 0 12px}
+
+.telegram-box h2{
+  font-size:27px;
+  margin:0 0 12px;
+}
+
+.telegram-box p{
+  font-family:Arial,sans-serif;
+  font-weight:bold;
+  line-height:1.5;
+}
+
+/* FOOTER */
+
 footer{
   background:black;
   color:white;
   text-align:center;
   padding:25px 12px;
   font-family:Arial,sans-serif;
-  line-height:1.7;
   font-size:13px;
+  line-height:1.8;
 }
+
 footer strong{color:var(--lime)}
+
 .hidden{display:none!important}
+
+/* ANIMATIONS */
+
 @keyframes jitter{
   50%{transform:translate(2px,-2px) rotate(-2deg)}
 }
+
 @keyframes marquee{
   to{transform:translateX(-50%)}
 }
+
+/* MOBILE */
+
 @media(max-width:600px){
   .page{width:92%}
-  .topbar{align-items:flex-start}
   .brand-name{font-size:14px}
   .logo{width:52px;height:52px}
-  .telegram{font-size:12px;padding:10px}
+  .telegram{font-size:11px;padding:9px}
   .hero{padding:38px 5px 28px}
   .headline{font-size:clamp(32px,10vw,52px)}
   .subject-grid,.paper-list{grid-template-columns:1fr}
-  .subject{transform:none!important}
-  .paper{transform:none}
+  .subject-card{transform:none;min-height:110px}
+  .paper-actions a{flex:1;text-align:center}
   .sticker{font-size:36px}
 }
+
 @media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{
+  *,
+  *::before,
+  *::after{
     scroll-behavior:auto!important;
     animation:none!important;
     transition:none!important;
@@ -281,8 +489,8 @@ footer strong{color:var(--lime)}
 
 <body>
 
-<video class="video-bg" autoplay muted loop playsinline
-  poster="">
+<!-- ANIME BACKGROUND VIDEO -->
+<video class="video-bg" autoplay muted loop playsinline>
   <source src="assets/anime-bg.mp4" type="video/mp4">
 </video>
 <div class="video-shade"></div>
@@ -291,243 +499,513 @@ footer strong{color:var(--lime)}
 
 <header class="topbar">
   <div class="brand">
-    <img class="logo"
+    <img
+      class="logo"
       src="https://ik.imagekit.io/OmniAPKlibrary/cropped_circle_image%20(1).png"
-      alt="JKSSB MTS website logo">
+      alt="JKSSB MTS logo">
     <div class="brand-name">
       JKSSB MTS
       <small>4TH CLASS 2026–27</small>
     </div>
   </div>
-  <a class="telegram" href="https://t.me/KnowledgeSmuggle"
-     target="_blank" rel="noopener noreferrer">
+
+  <a class="telegram"
+     href="https://t.me/KnowledgeSmuggle"
+     target="_blank"
+     rel="noopener noreferrer">
     JOIN TELEGRAM 🚀
   </a>
 </header>
 
-<section class="hero">
+<section class="hero" id="hero">
   <span class="sticker s1" aria-hidden="true">🔥</span>
   <span class="sticker s2" aria-hidden="true">⚡</span>
   <span class="sticker s3" aria-hidden="true">💥</span>
 
-  <h1 class="headline">JKSSB MTS<br>4TH CLASS</h1>
-  <p>2026–27 EXAM PREPARATION HUB<br>
-  STUDY • PRACTICE • CRACK IT!</p>
+  <h1 class="headline">
+    JKSSB MTS<br>4TH CLASS
+  </h1>
+
+  <p>
+    2026–27 EXAM PREPARATION HUB<br>
+    STUDY • PRACTICE • CRACK IT!
+  </p>
 </section>
 
-<div class="marquee" aria-label="Free study material and previous year papers">
+<div class="marquee" id="marquee">
   <div class="marquee-track">
     <span>🔥 FREE STUDY MATERIAL ✨ PREVIOUS YEAR PAPERS ⚡ PDF DOWNLOAD 💥 JOIN TELEGRAM 🚀</span>
     <span aria-hidden="true">🔥 FREE STUDY MATERIAL ✨ PREVIOUS YEAR PAPERS ⚡ PDF DOWNLOAD 💥 JOIN TELEGRAM 🚀</span>
   </div>
 </div>
 
-<main>
-  <h2 class="section-title">📚 STUDY MATERIAL</h2>
+<!-- HOME VIEW -->
 
-  <section class="subject-grid" aria-label="Study material subjects">
-    <article class="subject">
+<main id="home-view">
+
+  <h2 class="section-title">📚 CHOOSE YOUR SUBJECT</h2>
+
+  <section class="subject-grid">
+
+    <button class="subject-card" data-open="general-awareness">
       <h3>🌍 General Awareness</h3>
-      <p>Notes, facts and practice PDFs</p>
-    </article>
-    <article class="subject">
+      <p>Notes, GK and practice PDFs</p>
+      <span class="open-label">OPEN SECTION →</span>
+    </button>
+
+    <button class="subject-card" data-open="english">
       <h3>🔤 English</h3>
-      <p>Grammar, vocabulary and notes</p>
-    </article>
-    <article class="subject">
+      <p>Grammar and vocabulary PDFs</p>
+      <span class="open-label">OPEN SECTION →</span>
+    </button>
+
+    <button class="subject-card" data-open="reasoning">
       <h3>🧠 Reasoning</h3>
-      <p>Reasoning practice and notes</p>
-    </article>
-    <article class="subject">
+      <p>Reasoning notes and practice</p>
+      <span class="open-label">OPEN SECTION →</span>
+    </button>
+
+    <button class="subject-card" data-open="numerical-ability">
       <h3>🔢 Numerical Ability</h3>
       <p>Maths formulas and practice</p>
-    </article>
-    <article class="subject">
+      <span class="open-label">OPEN SECTION →</span>
+    </button>
+
+    <button class="subject-card" data-open="computer">
       <h3>💻 Computer</h3>
       <p>Computer awareness material</p>
-    </article>
+      <span class="open-label">OPEN SECTION →</span>
+    </button>
+
+    <button class="subject-card" data-open="pyq">
+      <h3>📂 Previous Year Papers</h3>
+      <p>All uploaded PYQ question papers</p>
+      <span class="open-label">OPEN PYQ SECTION →</span>
+    </button>
+
   </section>
 
-  <h2 class="section-title">📂 FIND YOUR PDF</h2>
-
-  <section class="controls">
-    <label for="search" style="display:block;margin-bottom:9px">
-      SEARCH PAPERS / SUBJECT / YEAR
-    </label>
-    <input id="search" class="search" type="search"
-      placeholder="Search PDF name or subject..."
-      autocomplete="off">
-
-    <div class="filters" aria-label="PDF filters">
-      <button class="filter active" data-filter="all">ALL</button>
-      <button class="filter" data-filter="study">STUDY MATERIAL</button>
-      <button class="filter" data-filter="pyq">PREVIOUS PAPERS</button>
-    </div>
-  </section>
-
-  <div id="status" class="status" role="status" aria-live="polite">
-    🔄 Loading your PDFs from GitHub...
-  </div>
-
-  <section id="results" class="paper-list" aria-label="Available PDF files"></section>
-
-  <section class="telegram-box">
-    <h2>DON'T MISS UPDATES! 📢</h2>
-    <p>Join our Telegram channel for study material and new PDF updates.</p>
-    <a class="telegram" href="https://t.me/KnowledgeSmuggle"
-       target="_blank" rel="noopener noreferrer">
-      JOIN KNOWLEDGE SMUGGLE
+  <!-- SMART LINK SPONSORED BUTTON -->
+  <section class="sponsored-box">
+    <h3>✨ EXPLORE SPONSORED LINK</h3>
+    <p>Visit our sponsored partner link.</p>
+    <a class="sponsored"
+       href="https://ardance.org/4/0f54fb9302ccd2f55e135d97a55e66b3"
+       target="_blank"
+       rel="sponsored noopener noreferrer">
+      SPONSORED VISIT ↗
     </a>
   </section>
+
+  <!-- NATIVE AD -->
+  <div class="ad-box">
+    <span class="ad-label">Advertisement</span>
+    <div id="container-e2abbe4405daea1c13d24984999c001c"></div>
+  </div>
+
+  <section class="telegram-box">
+    <h2>JOIN OUR TELEGRAM! 📢</h2>
+    <p>Get new study material and PDF updates.</p>
+    <a class="telegram"
+       href="https://t.me/KnowledgeSmuggle"
+       target="_blank"
+       rel="noopener noreferrer">
+      JOIN KNOWLEDGE SMUGGLE 🚀
+    </a>
+  </section>
+
 </main>
+
+<!-- SUBJECT / PYQ VIEW -->
+
+<main id="content-view" class="content-view hidden">
+
+  <div class="back-row">
+    <button class="back-button" id="back-home">
+      ← BACK TO HOME
+    </button>
+  </div>
+
+  <section class="view-heading">
+    <h1 id="view-title">SUBJECT</h1>
+    <p id="view-description">Study material and PDF downloads</p>
+  </section>
+
+  <!-- SUBJECT SEARCH -->
+  <section class="search-box">
+    <label for="pdf-search">🔎 SEARCH YOUR PDF</label>
+    <input
+      id="pdf-search"
+      class="search"
+      type="search"
+      placeholder="Search PDF name..."
+      autocomplete="off">
+  </section>
+
+  <!-- SUBJECT PDF LIST -->
+  <section id="pdf-list" class="paper-list"></section>
+
+  <div id="view-status" class="status" role="status" aria-live="polite">
+    Loading PDFs...
+  </div>
+
+  <!-- BANNER AD SLOT -->
+  <div class="ad-box">
+    <span class="ad-label">Advertisement</span>
+    <div id="banner-ad-container"></div>
+  </div>
+
+  <section class="telegram-box">
+    <h2>NEED MORE MATERIAL? 📚</h2>
+    <p>Join our Telegram channel for updates.</p>
+    <a class="telegram"
+       href="https://t.me/KnowledgeSmuggle"
+       target="_blank"
+       rel="noopener noreferrer">
+      JOIN TELEGRAM 🚀
+    </a>
+  </section>
+
+  <div class="back-row">
+    <button class="back-button" id="back-home-bottom">
+      ← BACK TO HOME
+    </button>
+  </div>
+
+</main>
+
 </div>
 
 <footer>
-  <strong>JKSSB MTS 4TH CLASS 2026–27</strong><br>
-  Made with ❤️ by ER.SYED~MUBASHIR<br>
-  Independent educational resource. Not affiliated with JKSSB or any government authority.
+  <strong>JKSSB MTS 4TH CLASS 2026–27</strong>
+  <br>
+  Made with ❤️ by ER.SYED~MUBASHIR
+  <br>
+  Independent educational resource.
+  Not affiliated with JKSSB or any government authority.
 </footer>
 
+<!-- ==================================
+     ADSTERRA AD SCRIPTS
+     ================================== -->
+
+<!-- POPUNDER -->
+<script data-cfasync="false"
+src="https://accountut.com/1/07d2295f8a02d938c002ad10e7e9aa40"></script>
+
+<!-- SOCIAL BAR -->
+<script data-cfasync="false"
+src="https://bellnewyork.org/14/8d0cb680e487a97a953ce0b5d46f8e20"></script>
+
+<!-- NATIVE BANNER -->
+<script async fetchpriority="high" data-cfasync="false"
+src="https://bellnewyork.org/21/e2abbe4405daea1c13d24984999c001c"></script>
+
+<!-- 160 x 300 BANNER -->
 <script>
+  var atOptions = {
+    'key' : '43bcfc2c4caca8f0d4f7ea163679fa2f',
+    'format' : 'iframe',
+    'height' : 300,
+    'width' : 160,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false"
+src="https://bellnewyork.org/22/43bcfc2c4caca8f0d4f7ea163679fa2f"></script>
+
+<!-- ==================================
+     WEBSITE JAVASCRIPT
+     ================================== -->
+
+<script>
+
+/* GITHUB CONFIGURATION */
+
 const OWNER = "ER-MUBASHIR-HUSSAIN";
 const REPO = "jkssb-mts-official-guide";
 const BRANCH = "main";
 
 const API =
-  `https://api.github.com/repos/${OWNER}/${REPO}/git/trees/${BRANCH}?recursive=1`;
+`https://api.github.com/repos/${OWNER}/${REPO}/git/trees/${BRANCH}?recursive=1`;
 
 const RAW =
-  `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/`;
+`https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/`;
 
-const results = document.getElementById("results");
-const statusBox = document.getElementById("status");
-const searchBox = document.getElementById("search");
 
-let allPapers = [];
-let activeFilter = "all";
+/* SUBJECT CONFIGURATION */
 
 const subjects = {
-  "general-awareness":"General Awareness",
-  "english":"English",
-  "reasoning":"Reasoning",
-  "numerical-ability":"Numerical Ability",
-  "computer":"Computer"
+  "general-awareness": {
+    title:"🌍 GENERAL AWARENESS",
+    description:"General Awareness study material and PDF downloads.",
+    folder:"study-material/general-awareness/"
+  },
+
+  "english": {
+    title:"🔤 ENGLISH",
+    description:"English grammar, vocabulary and study PDFs.",
+    folder:"study-material/english/"
+  },
+
+  "reasoning": {
+    title:"🧠 REASONING",
+    description:"Reasoning notes and practice PDFs.",
+    folder:"study-material/reasoning/"
+  },
+
+  "numerical-ability": {
+    title:"🔢 NUMERICAL ABILITY",
+    description:"Numerical Ability notes and practice PDFs.",
+    folder:"study-material/numerical-ability/"
+  },
+
+  "computer": {
+    title:"💻 COMPUTER",
+    description:"Computer awareness study material and PDFs.",
+    folder:"study-material/computer/"
+  },
+
+  "pyq": {
+    title:"📂 PREVIOUS YEAR QUESTIONS",
+    description:"All uploaded previous year question papers.",
+    folder:"pyq/"
+  }
 };
 
-function cleanName(path){
-  return path.split("/").pop()
+
+/* ELEMENTS */
+
+const homeView = document.getElementById("home-view");
+const contentView = document.getElementById("content-view");
+const hero = document.getElementById("hero");
+const marquee = document.getElementById("marquee");
+
+const viewTitle = document.getElementById("view-title");
+const viewDescription = document.getElementById("view-description");
+const pdfList = document.getElementById("pdf-list");
+const pdfSearch = document.getElementById("pdf-search");
+const viewStatus = document.getElementById("view-status");
+
+let allFiles = [];
+let currentPage = null;
+
+
+/* CREATE PDF CARD SAFELY */
+
+function createPDFCard(file) {
+
+  const name = file.path
+    .split("/")
+    .pop()
     .replace(/\.pdf$/i,"")
-    .replace(/[-_]+/g," ")
-    .replace(/\s+/g," ")
-    .trim();
-}
+    .replace(/[-_]+/g," ");
 
-function escapeHTML(value){
-  return String(value).replace(/[&<>"']/g, char => ({
-    "&":"&amp;",
-    "<":"&lt;",
-    ">":"&gt;",
-    '"':"&quot;",
-    "'":"&#39;"
-  })[char]);
-}
+  const encodedPath = file.path
+    .split("/")
+    .map(encodeURIComponent)
+    .join("/");
 
-function makePaper(file){
-  const name = cleanName(file.path);
-  const safeName = escapeHTML(name);
-  const safePath = file.path.split("/").map(encodeURIComponent).join("/");
-  const viewURL = `https://github.com/${OWNER}/${REPO}/blob/${BRANCH}/${safePath}`;
-  const downloadURL = RAW + safePath;
+  const viewURL =
+  `https://github.com/${OWNER}/${REPO}/blob/${BRANCH}/${encodedPath}`;
+
+  const downloadURL = RAW + encodedPath;
 
   const card = document.createElement("article");
   card.className = "paper";
-  card.dataset.type = file.type;
-  card.dataset.search = name.toLowerCase() + " " + file.path.toLowerCase();
 
-  card.innerHTML = `
-    <h3>📄 ${safeName}</h3>
-    <p>${file.type === "pyq" ? "PREVIOUS YEAR PAPER" : "STUDY MATERIAL"}</p>
-    <div class="paper-actions">
-      <a class="action" href="${viewURL}" target="_blank"
-         rel="noopener noreferrer">👁 VIEW PDF</a>
-      <a class="action download" href="${downloadURL}"
-         download>⬇ DOWNLOAD</a>
-    </div>
-  `;
+  const heading = document.createElement("h3");
+  heading.textContent = "📄 " + name;
+
+  const actions = document.createElement("div");
+  actions.className = "paper-actions";
+
+  const view = document.createElement("a");
+  view.className = "action";
+  view.href = viewURL;
+  view.target = "_blank";
+  view.rel = "noopener noreferrer";
+  view.textContent = "👁 VIEW PDF";
+
+  const download = document.createElement("a");
+  download.className = "action download";
+  download.href = downloadURL;
+  download.download = name + ".pdf";
+  download.textContent = "⬇ DOWNLOAD";
+
+  actions.append(view,download);
+  card.append(heading,actions);
+
   return card;
 }
 
-function render(){
-  const query = searchBox.value.toLowerCase().trim();
-  results.replaceChildren();
 
-  const filtered = allPapers.filter(file => {
-    const matchesFilter = activeFilter === "all" || file.type === activeFilter;
-    const matchesSearch = (file.path + " " + cleanName(file.path))
-      .toLowerCase().includes(query);
-    return matchesFilter && matchesSearch;
+/* DISPLAY CURRENT PAGE PDFS */
+
+function renderFiles() {
+
+  if (!currentPage) return;
+
+  const config = subjects[currentPage];
+  const query = pdfSearch.value.toLowerCase().trim();
+
+  pdfList.replaceChildren();
+
+  const matchingFiles = allFiles.filter(file =>
+    file.path.startsWith(config.folder) &&
+    file.path.toLowerCase().endsWith(".pdf") &&
+    file.path.toLowerCase().includes(query)
+  );
+
+  matchingFiles.forEach(file => {
+    pdfList.appendChild(createPDFCard(file));
   });
 
-  filtered.forEach(file => results.appendChild(makePaper(file)));
+  if (matchingFiles.length === 0) {
 
-  if(filtered.length){
-    statusBox.textContent = `✅ ${filtered.length} PDF file(s) found.`;
-  } else {
-    statusBox.textContent = allPapers.length
-      ? "No matching PDFs. Try another search."
-      : "No PDFs uploaded yet. New PDFs will appear here after you upload them to the correct GitHub folders.";
+    const empty = document.createElement("div");
+    empty.className = "empty-message";
+
+    empty.textContent = query
+      ? "No matching PDFs found. Try another search."
+      : "No PDFs uploaded yet. New PDFs will appear here after upload.";
+
+    pdfList.appendChild(empty);
+
   }
+
+  viewStatus.textContent =
+    `${matchingFiles.length} PDF file(s) available in this section.`;
 }
 
-async function loadPapers(){
-  try{
-    const response = await fetch(API, {
-      headers: {"Accept":"application/vnd.github+json"}
+
+/* OPEN SUBJECT PAGE */
+
+function openPage(page) {
+
+  if (!subjects[page]) return;
+
+  currentPage = page;
+
+  homeView.classList.add("hidden");
+  contentView.classList.remove("hidden");
+
+  hero.classList.add("hidden");
+  marquee.classList.add("hidden");
+
+  viewTitle.textContent = subjects[page].title;
+  viewDescription.textContent = subjects[page].description;
+
+  pdfSearch.value = "";
+
+  renderFiles();
+
+  history.replaceState(null,"","#" + page);
+
+  window.scrollTo({top:0,behavior:"auto"});
+}
+
+
+/* BACK TO HOME */
+
+function goHome() {
+
+  currentPage = null;
+
+  contentView.classList.add("hidden");
+  homeView.classList.remove("hidden");
+
+  hero.classList.remove("hidden");
+  marquee.classList.remove("hidden");
+
+  history.replaceState(null,"",window.location.pathname);
+
+  window.scrollTo({top:0,behavior:"auto"});
+}
+
+
+/* NAVIGATION EVENTS */
+
+document.querySelectorAll("[data-open]").forEach(button => {
+
+  button.addEventListener("click",() => {
+    openPage(button.dataset.open);
+  });
+
+});
+
+document.getElementById("back-home")
+  .addEventListener("click",goHome);
+
+document.getElementById("back-home-bottom")
+  .addEventListener("click",goHome);
+
+pdfSearch.addEventListener("input",renderFiles);
+
+
+/* LOAD ALL PDFs FROM GITHUB */
+
+async function loadPapers() {
+
+  viewStatus.textContent = "🔄 Loading PDFs from GitHub...";
+
+  try {
+
+    const response = await fetch(API,{
+      headers:{
+        "Accept":"application/vnd.github+json"
+      }
     });
 
-    if(!response.ok){
-      throw new Error("GitHub could not load the repository files.");
+    if (!response.ok) {
+      throw new Error("GitHub API error: " + response.status);
     }
 
     const data = await response.json();
 
-    allPapers = (data.tree || [])
-      .filter(item =>
-        item.type === "blob" &&
-        item.path.toLowerCase().endsWith(".pdf") &&
-        (
-          item.path.startsWith("study-material/") ||
-          item.path.startsWith("pyq/")
-        )
+    allFiles = (data.tree || []).filter(file =>
+      file.type === "blob" &&
+      file.path.toLowerCase().endsWith(".pdf") &&
+      (
+        file.path.startsWith("study-material/") ||
+        file.path.startsWith("pyq/")
       )
-      .map(item => ({
-        path:item.path,
-        type:item.path.startsWith("pyq/") ? "pyq" : "study"
-      }))
-      .sort((a,b) => a.path.localeCompare(b.path));
+    );
 
-    render();
+    if (currentPage) {
+      renderFiles();
+    }
 
-  }catch(error){
-    statusBox.textContent =
-      "⚠️ PDFs could not be loaded. Check your repository is public, the branch is main, and try again later.";
+    console.log("PDF files loaded:",allFiles.length);
+
+  } catch(error) {
+
     console.error(error);
+
+    viewStatus.textContent =
+      "⚠️ Could not load PDFs. Check that the GitHub repository is public, the branch is main, and try again.";
+
   }
+
 }
 
-searchBox.addEventListener("input",render);
 
-document.querySelectorAll(".filter").forEach(button => {
-  button.addEventListener("click",() => {
-    activeFilter = button.dataset.filter;
-    document.querySelectorAll(".filter").forEach(item => {
-      item.classList.toggle("active",item === button);
-    });
-    render();
-  });
-});
+/* RESTORE PAGE FROM URL HASH */
+
+function restorePage() {
+
+  const requestedPage =
+    window.location.hash.replace("#","");
+
+  if (subjects[requestedPage]) {
+    openPage(requestedPage);
+  }
+
+}
 
 loadPapers();
+restorePage();
+
 </script>
 
 </body>
