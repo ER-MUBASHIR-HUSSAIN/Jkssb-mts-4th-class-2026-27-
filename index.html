@@ -1,127 +1,171 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f0e6fa">
+<meta name="theme-color" content="#f7f8fc">
 <title>JKSSB MTS 4th Class 2026–27 | Study Material</title>
 <style>
 :root{
-  --bg:#f0e6fa;--pink:#fdbcb4;--blue:#add8e6;--green:#98ff98;
-  --lav:#e6e6fa;--text:#374151;--deep:#ec4899;
-  --shadow:8px 8px 18px #cfc3dc,-8px -8px 18px #fff;
+  --bg:#f7f8fc;--surface:#fff;--text:#172033;--muted:#687184;
+  --line:#e5e8ef;--navy:#202b4b;--shadow:0 5px 16px rgba(24,35,62,.08);
+  --blue:#eaf4ff;--amber:#fff4e5;--rose:#fff0f0;--mint:#e9f8f4;--lav:#f3edff;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);
-  font-family:Arial,Helvetica,sans-serif;min-height:100vh}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;min-height:100vh}
 button,input,textarea{font:inherit}
-button,a{ -webkit-tap-highlight-color:transparent}
+button,a{-webkit-tap-highlight-color:transparent}
 button{cursor:pointer}
-header{padding:20px 14px;text-align:center}
-.logo{width:90px;height:90px;object-fit:cover;border-radius:50%;
-  box-shadow:var(--shadow);border:5px solid #fff}
-h1{font-size:clamp(22px,5vw,34px);margin:12px 0 5px}
-.sub{margin:0;color:#596273}
-nav{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;padding:8px}
-.btn,.subject,.pdf-card,.panel,.feedback-card{
-  border:2px solid #ffffffb8;border-radius:22px;
-  box-shadow:var(--shadow);background:linear-gradient(145deg,#fff9,#e8def2);
-}
-.btn{padding:11px 17px;color:var(--text);font-weight:bold}
-.btn:active,.subject:active{transform:scale(.97)}
-.btn.primary{background:var(--pink)}
-.btn.blue{background:var(--blue)}
-.btn.green{background:var(--green)}
-.btn.purple{background:var(--lav)}
-main{max-width:1000px;margin:auto;padding:12px}
-.view{display:none}
-.view.active{display:block}
+.site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);box-shadow:0 2px 10px rgba(20,30,55,.04)}
+.header-inner{max-width:1080px;margin:auto;padding:12px 18px;display:flex;align-items:center;gap:12px}
+.brand-logo{width:54px;height:54px;object-fit:cover;border-radius:50%;border:1px solid #e6e8ed;background:#fff;flex:none}
+.brand-copy{min-width:0;flex:1}
+.brand-title{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:19px;font-weight:800;letter-spacing:-.4px}
+.year-badge{font-size:12px;font-weight:800;color:#55468b;background:#f0eaff;border-radius:8px;padding:4px 8px}
+.brand-sub{font-size:13px;color:var(--muted);margin-top:3px}
+.header-actions{display:flex;align-items:center;gap:8px}
+.icon-btn{width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;font-size:19px}
+.icon-btn:focus-visible,.nav-btn:focus-visible,.subject:focus-visible,.btn:focus-visible{outline:3px solid #8b9ee8;outline-offset:3px}
+.theme-switch{height:42px;padding:0 10px;border:1px solid var(--line);border-radius:24px;background:#f1f2f6;display:flex;align-items:center;gap:9px;color:#29334e}
+.theme-switch span{font-size:17px}
+main{max-width:1080px;margin:auto;padding:20px 18px 10px}
+.hero{text-align:center;padding:18px 8px 20px}
+.hero h1{font-size:clamp(25px,4vw,36px);line-height:1.15;letter-spacing:-1px;margin:4px 0 9px;font-weight:850}
+.hero p{margin:0;color:#555f70;font-size:clamp(14px,2vw,18px)}
+.nav-wrap{display:flex;justify-content:center;margin:14px 0 34px}
+nav{display:flex;align-items:center;justify-content:center;gap:5px;padding:5px;background:#fff;border:1px solid #e0e3eb;border-radius:28px;box-shadow:var(--shadow);max-width:100%;overflow-x:auto}
+.nav-btn{border:0;background:transparent;color:#3d4658;border-radius:24px;padding:11px 17px;min-height:44px;font-size:14px;font-weight:700;white-space:nowrap}
+.nav-btn.active{background:var(--navy);color:#fff}
+.view{display:none}.view.active{display:block}
+.section-heading{font-size:23px;letter-spacing:-.5px;margin:0 0 18px;font-weight:800}
+.subject-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.subject{border:1px solid rgba(80,100,130,.2);border-radius:16px;padding:16px 15px;text-align:left;min-height:142px;color:var(--text);box-shadow:0 3px 8px rgba(30,45,70,.07);transition:transform .2s,box-shadow .2s;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.subject:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(30,45,70,.11)}
+.subject .emoji{width:48px;height:48px;border-radius:13px;display:grid;place-items:center;font-size:27px;box-shadow:0 3px 8px rgba(25,35,55,.12)}
+.subject-name{font-size:16px;font-weight:800;line-height:1.2}
+.subject-action{font-size:12px;color:#536176;background:rgba(255,255,255,.55);border-radius:20px;padding:5px 9px;display:inline-flex;align-items:center;gap:5px}
+.subject.blue{background:var(--blue)}.subject.blue .emoji{background:#57a9ed}
+.subject.amber{background:var(--amber)}.subject.amber .emoji{background:#f5a84f}
+.subject.rose{background:var(--rose)}.subject.rose .emoji{background:#f18c94}
+.subject.mint{background:var(--mint)}.subject.mint .emoji{background:#53bcae}
+.subject.lav{background:var(--lav)}.subject.lav .emoji{background:#b38be8}
+.panel,.feedback-card,.pdf-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+.action-panel{margin:18px 0 0;padding:17px 18px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.action-copy{min-width:0}.action-copy h3{font-size:18px;margin:0 0 5px;letter-spacing:-.3px}
+.action-copy p{margin:0;color:var(--muted);font-size:14px;line-height:1.4}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 15px;border:1px solid #d8dce5;border-radius:11px;background:#fff;color:var(--text);font-size:14px;font-weight:750;text-decoration:none;white-space:nowrap}
+.btn:active,.subject:active{transform:scale(.98)}
+.btn.primary{background:var(--navy);border-color:var(--navy);color:#fff}
+.btn.blue{background:#eaf4ff;border-color:#d7e9fb;color:#314c70}
+.btn.green{background:#eaf8f1;border-color:#d1eddf;color:#27634a}
+.btn.purple{background:#f2edff;border-color:#e4dafa;color:#58447f}
+.bottom-strip{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:28px 0 22px}
+.mini-card{display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:15px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);min-width:0}
+.mini-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:#f2f5fb;font-size:21px;flex:none}
+.mini-card strong{display:block;font-size:14px;margin-bottom:3px}.mini-card small{display:block;color:var(--muted);font-size:12px;line-height:1.35}
 .section-title{text-align:center;margin:15px 0 20px}
-.subject-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:17px}
-.subject{padding:23px 12px;text-align:center;cursor:pointer;min-height:135px;
-  color:var(--text);font-weight:bold;transition:transform .2s}
-.subject .emoji{display:block;font-size:34px;margin-bottom:10px}
-.panel{padding:18px;margin:15px 0}
-.search{width:100%;padding:14px;border:2px solid #fff;border-radius:15px;
-  background:#fff9;outline:none;margin:12px 0}
-.search:focus,input:focus,textarea:focus,button:focus-visible,a:focus-visible{
-  outline:3px solid #9b59b6;outline-offset:3px}
+.search{width:100%;padding:14px;border:1px solid var(--line);border-radius:12px;background:#fff;outline:none;margin:12px 0}
+.search:focus,input:focus,textarea:focus{outline:3px solid #9bafe8;outline-offset:2px}
 .pdf-list{display:grid;gap:13px}
-.pdf-card{padding:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;
-  justify-content:space-between}
-.pdf-name{font-weight:bold;overflow-wrap:anywhere;flex:1 1 180px}
+.pdf-card{padding:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.pdf-name{font-weight:750;overflow-wrap:anywhere;flex:1 1 180px}
 .pdf-actions{display:flex;flex-wrap:wrap;gap:8px}
-.small{font-size:13px;color:#596273}
-.empty{text-align:center;padding:25px}
+.small{font-size:13px;color:var(--muted)}.empty{text-align:center;padding:25px;color:var(--muted)}
 .ad-area{text-align:center;margin:20px auto;overflow:hidden;max-width:100%}
-.sponsored{display:inline-block;text-decoration:none;color:#fff;background:#ec4899;
-  padding:13px 20px;border-radius:15px;font-weight:bold}
-footer{text-align:center;padding:28px 12px;font-size:13px}
-footer a{color:#7c3aed}
+.sponsored{display:inline-block;text-decoration:none;color:#fff;background:#293653;padding:13px 20px;border-radius:11px;font-weight:750}
 .feedback-card{padding:20px;max-width:600px;margin:20px auto}
-.feedback-card label{display:block;font-weight:bold;margin:13px 0 6px}
-.feedback-card input,.feedback-card textarea{
-  width:100%;padding:13px;border:2px solid #fff;border-radius:13px;
-  background:#ffffffc9;color:var(--text)}
+.feedback-card label{display:block;font-weight:750;margin:13px 0 6px}
+.feedback-card input,.feedback-card textarea{width:100%;padding:13px;border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--text)}
 .feedback-card textarea{min-height:130px;resize:vertical}
 .word-count{font-size:13px;text-align:right;margin-top:5px}
 #feedback-status{margin-top:12px;font-weight:bold}
-.thankyou{display:none;text-align:center;padding:24px}
-.thankyou.show{display:block}
-#download-modal{display:none;position:fixed;inset:0;background:#20152dcc;
-  z-index:9999;align-items:center;justify-content:center;padding:18px}
+.thankyou{display:none;text-align:center;padding:24px}.thankyou.show{display:block}
+footer{text-align:center;padding:28px 12px 34px;font-size:13px;color:var(--muted);max-width:1080px;margin:auto}
+footer a{color:#596c9c}
+#download-modal{display:none;position:fixed;inset:0;background:#172033cc;z-index:9999;align-items:center;justify-content:center;padding:18px}
 #download-modal.show{display:flex}
-.animation-box{width:min(420px,100%);padding:22px;text-align:center;
-  background:var(--bg);border:3px solid white;border-radius:28px;box-shadow:0 20px 60px #0006}
+.animation-box{width:min(420px,100%);padding:22px;text-align:center;background:#fff;border:1px solid #e5e8ef;border-radius:24px;box-shadow:0 20px 60px #0005}
 .scene{height:210px;position:relative;display:flex;align-items:center;justify-content:center}
 .monkey{font-size:100px;animation:chew .55s ease-in-out infinite alternate}
-.banana{font-size:62px;position:absolute;right:14%;top:45px;
-  animation:banana 1s ease-in-out infinite alternate}
-.progress{height:13px;background:#d7cde0;border-radius:20px;overflow:hidden;margin:15px 0}
-.progress span{display:block;width:0;height:100%;background:#22c55e;border-radius:20px}
+.banana{font-size:62px;position:absolute;right:14%;top:45px;animation:banana 1s ease-in-out infinite alternate}
+.progress{height:13px;background:#e7eaf0;border-radius:20px;overflow:hidden;margin:15px 0}
+.progress span{display:block;width:0;height:100%;background:#22a06b;border-radius:20px}
 @keyframes chew{from{transform:rotate(-4deg) translateY(2px)}to{transform:rotate(4deg) translateY(-3px)}}
 @keyframes banana{from{transform:rotate(-12deg)}to{transform:rotate(12deg) scale(.92)}}
-@media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+body.dark{--bg:#111827;--surface:#1d293b;--text:#edf2fb;--muted:#aab5c6;--line:#344258;--navy:#dce6ff;--shadow:0 5px 18px rgba(0,0,0,.22)}
+body.dark .site-header,body.dark nav,body.dark .icon-btn,body.dark .mini-card,body.dark .search,body.dark .feedback-card input,body.dark .feedback-card textarea{background:#1d293b;color:var(--text)}
+body.dark .nav-btn{color:#dce4f2}body.dark .nav-btn.active{background:#dce6ff;color:#172033}
+body.dark .hero p{color:#b7c1d0}body.dark .btn{background:#26354b;color:#edf2fb;border-color:#43516a}body.dark .btn.primary{background:#dce6ff;color:#172033}
+body.dark .subject{color:#172033}body.dark .animation-box{background:#1d293b;color:#edf2fb}
+@media(max-width:560px){
+ .header-inner{padding:10px 12px;gap:9px}.brand-logo{width:48px;height:48px}.brand-title{font-size:16px}.brand-sub{font-size:11px}
+ .header-actions{gap:5px}.icon-btn,.theme-switch{height:38px}.icon-btn{width:38px}
+ main{padding:13px 14px 8px}.hero{padding:20px 4px 15px}.hero h1{font-size:27px}.hero p{font-size:14px}
+ .nav-wrap{margin:12px 0 27px}nav{width:100%;justify-content:flex-start}.nav-btn{padding:10px 12px;font-size:13px}
+ .section-heading{font-size:21px}.subject-grid{gap:10px}.subject{padding:12px 10px;min-height:132px;border-radius:14px}
+ .subject .emoji{width:43px;height:43px;font-size:24px}.subject-name{font-size:14px}.subject-action{font-size:11px;padding:4px 7px}
+ .action-panel{padding:14px;gap:9px}.action-copy h3{font-size:16px}.action-copy p{font-size:12px}.action-panel .btn{font-size:12px;padding:9px 10px}
+ .bottom-strip{gap:9px;margin-top:23px}.mini-card{padding:10px 8px;gap:8px}.mini-icon{width:34px;height:34px;font-size:18px}.mini-card strong{font-size:12px}.mini-card small{font-size:10px}
 }
+@media(max-width:370px){.subject-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.action-panel{align-items:flex-start;flex-direction:column}.action-panel .btn{align-self:flex-start}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 
-<header>
-  <img class="logo" src="https://ik.imagekit.io/OmniAPKlibrary/cropped_circle_image%20(1).png" alt="Website logo">
-  <h1>JKSSB MTS 4th Class 2026–27</h1>
-  <p class="sub">Study Material • Previous Year Papers • Preparation</p>
+<header class="site-header">
+  <div class="header-inner">
+    <img class="brand-logo" src="https://ik.imagekit.io/OmniAPKlibrary/cropped_circle_image%20(1).png" alt="JKSSB MTS logo">
+    <div class="brand-copy">
+      <div class="brand-title">JKSSB MTS <span class="year-badge">2026–27</span></div>
+      <div class="brand-sub">Study Material · Previous Year Papers</div>
+    </div>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" aria-label="Notifications" onclick="alert('You are all caught up! Check the Telegram channel for updates.')">♧</button>
+      <button class="theme-switch" type="button" aria-label="Toggle light and dark theme" onclick="toggleTheme()"><span id="theme-dot">🌙</span><span>☼</span></button>
+    </div>
+  </div>
 </header>
 
-<nav>
-  <button class="btn primary" onclick="go('home')">Home</button>
-  <button class="btn blue" onclick="go('pyq')">Previous Papers</button>
-  <button class="btn purple" onclick="go('feedback')">Feedback</button>
-  <button class="btn green" onclick="shareWebsite()">Share Website</button>
-</nav>
-
 <main>
+  <div class="hero">
+    <h1>JKSSB MTS 4th Class 2026–27</h1>
+    <p>Study Material · Previous Year Papers · Exam Preparation</p>
+  </div>
+  <div class="nav-wrap">
+    <nav aria-label="Main navigation">
+      <button class="nav-btn active" id="nav-home" onclick="go('home')">⌂ &nbsp;Home</button>
+      <button class="nav-btn" id="nav-pyq" onclick="go('pyq')">▤ &nbsp;Previous Papers</button>
+      <button class="nav-btn" id="nav-feedback" onclick="go('feedback')">▢ &nbsp;Feedback</button>
+      <button class="nav-btn" id="nav-share" onclick="shareWebsite()">♧ &nbsp;Share</button>
+    </nav>
+  </div>
+
   <section id="home" class="view active">
-    <h2 class="section-title">📚 Choose Your Subject</h2>
+    <h2 class="section-heading">📚 Choose Your Subject</h2>
     <div class="subject-grid">
-      <button class="subject" onclick="openSubject('general-awareness')"><span class="emoji">🌍</span>General Awareness</button>
-      <button class="subject" onclick="openSubject('english')"><span class="emoji">📖</span>English</button>
-      <button class="subject" onclick="openSubject('reasoning')"><span class="emoji">🧠</span>Reasoning</button>
-      <button class="subject" onclick="openSubject('numerical-ability')"><span class="emoji">🔢</span>Numerical Ability</button>
-      <button class="subject" onclick="openSubject('computer')"><span class="emoji">💻</span>Computer</button>
+      <button class="subject blue" onclick="openSubject('general-awareness')"><span class="emoji">🌍</span><span class="subject-name">General Awareness</span><span class="subject-action">▤ &nbsp;View Material</span></button>
+      <button class="subject amber" onclick="openSubject('english')"><span class="emoji">📖</span><span class="subject-name">English</span><span class="subject-action">▤ &nbsp;View Material</span></button>
+      <button class="subject rose" onclick="openSubject('reasoning')"><span class="emoji">🧠</span><span class="subject-name">Reasoning</span><span class="subject-action">▤ &nbsp;View Material</span></button>
+      <button class="subject mint" onclick="openSubject('numerical-ability')"><span class="emoji">🔢</span><span class="subject-name">Numerical Ability</span><span class="subject-action">▤ &nbsp;View Material</span></button>
+      <button class="subject lav" onclick="openSubject('computer')"><span class="emoji">💻</span><span class="subject-name">Computer</span><span class="subject-action">⊙ &nbsp;Explore</span></button>
     </div>
 
-    <div class="panel" style="text-align:center">
-      <h3>💗 Share Our Website</h3>
-      <p>Help other students find useful study material.</p>
-      <button class="btn primary" onclick="shareWebsite()">SHARE WEBSITE</button>
+    <div class="panel action-panel">
+      <div class="action-copy"><h3>📢 Join Our Telegram Channel</h3><p>Get instant updates, daily quizzes &amp; study material</p></div>
+      <a class="btn primary" href="https://t.me/KnowledgeSmuggle" target="_blank" rel="noopener noreferrer">➤ &nbsp;Join Telegram Group</a>
     </div>
-
+    <div class="panel action-panel">
+      <div class="action-copy"><h3>🔗 Share Our Website</h3><p>Help fellow students find useful study resources</p></div>
+      <button class="btn" onclick="shareWebsite()">♧ &nbsp;Share Website</button>
+    </div>
+    <div class="bottom-strip">
+      <div class="mini-card"><span class="mini-icon">🤝</span><div><strong>Sponsored Partner</strong><small>Support this educational portal</small></div></div>
+      <div class="mini-card"><span class="mini-icon">✨</span><div><strong>Featured Resources</strong><small>Useful study resources for learners</small></div></div>
+    </div>
     <div class="ad-area">
-      <a class="sponsored" href="https://ardance.org/4/0f54fb9302ccd2f55e135d97a55e66b3"
-         target="_blank" rel="sponsored noopener noreferrer">Sponsored Visit</a>
+      <a class="sponsored" href="https://ardance.org/4/0f54fb9302ccd2f55e135d97a55e66b3" target="_blank" rel="sponsored noopener noreferrer">Sponsored Visit</a>
       <p class="small">Sponsored link</p>
     </div>
   </section>
@@ -149,51 +193,36 @@ footer a{color:#7c3aed}
     <h2 class="section-title">💌 Send Your Feedback</h2>
     <div class="feedback-card">
       <p>Share your suggestions, report a problem or tell us how we can improve.</p>
-      <form id="feedback-form"
-action="https://script.google.com/macros/s/AKfycby_I3gWekooKsIAZJLqJgl8PzrnVCLqFyUxinqnoyzsJeppU5KuSgMx8iAYjZJeEmBv2g/exec"
-method="POST"
-target="feedback-frame">
+      <form id="feedback-form" method="POST" target="feedback-frame">
         <label for="fb-name">Your Name</label>
         <input id="fb-name" name="name" type="text" maxlength="80" required placeholder="Enter your name">
-
         <label for="fb-email">Your Email</label>
         <input id="fb-email" name="email" type="email" maxlength="150" required placeholder="Enter your email">
-
         <label for="fb-message">Your Message (maximum 150 words)</label>
         <textarea id="fb-message" name="message" maxlength="3000" required placeholder="Write your feedback..."></textarea>
         <div class="word-count" id="word-count">0 / 150 words</div>
-
         <button class="btn primary" id="feedback-submit" type="submit">SEND FEEDBACK</button>
         <p id="feedback-status" role="status" aria-live="polite"></p>
       </form>
       <iframe name="feedback-frame" id="feedback-frame" title="Feedback submission" style="display:none"></iframe>
       <div class="thankyou" id="feedback-thanks">
-        <h2>Thank you 💗</h2>
-        <p>Your feedback has been emailed successfully. We appreciate your help!</p>
+        <h2>Thank you 💗</h2><p>Your feedback has been emailed successfully. We appreciate your help!</p>
         <button class="btn blue" onclick="go('home')">Back to Home</button>
       </div>
     </div>
   </section>
-
-  <section class="panel" style="text-align:center">
-    <h3>📢 Join Our Telegram Channel</h3>
-    <a class="btn blue" href="https://t.me/KnowledgeSmuggle" target="_blank" rel="noopener noreferrer">JOIN TELEGRAM</a>
-  </section>
 </main>
 
 <footer>
-  <p>Website by <strong>ER.SYED~MUBASHIR</strong></p>
-  <p>Independent educational resource. Not affiliated with JKSSB or any government department.</p>
-  <p>For educational purposes only.</p>
+  <p>Developed by <strong>Er. Syed Mubashir</strong> <span aria-label="verified">🔵</span></p>
+  <p>Independent educational resource. Not affiliated with JKSSB or any government department.<br>For educational purposes only.</p>
+  <p>Privacy Policy &nbsp;·&nbsp; Terms of Service &nbsp;·&nbsp; Contact</p>
 </footer>
 
 <div id="download-modal" role="dialog" aria-modal="true" aria-labelledby="download-title">
   <div class="animation-box">
     <h2 id="download-title">A little treat for you! 🍌</h2>
-    <div class="scene">
-      <div class="monkey" id="monkey">🐵</div>
-      <div class="banana" id="banana">🍌</div>
-    </div>
+    <div class="scene"><div class="monkey" id="monkey">🐵</div><div class="banana" id="banana">🍌</div></div>
     <h3 id="download-status">Preparing your PDF...</h3>
     <div class="progress"><span id="download-progress"></span></div>
     <p class="small">Please wait a moment...</p>
@@ -202,20 +231,12 @@ target="feedback-frame">
 
 <!-- Adsterra Popunder -->
 <script data-cfasync="false" src="https://accountut.com/1/07d2295f8a02d938c002ad10e7e9aa40"></script>
-
 <!-- Adsterra Social Bar -->
 <script data-cfasync="false" src="https://bellnewyork.org/14/8d0cb680e487a97a953ce0b5d46f8e20"></script>
-
 <!-- Adsterra 160x300 Banner -->
 <div class="ad-area">
   <script>
-    atOptions = {
-      'key' : '43bcfc2c4caca8f0d4f7ea163679fa2f',
-      'format' : 'iframe',
-      'height' : 300,
-      'width' : 160,
-      'params' : {}
-    };
+    atOptions = {'key':'43bcfc2c4caca8f0d4f7ea163679fa2f','format':'iframe','height':300,'width':160,'params':{}};
   </script>
   <script data-cfasync="false" src="https://bellnewyork.org/22/43bcfc2c4caca8f0d4f7ea163679fa2f"></script>
 </div>
@@ -226,207 +247,133 @@ const REPO = "Jkssb-mts-4th-class-2026-27-";
 const BRANCH = "main";
 const SITE_URL = "https://er-mubashir-hussain.github.io/Jkssb-mts-4th-class-2026-27-/";
 const API = `https://api.github.com/repos/${OWNER}/${REPO}/git/trees/${BRANCH}?recursive=1`;
-
 const folders = {
-  "general-awareness":"study-material/general-awareness/",
-  "english":"study-material/english/",
-  "reasoning":"study-material/reasoning/",
-  "numerical-ability":"study-material/numerical-ability/",
-  "computer":"study-material/computer/",
-  "pyq":"pyq/"
+  "general-awareness":"study-material/general-awareness/","english":"study-material/english/",
+  "reasoning":"study-material/reasoning/","numerical-ability":"study-material/numerical-ability/",
+  "computer":"study-material/computer/","pyq":"pyq/"
 };
-const names = {
-  "general-awareness":"General Awareness",
-  "english":"English",
-  "reasoning":"Reasoning",
-  "numerical-ability":"Numerical Ability",
-  "computer":"Computer",
-  "pyq":"Previous Year Papers"
-};
-
-let allPDFs = [];
-let currentCategory = "general-awareness";
-let downloadTimer = null;
+const names = {"general-awareness":"General Awareness","english":"English","reasoning":"Reasoning","numerical-ability":"Numerical Ability","computer":"Computer","pyq":"Previous Year Papers"};
+let allPDFs=[],currentCategory="general-awareness",downloadTimer=null;
 
 function go(page){
   document.querySelectorAll(".view").forEach(v=>v.classList.remove("active"));
-  const target = document.getElementById(page);
-  if(target) target.classList.add("active");
-  location.hash = page;
-  window.scrollTo({top:0,behavior:"smooth"});
+  const target=document.getElementById(page);if(target)target.classList.add("active");
+  document.querySelectorAll(".nav-btn").forEach(b=>b.classList.remove("active"));
+  const nav=document.getElementById("nav-"+page);if(nav)nav.classList.add("active");
+  location.hash=page;window.scrollTo({top:0,behavior:"smooth"});
 }
+function toggleTheme(){
+  document.body.classList.toggle("dark");
+  const dark=document.body.classList.contains("dark");
+  localStorage.setItem("jkssb-theme",dark?"dark":"light");
+  document.getElementById("theme-dot").textContent=dark?"☀️":"🌙";
+}
+(function(){if(localStorage.getItem("jkssb-theme")==="dark"){document.body.classList.add("dark");document.getElementById("theme-dot").textContent="☀️";}})();
 function openSubject(subject){
-  currentCategory = subject;
-  document.getElementById("subject-heading").textContent = names[subject] || "Study Material";
-  document.getElementById("subject-search").value = "";
-  renderPDFs();
-  go("materials");
+  currentCategory=subject;document.getElementById("subject-heading").textContent=names[subject]||"Study Material";
+  document.getElementById("subject-search").value="";renderPDFs();go("materials");
 }
-function fileURL(path){
-  return `https://github.com/${OWNER}/${REPO}/raw/refs/heads/${BRANCH}/${path.split("/").map(encodeURIComponent).join("/")}`;
-}
-function downloadURL(path){
-  return `https://github.com/${OWNER}/${REPO}/raw/refs/heads/${BRANCH}/${path.split("/").map(encodeURIComponent).join("/")}`;
-}
+function fileURL(path){return `https://github.com/${OWNER}/${REPO}/raw/refs/heads/${BRANCH}/${path.split("/").map(encodeURIComponent).join("/")}`;}
+function downloadURL(path){return `https://github.com/${OWNER}/${REPO}/raw/refs/heads/${BRANCH}/${path.split("/").map(encodeURIComponent).join("/")}`;}
 async function loadPDFs(){
-  const list = document.getElementById("pdf-list");
   try{
-    const response = await fetch(API);
-    if(!response.ok) throw new Error("GitHub API returned " + response.status);
-    const data = await response.json();
-    allPDFs = (data.tree || [])
-      .filter(item=>item.type==="blob" && item.path.toLowerCase().endsWith(".pdf"))
-      .map(item=>({path:item.path,name:item.path.split("/").pop()}));
-    renderPDFs();
+    const response=await fetch(API);if(!response.ok)throw new Error("GitHub API returned "+response.status);
+    const data=await response.json();
+    allPDFs=(data.tree||[]).filter(item=>item.type==="blob"&&item.path.toLowerCase().endsWith(".pdf"))
+      .map(item=>({path:item.path,name:item.path.split("/").pop()}));renderPDFs();
   }catch(error){
-    document.getElementById("pdf-list").innerHTML =
-      '<p class="empty">Could not load PDFs. Please refresh the page and try again.</p>';
-    document.getElementById("pyq-list").innerHTML =
-      '<p class="empty">Could not load previous papers.</p>';
+    document.getElementById("pdf-list").innerHTML='<p class="empty">Could not load PDFs. Please refresh the page and try again.</p>';
+    document.getElementById("pyq-list").innerHTML='<p class="empty">Could not load previous papers.</p>';
   }
 }
 function makeCard(file){
-  const card=document.createElement("article");
-  card.className="pdf-card";
-  const name=document.createElement("div");
-  name.className="pdf-name";
-  name.textContent=file.name.replace(/\.pdf$/i,"");
-  const actions=document.createElement("div");
-  actions.className="pdf-actions";
-
-  const view=document.createElement("a");
-  view.className="btn blue";view.textContent="VIEW PDF";
-  view.href=fileURL(file.path);view.target="_blank";view.rel="noopener noreferrer";
-
-  const down=document.createElement("button");
-  down.className="btn green";down.textContent="DOWNLOAD PDF";
-  down.onclick=()=>startDownload(file);
-
-  const share=document.createElement("button");
-  share.className="btn purple";share.textContent="SHARE MATERIAL";
-  share.onclick=()=>shareMaterial(file);
-
-  actions.append(view,down,share);
-  card.append(name,actions);
-  return card;
+  const card=document.createElement("article");card.className="pdf-card";
+  const name=document.createElement("div");name.className="pdf-name";name.textContent=file.name.replace(/\.pdf$/i,"");
+  const actions=document.createElement("div");actions.className="pdf-actions";
+  const view=document.createElement("a");view.className="btn blue";view.textContent="VIEW PDF";view.href=fileURL(file.path);view.target="_blank";view.rel="noopener noreferrer";
+  const down=document.createElement("button");down.className="btn green";down.textContent="DOWNLOAD PDF";down.onclick=()=>startDownload(file);
+  const share=document.createElement("button");share.className="btn purple";share.textContent="SHARE MATERIAL";share.onclick=()=>shareMaterial(file);
+  actions.append(view,down,share);card.append(name,actions);return card;
 }
 function renderInto(container,files){
-  container.innerHTML="";
-  if(!files.length){
-    container.innerHTML='<p class="empty">No PDF uploaded here yet. Please check again later.</p>';
-    return;
-  }
+  container.innerHTML="";if(!files.length){container.innerHTML='<p class="empty">No PDF uploaded here yet. Please check again later.</p>';return;}
   files.forEach(file=>container.appendChild(makeCard(file)));
 }
 function renderPDFs(){
   const subjectQuery=(document.getElementById("subject-search")?.value||"").toLowerCase();
   const pyqQuery=(document.getElementById("pyq-search")?.value||"").toLowerCase();
-  const subjectFiles=allPDFs.filter(f=>f.path.startsWith(folders[currentCategory]) &&
-    f.name.toLowerCase().includes(subjectQuery));
-  const pyqFiles=allPDFs.filter(f=>f.path.startsWith(folders.pyq) &&
-    f.name.toLowerCase().includes(pyqQuery));
-  renderInto(document.getElementById("pdf-list"),subjectFiles);
-  renderInto(document.getElementById("pyq-list"),pyqFiles);
+  const subjectFiles=allPDFs.filter(f=>f.path.startsWith(folders[currentCategory])&&f.name.toLowerCase().includes(subjectQuery));
+  const pyqFiles=allPDFs.filter(f=>f.path.startsWith(folders.pyq)&&f.name.toLowerCase().includes(pyqQuery));
+  renderInto(document.getElementById("pdf-list"),subjectFiles);renderInto(document.getElementById("pyq-list"),pyqFiles);
 }
 async function shareWebsite(){
   try{
-    if(navigator.share) await navigator.share({title:"JKSSB MTS Study Material",text:"Study material and previous papers for JKSSB MTS.",url:SITE_URL});
-    else {await navigator.clipboard.writeText(SITE_URL);alert("Website link copied!");}
-  }catch(e){if(e.name!=="AbortError") prompt("Copy website link:",SITE_URL);}
+    if(navigator.share)await navigator.share({title:"JKSSB MTS Study Material",text:"Study material and previous papers for JKSSB MTS.",url:SITE_URL});
+    else{await navigator.clipboard.writeText(SITE_URL);alert("Website link copied!");}
+  }catch(e){if(e.name!=="AbortError")prompt("Copy website link:",SITE_URL);}
 }
 async function shareMaterial(file){
   const url=fileURL(file.path);
   try{
-    if(navigator.share) await navigator.share({title:file.name,text:"JKSSB MTS study material PDF",url});
-    else {await navigator.clipboard.writeText(url);alert("PDF link copied!");}
-  }catch(e){if(e.name!=="AbortError") prompt("Copy PDF link:",url);}
+    if(navigator.share)await navigator.share({title:file.name,text:"JKSSB MTS study material PDF",url});
+    else{await navigator.clipboard.writeText(url);alert("PDF link copied!");}
+  }catch(e){if(e.name!=="AbortError")prompt("Copy PDF link:",url);}
 }
 function startDownload(file){
-  if(downloadTimer) clearInterval(downloadTimer);
-  const modal=document.getElementById("download-modal");
-  const status=document.getElementById("download-status");
-  const progress=document.getElementById("download-progress");
-  const monkey=document.getElementById("monkey");
-  const banana=document.getElementById("banana");
-  modal.classList.add("show");
-  progress.style.width="0%";
-  monkey.textContent="🐵";banana.textContent="🍌";
-  const start=performance.now();
-  const duration=4800;
+  if(downloadTimer)cancelAnimationFrame(downloadTimer);
+  const modal=document.getElementById("download-modal"),status=document.getElementById("download-status");
+  const progress=document.getElementById("download-progress"),monkey=document.getElementById("monkey"),banana=document.getElementById("banana");
+  modal.classList.add("show");progress.style.width="0%";monkey.textContent="🐵";banana.textContent="🍌";banana.style.opacity="1";banana.style.transform="";
+  const start=performance.now(),duration=4800;
   function frame(now){
-    const pct=Math.min((now-start)/duration,1);
-    progress.style.width=(pct*100)+"%";
+    const pct=Math.min((now-start)/duration,1);progress.style.width=(pct*100)+"%";
     if(pct<.35){status.textContent="Preparing your PDF...";monkey.textContent="🐵";banana.style.opacity="1";}
     else if(pct<.8){status.textContent="Enjoying a banana while preparing...";monkey.textContent="🐒";banana.style.transform="scale(.55) rotate(15deg)";banana.style.opacity=".8";}
     else if(pct<1){status.textContent="Almost ready...";monkey.textContent="🙉";banana.style.opacity="0";}
     else{
-      status.textContent="PDF Ready! ✓";
-      progress.style.width="100%";
-      monkey.textContent="🐵💚";
-      setTimeout(()=>{
-        modal.classList.remove("show");
-        const a=document.createElement("a");
-        a.href=downloadURL(file.path);
-        a.download=file.name;
-        a.rel="noopener";
-        document.body.appendChild(a);a.click();a.remove();
-        alert("Thank you 💗 for using this site! Happy studying and best of luck!");
-      },450);
-      return;
+      status.textContent="PDF Ready! ✓";progress.style.width="100%";
+      setTimeout(()=>{modal.classList.remove("show");const a=document.createElement("a");a.href=downloadURL(file.path);a.download=file.name;a.rel="noopener";document.body.appendChild(a);a.click();a.remove();alert("Thank you 💗 for using this site! Happy studying and best of luck!");},450);return;
     }
     downloadTimer=requestAnimationFrame(frame);
   }
   downloadTimer=requestAnimationFrame(frame);
 }
 
-/* Feedback: 150-word limit and verified backend response */
-const feedbackForm=document.getElementById("feedback-form");
-const messageBox=document.getElementById("fb-message");
-const wordCount=document.getElementById("word-count");
-const feedbackStatus=document.getElementById("feedback-status");
-const feedbackFrame=document.getElementById("feedback-frame");
-let feedbackPending=false;
-
-function countWords(value){
-  return value.trim() ? value.trim().split(/\s+/).length : 0;
-}
+/* Existing feedback form logic retained */
+const feedbackForm=document.getElementById("feedback-form"),messageBox=document.getElementById("fb-message");
+const wordCount=document.getElementById("word-count"),feedbackStatus=document.getElementById("feedback-status");
+const feedbackFrame=document.getElementById("feedback-frame");let feedbackPending=false;
+function countWords(value){return value.trim()?value.trim().split(/\s+/).length:0;}
 messageBox.addEventListener("input",()=>{
-  const count=countWords(messageBox.value);
-  wordCount.textContent=count+" / 150 words";
+  const count=countWords(messageBox.value);wordCount.textContent=count+" / 150 words";
   wordCount.style.color=count>150?"#dc2626":"#596273";
 });
 feedbackForm.addEventListener("submit",event=>{
   const count=countWords(messageBox.value);
-  if(count>150){
-    event.preventDefault();
-    feedbackStatus.textContent="Please keep your message within 150 words.";
-    return;
+  if(count>150){event.preventDefault();feedbackStatus.textContent="Please keep your message within 150 words.";return;}
+  if(!feedbackForm.reportValidity()){event.preventDefault();return;}
+  if(!feedbackForm.action||feedbackForm.action===location.href){
+    event.preventDefault();feedbackStatus.textContent="Feedback setup is not finished yet. Add your Apps Script Web App URL to the form action.";return;
   }
-  if(!feedbackForm.reportValidity()){
-    event.preventDefault();return;
-  }
-  if(!feedbackForm.action || feedbackForm.action===location.href){
-    event.preventDefault();
-    feedbackStatus.textContent="Feedback setup is not finished yet. Add your Apps Script Web App URL to the form action.";
-    return;
-  }
-  feedbackPending=true;
-  document.getElementById("feedback-submit").disabled=true;
+  feedbackPending=true;document.getElementById("feedback-submit").disabled=true;
   feedbackStatus.textContent="Sending your feedback securely...";
 });
 window.addEventListener("message",event=>{
-  if(event.source!==feedbackFrame.contentWindow) return;
-  if(!event.data || event.data.type!=="feedback-result") return;
-  feedbackPending=false;
-  document.getElementById("feedback-submit").disabled=false;
-  if(event.data.ok){
-    feedbackForm.style.display="none";
-    document.getElementById("feedback-thanks").classList.add("show");
-  }else{
-    feedbackStatus.textContent=event.data.message || "Could not send feedback. Please try again.";
-  }
+  if(event.source!==feedbackFrame.contentWindow)return;
+  if(!event.data||event.data.type!=="feedback-result")return;
+  feedbackPending=false;document.getElementById("feedback-submit").disabled=false;
+  if(event.data.ok){feedbackForm.style.display="none";document.getElementById("feedback-thanks").classList.add("show");}
+  else feedbackStatus.textContent=event.data.message||"Could not send feedback. Please try again.";
 });
-loadPDFs();
+function syncHash(){
+  const page=location.hash.replace("#","");if(["home","pyq","feedback","materials"].includes(page)){
+    document.querySelectorAll(".view").forEach(v=>v.classList.remove("active"));
+    document.getElementById(page).classList.add("active");
+    document.querySelectorAll(".nav-btn").forEach(b=>b.classList.remove("active"));
+    const nav=document.getElementById("nav-"+page);if(nav)nav.classList.add("active");
+  }
+}
+window.addEventListener("hashchange",syncHash);syncHash();loadPDFs();
 </script>
 </body>
 </html>
