@@ -3,1223 +3,427 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#F0E6FA">
-<meta name="description" content="Free JKSSB MTS 4th Class 2026-27 study material and previous year papers.">
-<title>JKSSB MTS 4TH CLASS 2026–27</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f0e6fa">
+<title>JKSSB MTS 4th Class 2026–27 | Study Material</title>
 <style>
 :root{
-  --peach:#FDBCB4;
-  --blue:#ADD8E6;
-  --mint:#98FF98;
-  --lavender:#E6E6FA;
-  --pink:#FFD1DC;
-  --sage:#B5EAD7;
-  --bg:#F0E6FA;
-  --text:#374151;
-  --shadow:inset -4px -4px 8px #00000012,8px 8px 16px #00000020;
-  --rim:4px solid #ffffffc9;
+  --bg:#f0e6fa;--pink:#fdbcb4;--blue:#add8e6;--green:#98ff98;
+  --lav:#e6e6fa;--text:#374151;--deep:#ec4899;
+  --shadow:8px 8px 18px #cfc3dc,-8px -8px 18px #fff;
 }
 *{box-sizing:border-box}
-body{
-  margin:0;
-  background:
-    radial-gradient(circle at 10% 10%,#ffe1e8,transparent 28%),
-    radial-gradient(circle at 90% 20%,#d8f0fa,transparent 28%),
-    var(--bg);
-  color:var(--text);
-  font-family:Nunito,Arial,sans-serif;
-}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:Arial,Helvetica,sans-serif;min-height:100vh}
 button,input,textarea{font:inherit}
-button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
-  outline:3px solid #6d28d9;
-  outline-offset:4px;
+button,a{ -webkit-tap-highlight-color:transparent}
+button{cursor:pointer}
+header{padding:20px 14px;text-align:center}
+.logo{width:90px;height:90px;object-fit:cover;border-radius:50%;
+  box-shadow:var(--shadow);border:5px solid #fff}
+h1{font-size:clamp(22px,5vw,34px);margin:12px 0 5px}
+.sub{margin:0;color:#596273}
+nav{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;padding:8px}
+.btn,.subject,.pdf-card,.panel,.feedback-card{
+  border:2px solid #ffffffb8;border-radius:22px;
+  box-shadow:var(--shadow);background:linear-gradient(145deg,#fff9,#e8def2);
 }
-.hidden{display:none!important}
-.page{width:min(1100px,93%);margin:auto}
-.topbar{
-  display:flex;align-items:center;justify-content:space-between;
-  flex-wrap:wrap;gap:12px;padding:18px 0
-}
-.brand{display:flex;align-items:center;gap:12px;font-weight:900}
-.logo{
-  width:58px;height:58px;object-fit:cover;border-radius:20px;
-  border:4px solid white;box-shadow:var(--shadow)
-}
-.brand small{display:block;font-size:12px}
-.btn,.telegram,.back-button,.action{
-  display:inline-flex;align-items:center;justify-content:center;
-  gap:7px;padding:12px 16px;border:var(--rim);
-  border-radius:17px;background:var(--blue);color:#263648;
-  font-weight:900;box-shadow:var(--shadow);cursor:pointer;
-  text-decoration:none;transition:transform .2s
-}
-.btn:hover,.telegram:hover,.action:hover{transform:scale(1.03)}
-.telegram{background:var(--sage)}
-.back-button{background:var(--peach)}
-.hero{
-  text-align:center;padding:45px 12px;margin:15px 0 25px;
-  border:var(--rim);border-radius:32px;
-  background:#ffffff80;box-shadow:var(--shadow)
-}
-.hero h1{
-  margin:0;color:#5b4b8a;font-size:clamp(38px,8vw,75px);
-  line-height:1.05;font-weight:900;text-shadow:3px 4px #add8e6
-}
-.hero p{font-weight:900;line-height:1.6}
-.marquee{
-  overflow:hidden;padding:12px;border:var(--rim);
-  border-radius:18px;background:var(--lavender);
-  font-weight:900;white-space:nowrap
-}
-.marquee span{display:inline-block;animation:scroll 20s linear infinite}
-@keyframes scroll{to{transform:translateX(-50%)}}
-.section-title{
-  display:inline-block;margin:30px 0 20px;padding:13px 20px;
-  border:var(--rim);border-radius:20px;background:var(--peach);
-  box-shadow:var(--shadow);font-weight:900
-}
-.subject-grid{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:18px
-}
-.subject-card{
-  text-align:left;min-height:140px;padding:22px;
-  border:var(--rim);border-radius:26px;background:var(--blue);
-  box-shadow:var(--shadow);cursor:pointer;color:var(--text);
-  transition:transform .2s
-}
-.subject-card:nth-child(2){background:var(--peach)}
-.subject-card:nth-child(3){background:var(--lavender)}
-.subject-card:nth-child(4){background:var(--mint)}
-.subject-card:nth-child(5){background:var(--sage)}
-.subject-card:nth-child(6){background:var(--pink)}
-.subject-card:hover{transform:translateY(-4px)}
-.subject-card h3{font-size:21px;margin:0 0 9px;font-weight:900}
-.subject-card p{font-weight:700}
-.share-website,.sponsored-box,.telegram-box{
-  margin:28px 0;padding:24px;text-align:center;
-  border:var(--rim);border-radius:27px;
-  box-shadow:var(--shadow);background:var(--lavender)
-}
-.share-website h2,.sponsored-box h2,.telegram-box h2{font-weight:900}
-.share-btn{background:var(--pink)}
-.sponsored-box{background:var(--peach)}
-.telegram-box{background:var(--mint)}
-.content-view{min-height:50vh}
-.view-heading{
-  margin:25px 0;padding:22px;border:var(--rim);
-  border-radius:25px;background:var(--lavender);box-shadow:var(--shadow)
-}
-.view-heading h1{margin:0 0 8px;color:#51447d}
-.back-row{margin:20px 0}
-.search-box{
-  margin:20px 0;padding:18px;border:var(--rim);
-  border-radius:22px;background:#ffffffb0;box-shadow:var(--shadow)
-}
-.search-box label{display:block;margin-bottom:8px;font-weight:900}
-.search{
-  width:100%;padding:14px;border:3px solid white;
-  border-radius:16px;background:var(--lavender);font-size:16px
-}
-.paper-list{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
-  gap:18px
-}
-.paper{
-  padding:20px;border:var(--rim);border-radius:24px;
-  background:var(--sage);box-shadow:var(--shadow);overflow-wrap:anywhere
-}
-.paper:nth-child(even){background:var(--peach)}
-.paper h3{font-size:17px;line-height:1.5}
-.paper-actions{display:flex;flex-wrap:wrap;gap:9px}
-.action{font-size:12px;background:var(--lavender);padding:10px}
-.download-action{background:var(--pink)}
-.status,.empty-message{
-  margin:20px 0;padding:17px;border:var(--rim);
-  border-radius:20px;background:#ffffffb9;font-weight:800
-}
-.ad-box{
-  min-height:70px;margin:25px 0;padding:15px;text-align:center;
-  border:3px dashed #aaa;border-radius:20px;background:#ffffff80
-}
-.ad-label{font-size:11px;font-weight:900}
-.feedback-card{
-  max-width:650px;margin:25px auto;padding:24px;
-  border:var(--rim);border-radius:28px;
-  background:#ffffffa8;box-shadow:var(--shadow)
-}
-.feedback-card label{
-  display:block;margin:15px 0 7px;font-weight:900
-}
+.btn{padding:11px 17px;color:var(--text);font-weight:bold}
+.btn:active,.subject:active{transform:scale(.97)}
+.btn.primary{background:var(--pink)}
+.btn.blue{background:var(--blue)}
+.btn.green{background:var(--green)}
+.btn.purple{background:var(--lav)}
+main{max-width:1000px;margin:auto;padding:12px}
+.view{display:none}
+.view.active{display:block}
+.section-title{text-align:center;margin:15px 0 20px}
+.subject-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:17px}
+.subject{padding:23px 12px;text-align:center;cursor:pointer;min-height:135px;
+  color:var(--text);font-weight:bold;transition:transform .2s}
+.subject .emoji{display:block;font-size:34px;margin-bottom:10px}
+.panel{padding:18px;margin:15px 0}
+.search{width:100%;padding:14px;border:2px solid #fff;border-radius:15px;
+  background:#fff9;outline:none;margin:12px 0}
+.search:focus,input:focus,textarea:focus,button:focus-visible,a:focus-visible{
+  outline:3px solid #9b59b6;outline-offset:3px}
+.pdf-list{display:grid;gap:13px}
+.pdf-card{padding:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+  justify-content:space-between}
+.pdf-name{font-weight:bold;overflow-wrap:anywhere;flex:1 1 180px}
+.pdf-actions{display:flex;flex-wrap:wrap;gap:8px}
+.small{font-size:13px;color:#596273}
+.empty{text-align:center;padding:25px}
+.ad-area{text-align:center;margin:20px auto;overflow:hidden;max-width:100%}
+.sponsored{display:inline-block;text-decoration:none;color:#fff;background:#ec4899;
+  padding:13px 20px;border-radius:15px;font-weight:bold}
+footer{text-align:center;padding:28px 12px;font-size:13px}
+footer a{color:#7c3aed}
+.feedback-card{padding:20px;max-width:600px;margin:20px auto}
+.feedback-card label{display:block;font-weight:bold;margin:13px 0 6px}
 .feedback-card input,.feedback-card textarea{
-  display:block;width:100%;padding:13px 15px;
-  border:3px solid white;border-radius:15px;
-  background:var(--lavender);color:var(--text)
-}
-.feedback-card textarea{min-height:140px;resize:vertical}
-.word-count{margin-top:6px;text-align:right;font-size:12px;font-weight:800}
-.feedback-status{margin-top:14px;font-weight:900;line-height:1.5}
-footer{
-  margin-top:35px;padding:28px 15px;text-align:center;
-  background:#e2d8f3;font-size:13px;font-weight:700;line-height:1.9
-}
-
-/* DOWNLOAD ANIMATION */
-
-.download-overlay{
-  position:fixed;inset:0;z-index:99999;
-  display:none;align-items:center;justify-content:center;
-  padding:14px;background:#070b18ed;
-  backdrop-filter:blur(13px);
-  -webkit-backdrop-filter:blur(13px)
-}
-.download-overlay.active{display:flex}
-.download-card{
-  width:min(430px,100%);padding:23px 18px 25px;
-  position:relative;overflow:hidden;text-align:center;
-  border:1px solid #ffffff28;border-radius:30px;
-  background:linear-gradient(145deg,#1b2941,#090f1d);
-  box-shadow:0 25px 90px #0009,0 0 35px #8b5cf633;
-  color:#f8fafc
-}
-.download-card:before{
-  content:"";position:absolute;width:260px;height:260px;
-  top:-160px;left:50%;transform:translateX(-50%);
-  border-radius:50%;background:#8b5cf6;filter:blur(90px);opacity:.35
-}
-.modal-title{position:relative;margin:0 0 4px;font-size:21px;font-weight:900}
-.modal-subtitle{position:relative;margin:0 0 10px;color:#aab7d1;font-size:12px;font-weight:700}
-.file-name{
-  position:relative;max-width:100%;overflow-wrap:anywhere;
-  margin:8px auto 12px;color:#dbeafe;font-size:12px;font-weight:800
-}
-.animation-stage{
-  position:relative;width:270px;height:270px;max-width:100%;margin:0 auto
-}
-.progress-svg{
-  position:absolute;inset:0;width:100%;height:100%;
-  transform:rotate(-90deg);overflow:visible
-}
-.progress-track{fill:none;stroke:#ffffff13;stroke-width:8}
-.progress-value{
-  fill:none;stroke:#a78bfa;stroke-width:8;
-  stroke-linecap:round;stroke-dasharray:565.5;
-  stroke-dashoffset:565.5;
-  filter:drop-shadow(0 0 8px #a78bfa)
-}
-.progress-value.ready{
-  stroke:#22c55e;filter:drop-shadow(0 0 11px #22c55e)
-}
-.progress-number{
-  position:absolute;top:24px;left:0;width:100%;
-  color:white;font-size:20px;font-weight:900
-}
-.monkey-svg{
-  position:absolute;width:215px;height:215px;
-  left:50%;top:43px;transform:translateX(-50%);
-  overflow:visible
-}
-.thought{
-  position:absolute;right:-5px;top:65px;padding:8px 12px;
-  border-radius:17px;background:#fff;color:#253044;
-  font-size:14px;font-weight:900;box-shadow:0 5px 20px #0005;
-  opacity:0;transform:scale(.6) translateY(12px);pointer-events:none
-}
-.thought:after{
-  content:"";position:absolute;bottom:-7px;left:18px;
-  width:14px;height:14px;background:white;transform:rotate(45deg)
-}
-.thought.show{animation:bubble .6s ease forwards}
-.thought.hide{opacity:0;transition:opacity .3s}
-@keyframes bubble{
-  0%{opacity:0;transform:scale(.5) translateY(15px)}
-  65%{opacity:1;transform:scale(1.12) translateY(-4px)}
-  100%{opacity:1;transform:scale(1) translateY(0)}
-}
-.status-text{
-  position:relative;margin:5px 0 14px;
-  color:#c4b5fd;font-size:14px;font-weight:900
-}
-.sparkle{position:absolute;inset:0;pointer-events:none;opacity:0}
-.sparkle.show{animation:sparkleBurst .8s ease-out}
-.sparkle i{
-  position:absolute;font-style:normal;font-size:23px;
-  animation:starFly .8s ease-out forwards
-}
-@keyframes starFly{
-  from{opacity:0;transform:translate(0,0) scale(.2)}
-  30%{opacity:1}
-  to{opacity:0;transform:translate(var(--x),var(--y)) scale(1.3)}
-}
-@keyframes sparkleBurst{0%{opacity:0}20%{opacity:1}100%{opacity:0}}
-.check-badge{
-  position:absolute;right:29px;bottom:23px;width:44px;height:44px;
-  display:flex;align-items:center;justify-content:center;
-  border-radius:50%;background:#22c55e;color:white;
-  font-size:27px;font-weight:900;border:4px solid white;
-  box-shadow:0 0 20px #22c55e88;opacity:0;transform:scale(.2)
-}
-.check-badge.show{animation:checkPop .45s cubic-bezier(.2,1.7,.4,1) forwards}
-@keyframes checkPop{to{opacity:1;transform:scale(1)}}
-.thank-you{
-  display:none;position:relative;margin-top:15px;padding:14px;
-  border-radius:16px;background:#ffffff12;border:1px solid #ffffff25;
-  color:#fbcfe8;font-weight:900;font-size:15px;line-height:1.5
-}
-.thank-you.show{display:block;animation:checkPop .4s ease}
-.modal-close{
-  position:absolute;right:13px;top:11px;z-index:2;
-  width:33px;height:33px;border:1px solid #ffffff30;
-  border-radius:50%;background:#ffffff12;color:white;
-  font-size:19px;cursor:pointer
-}
-@media(max-width:450px){
-  .animation-stage{width:245px;height:245px}
-  .monkey-svg{width:198px;height:198px}
-  .thought{right:-8px;top:58px}
-}
+  width:100%;padding:13px;border:2px solid #fff;border-radius:13px;
+  background:#ffffffc9;color:var(--text)}
+.feedback-card textarea{min-height:130px;resize:vertical}
+.word-count{font-size:13px;text-align:right;margin-top:5px}
+#feedback-status{margin-top:12px;font-weight:bold}
+.thankyou{display:none;text-align:center;padding:24px}
+.thankyou.show{display:block}
+#download-modal{display:none;position:fixed;inset:0;background:#20152dcc;
+  z-index:9999;align-items:center;justify-content:center;padding:18px}
+#download-modal.show{display:flex}
+.animation-box{width:min(420px,100%);padding:22px;text-align:center;
+  background:var(--bg);border:3px solid white;border-radius:28px;box-shadow:0 20px 60px #0006}
+.scene{height:210px;position:relative;display:flex;align-items:center;justify-content:center}
+.monkey{font-size:100px;animation:chew .55s ease-in-out infinite alternate}
+.banana{font-size:62px;position:absolute;right:14%;top:45px;
+  animation:banana 1s ease-in-out infinite alternate}
+.progress{height:13px;background:#d7cde0;border-radius:20px;overflow:hidden;margin:15px 0}
+.progress span{display:block;width:0;height:100%;background:#22c55e;border-radius:20px}
+@keyframes chew{from{transform:rotate(-4deg) translateY(2px)}to{transform:rotate(4deg) translateY(-3px)}}
+@keyframes banana{from{transform:rotate(-12deg)}to{transform:rotate(12deg) scale(.92)}}
 @media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important}
-  .marquee span{animation:none}
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
 </style>
 </head>
-
 <body>
-<div class="page">
 
-<header class="topbar">
-  <div class="brand">
-    <img class="logo"
-      src="https://ik.imagekit.io/OmniAPKlibrary/cropped_circle_image%20(1).png"
-      alt="Website logo">
-    <div>JKSSB MTS<small>4TH CLASS 2026–27</small></div>
-  </div>
-  <a class="telegram" href="https://t.me/KnowledgeSmuggle"
-     target="_blank" rel="noopener noreferrer">JOIN TELEGRAM 🚀</a>
+<header>
+  <img class="logo" src="https://ik.imagekit.io/OmniAPKlibrary/cropped_circle_image%20(1).png" alt="Website logo">
+  <h1>JKSSB MTS 4th Class 2026–27</h1>
+  <p class="sub">Study Material • Previous Year Papers • Preparation</p>
 </header>
 
-<section class="hero" id="hero">
-  <h1>JKSSB MTS<br>4TH CLASS</h1>
-  <p>2026–27 EXAM PREPARATION HUB<br>STUDY • PRACTICE • CRACK IT!</p>
-</section>
+<nav>
+  <button class="btn primary" onclick="go('home')">Home</button>
+  <button class="btn blue" onclick="go('pyq')">Previous Papers</button>
+  <button class="btn purple" onclick="go('feedback')">Feedback</button>
+  <button class="btn green" onclick="shareWebsite()">Share Website</button>
+</nav>
 
-<div class="marquee" id="marquee">
-  <span>🌸 FREE STUDY MATERIAL ✨ PREVIOUS YEAR PAPERS 📚 PDF DOWNLOAD 💜 JOIN TELEGRAM 🚀　 🌸 FREE STUDY MATERIAL ✨ PREVIOUS YEAR PAPERS 📚 PDF DOWNLOAD 💜 JOIN TELEGRAM 🚀</span>
-</div>
+<main>
+  <section id="home" class="view active">
+    <h2 class="section-title">📚 Choose Your Subject</h2>
+    <div class="subject-grid">
+      <button class="subject" onclick="openSubject('general-awareness')"><span class="emoji">🌍</span>General Awareness</button>
+      <button class="subject" onclick="openSubject('english')"><span class="emoji">📖</span>English</button>
+      <button class="subject" onclick="openSubject('reasoning')"><span class="emoji">🧠</span>Reasoning</button>
+      <button class="subject" onclick="openSubject('numerical-ability')"><span class="emoji">🔢</span>Numerical Ability</button>
+      <button class="subject" onclick="openSubject('computer')"><span class="emoji">💻</span>Computer</button>
+    </div>
 
-<main id="home-view">
-  <h2 class="section-title">📚 CHOOSE YOUR SUBJECT</h2>
+    <div class="panel" style="text-align:center">
+      <h3>💗 Share Our Website</h3>
+      <p>Help other students find useful study material.</p>
+      <button class="btn primary" onclick="shareWebsite()">SHARE WEBSITE</button>
+    </div>
 
-  <section class="subject-grid">
-    <button class="subject-card" data-open="general-awareness">
-      <h3>🌍 General Awareness</h3><p>GK and study PDFs</p>
-    </button>
-    <button class="subject-card" data-open="english">
-      <h3>🔤 English</h3><p>Grammar and vocabulary</p>
-    </button>
-    <button class="subject-card" data-open="reasoning">
-      <h3>🧠 Reasoning</h3><p>Notes and practice PDFs</p>
-    </button>
-    <button class="subject-card" data-open="numerical-ability">
-      <h3>🔢 Numerical Ability</h3><p>Maths notes and practice</p>
-    </button>
-    <button class="subject-card" data-open="computer">
-      <h3>💻 Computer</h3><p>Computer awareness material</p>
-    </button>
-    <button class="subject-card" data-open="pyq">
-      <h3>📂 Previous Year Papers</h3><p>Previous year question papers</p>
-    </button>
+    <div class="ad-area">
+      <a class="sponsored" href="https://ardance.org/4/0f54fb9302ccd2f55e135d97a55e66b3"
+         target="_blank" rel="sponsored noopener noreferrer">Sponsored Visit</a>
+      <p class="small">Sponsored link</p>
+    </div>
   </section>
 
-  <section class="share-website">
-    <h2>💜 SHARE OUR WEBSITE</h2>
-    <p>Help other JKSSB MTS aspirants find free study material!</p>
-    <button class="btn share-btn" id="share-website">📤 SHARE WEBSITE</button>
+  <section id="materials" class="view">
+    <button class="btn" onclick="go('home')">← Back to Home</button>
+    <h2 id="subject-heading" class="section-title">Study Material</h2>
+    <input id="subject-search" class="search" type="search" placeholder="Search PDFs..." oninput="renderPDFs()">
+    <div class="ad-area">
+      <script async fetchpriority="high" data-cfasync="false" src="https://bellnewyork.org/21/e2abbe4405daea1c13d24984999c001c"></script>
+      <div id="container-e2abbe4405daea1c13d24984999c001c"></div>
+    </div>
+    <div id="pdf-list" class="pdf-list"><p class="empty">Loading PDFs...</p></div>
   </section>
 
-  <section class="sponsored-box">
-    <h2>✨ SPONSORED VISIT</h2>
-    <p>Visit our sponsored partner link.</p>
-    <a class="btn" href="https://ardance.org/4/0f54fb9302ccd2f55e135d97a55e66b3"
-       target="_blank" rel="sponsored noopener noreferrer">SPONSORED VISIT ↗</a>
+  <section id="pyq" class="view">
+    <button class="btn" onclick="go('home')">← Back to Home</button>
+    <h2 class="section-title">📝 Previous Year Papers</h2>
+    <input id="pyq-search" class="search" type="search" placeholder="Search previous papers..." oninput="renderPDFs()">
+    <div id="pyq-list" class="pdf-list"><p class="empty">Loading papers...</p></div>
   </section>
 
-  <div class="ad-box">
-    <span class="ad-label">ADVERTISEMENT</span>
-    <div id="container-e2abbe4405daea1c13d24984999c001c"></div>
-  </div>
+  <section id="feedback" class="view">
+    <button class="btn" onclick="go('home')">← Back to Home</button>
+    <h2 class="section-title">💌 Send Your Feedback</h2>
+    <div class="feedback-card">
+      <p>Share your suggestions, report a problem or tell us how we can improve.</p>
+      <form id="feedback-form" method="POST" target="feedback-frame">
+        <label for="fb-name">Your Name</label>
+        <input id="fb-name" name="name" type="text" maxlength="80" required placeholder="Enter your name">
 
-  <section class="telegram-box">
-    <h2>JOIN OUR TELEGRAM! 📢</h2>
-    <p>Get new study material and PDF updates.</p>
-    <a class="telegram" href="https://t.me/KnowledgeSmuggle"
-       target="_blank" rel="noopener noreferrer">JOIN KNOWLEDGE SMUGGLE 🚀</a>
+        <label for="fb-email">Your Email</label>
+        <input id="fb-email" name="email" type="email" maxlength="150" required placeholder="Enter your email">
+
+        <label for="fb-message">Your Message (maximum 150 words)</label>
+        <textarea id="fb-message" name="message" maxlength="3000" required placeholder="Write your feedback..."></textarea>
+        <div class="word-count" id="word-count">0 / 150 words</div>
+
+        <button class="btn primary" id="feedback-submit" type="submit">SEND FEEDBACK</button>
+        <p id="feedback-status" role="status" aria-live="polite"></p>
+      </form>
+      <iframe name="feedback-frame" id="feedback-frame" title="Feedback submission" style="display:none"></iframe>
+      <div class="thankyou" id="feedback-thanks">
+        <h2>Thank you 💗</h2>
+        <p>Your feedback has been emailed successfully. We appreciate your help!</p>
+        <button class="btn blue" onclick="go('home')">Back to Home</button>
+      </div>
+    </div>
   </section>
 
-  <section class="share-website">
-    <h2>💌 YOUR FEEDBACK MATTERS</h2>
-    <p>Help us improve the website. Share your suggestions with us.</p>
-    <button class="btn" id="open-feedback">SEND FEEDBACK ✍️</button>
+  <section class="panel" style="text-align:center">
+    <h3>📢 Join Our Telegram Channel</h3>
+    <a class="btn blue" href="https://t.me/KnowledgeSmuggle" target="_blank" rel="noopener noreferrer">JOIN TELEGRAM</a>
   </section>
 </main>
-
-<main id="content-view" class="content-view hidden">
-  <div class="back-row">
-    <button class="back-button" id="back-home">← BACK TO HOME</button>
-  </div>
-  <section class="view-heading">
-    <h1 id="view-title">SUBJECT</h1>
-    <p id="view-description">Study material and PDFs</p>
-  </section>
-  <section class="search-box">
-    <label for="pdf-search">🔎 SEARCH YOUR PDF</label>
-    <input id="pdf-search" class="search" type="search"
-      placeholder="Search PDF name...">
-  </section>
-  <section id="pdf-list" class="paper-list"></section>
-  <div id="view-status" class="status" role="status" aria-live="polite">Loading PDFs...</div>
-  <div class="ad-box">
-    <span class="ad-label">ADVERTISEMENT</span>
-    <div id="banner-ad-container"></div>
-  </div>
-  <section class="telegram-box">
-    <h2>NEED MORE MATERIAL? 📚</h2>
-    <p>Join our Telegram channel for updates.</p>
-    <a class="telegram" href="https://t.me/KnowledgeSmuggle"
-       target="_blank" rel="noopener noreferrer">JOIN TELEGRAM 🚀</a>
-  </section>
-  <button class="back-button" id="back-home-bottom">← BACK TO HOME</button>
-</main>
-
-<!-- FEEDBACK PAGE -->
-<main id="feedback-view" class="hidden">
-  <div class="back-row">
-    <button class="back-button" id="feedback-back">← BACK TO HOME</button>
-  </div>
-
-  <section class="view-heading">
-    <h1>💌 SEND YOUR FEEDBACK</h1>
-    <p>Your suggestions help us make this study website better.</p>
-  </section>
-
-  <form class="feedback-card" id="feedback-form"
-        method="POST" target="feedback-frame">
-
-    <label for="feedback-name">Your Name</label>
-    <input id="feedback-name" name="name" type="text"
-           maxlength="80" required placeholder="Enter your name">
-
-    <label for="feedback-email">Your Email</label>
-    <input id="feedback-email" name="email" type="email"
-           maxlength="120" required placeholder="Enter your email">
-
-    <label for="feedback-message">Your Message</label>
-    <textarea id="feedback-message" name="message"
-      maxlength="3000" required
-      placeholder="Write your suggestions (maximum 150 words)..."></textarea>
-
-    <div class="word-count" id="word-count">0 / 150 words</div>
-
-    <button class="btn" type="submit" id="feedback-submit">
-      SEND FEEDBACK 💗
-    </button>
-
-    <div class="feedback-status" id="feedback-status"
-         role="status" aria-live="polite"></div>
-  </form>
-
-  <iframe name="feedback-frame" id="feedback-frame"
-          title="Feedback submission" hidden></iframe>
-</main>
-
-</div>
 
 <footer>
-  <strong>JKSSB MTS 4TH CLASS 2026–27</strong><br>
-  Made with ❤️ by ER.SYED~MUBASHIR<br>
-  Independent educational resource. Not affiliated with JKSSB or any government authority.
+  <p>Website by <strong>ER.SYED~MUBASHIR</strong></p>
+  <p>Independent educational resource. Not affiliated with JKSSB or any government department.</p>
+  <p>For educational purposes only.</p>
 </footer>
 
-
-<!-- DOWNLOAD ANIMATION POPUP -->
-
-<div class="download-overlay" id="download-overlay"
-     role="dialog" aria-modal="true" aria-labelledby="modal-title">
-
-  <div class="download-card">
-    <button class="modal-close" id="close-modal" aria-label="Close">×</button>
-
-    <h2 class="modal-title" id="modal-title">🐒 Preparing your PDF!</h2>
-    <p class="modal-subtitle">A little monkey magic is on the way 💗</p>
-    <div class="file-name" id="modal-file-name"></div>
-
-    <div class="animation-stage">
-      <svg class="progress-svg" viewBox="0 0 200 200" aria-hidden="true">
-        <circle class="progress-track" cx="100" cy="100" r="90"/>
-        <circle class="progress-value" id="progress-ring" cx="100" cy="100" r="90"/>
-      </svg>
-
-      <div class="progress-number" id="progress-number">0%</div>
-
-      <!-- TEXTURED MONKEY AND BANANA SVG -->
-      <svg class="monkey-svg" viewBox="0 0 220 220"
-           role="img" aria-label="Monkey peeling and eating a banana">
-
-        <defs>
-          <radialGradient id="fur" cx="32%" cy="23%" r="78%">
-            <stop offset="0" stop-color="#e9b77a"/>
-            <stop offset=".25" stop-color="#c17a42"/>
-            <stop offset=".65" stop-color="#75401f"/>
-            <stop offset="1" stop-color="#27150f"/>
-          </radialGradient>
-
-          <radialGradient id="face" cx="34%" cy="23%" r="78%">
-            <stop offset="0" stop-color="#fff0d5"/>
-            <stop offset=".42" stop-color="#e8b98b"/>
-            <stop offset=".82" stop-color="#bd8054"/>
-            <stop offset="1" stop-color="#76442e"/>
-          </radialGradient>
-
-          <radialGradient id="ear" cx="35%" cy="30%">
-            <stop offset="0" stop-color="#f7c9a6"/>
-            <stop offset=".65" stop-color="#c17d59"/>
-            <stop offset="1" stop-color="#643623"/>
-          </radialGradient>
-
-          <radialGradient id="banana" cx="25%" cy="18%" r="85%">
-            <stop offset="0" stop-color="#fffbd0"/>
-            <stop offset=".18" stop-color="#fff09a"/>
-            <stop offset=".48" stop-color="#ffd52e"/>
-            <stop offset=".78" stop-color="#eaa916"/>
-            <stop offset="1" stop-color="#9c5b0b"/>
-          </radialGradient>
-
-          <linearGradient id="peel" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#fff39a"/>
-            <stop offset=".38" stop-color="#f5cd32"/>
-            <stop offset=".72" stop-color="#dca51b"/>
-            <stop offset="1" stop-color="#8c5813"/>
-          </linearGradient>
-
-          <radialGradient id="belly" cx="30%" cy="22%">
-            <stop offset="0" stop-color="#ffe7c6"/>
-            <stop offset=".65" stop-color="#d49b6d"/>
-            <stop offset="1" stop-color="#815032"/>
-          </radialGradient>
-
-          <radialGradient id="eye" cx="30%" cy="23%">
-            <stop offset="0" stop-color="#ffffff"/>
-            <stop offset=".15" stop-color="#b9e6ff"/>
-            <stop offset=".38" stop-color="#233d62"/>
-            <stop offset="1" stop-color="#020617"/>
-          </radialGradient>
-
-          <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
-            <feGaussianBlur stdDeviation="4"/>
-          </filter>
-
-          <filter id="furTexture">
-            <feTurbulence type="fractalNoise" baseFrequency=".75"
-              numOctaves="3" seed="8" result="noise"/>
-            <feColorMatrix in="noise" type="saturate" values="0"/>
-            <feComponentTransfer>
-              <feFuncA type="table" tableValues="0 .13"/>
-            </feComponentTransfer>
-            <feBlend in="SourceGraphic" mode="soft-light"/>
-          </filter>
-
-          <filter id="bananaTexture">
-            <feTurbulence type="fractalNoise" baseFrequency=".035"
-              numOctaves="2" seed="5" result="grain"/>
-            <feColorMatrix in="grain" type="saturate" values="0"/>
-            <feComponentTransfer>
-              <feFuncA type="table" tableValues="0 .18"/>
-            </feComponentTransfer>
-            <feBlend in="SourceGraphic" mode="soft-light"/>
-          </filter>
-
-          <clipPath id="headClip">
-            <ellipse cx="110" cy="92" rx="62" ry="65"/>
-          </clipPath>
-        </defs>
-
-        <!-- Ground contact shadow -->
-        <ellipse cx="111" cy="197" rx="68" ry="9"
-          fill="#000" opacity=".48" filter="url(#softShadow)"/>
-
-        <!-- Body -->
-        <path d="M70 137 Q48 147 54 180 Q76 204 111 194 Q150 205 164 176 Q163 146 143 137Z"
-          fill="url(#fur)" stroke="#392014" stroke-width="2"/>
-        <ellipse cx="108" cy="165" rx="31" ry="34" fill="url(#belly)"/>
-        <path d="M83 151 Q105 141 132 153"
-          stroke="#fff0d5" stroke-width="3" opacity=".23" fill="none"/>
-
-        <!-- Ears -->
-        <g class="monkey-head" id="monkey-head">
-          <circle cx="53" cy="84" r="24" fill="url(#fur)" stroke="#422316" stroke-width="2"/>
-          <circle cx="53" cy="84" r="14" fill="url(#ear)"/>
-          <circle cx="166" cy="84" r="24" fill="url(#fur)" stroke="#422316" stroke-width="2"/>
-          <circle cx="166" cy="84" r="14" fill="url(#ear)"/>
-
-          <!-- Head and fur texture -->
-          <ellipse cx="110" cy="92" rx="62" ry="65"
-            fill="url(#fur)" stroke="#351c12" stroke-width="2"/>
-          <ellipse cx="110" cy="92" rx="62" ry="65"
-            fill="url(#fur)" filter="url(#furTexture)" opacity=".9"
-            clip-path="url(#headClip)"/>
-
-          <!-- Face mask -->
-          <ellipse cx="110" cy="105" rx="48" ry="46"
-            fill="url(#face)" stroke="#8a5436" stroke-width="1.4"/>
-
-          <!-- Brow shadows -->
-          <path d="M75 82 Q91 70 105 82 M116 82 Q133 70 146 82"
-            stroke="#663b28" stroke-width="5" stroke-linecap="round" fill="none"/>
-
-          <!-- Eyes -->
-          <g id="monkey-eyes">
-            <ellipse cx="91" cy="92" rx="10" ry="13" fill="#fff"/>
-            <ellipse cx="130" cy="92" rx="10" ry="13" fill="#fff"/>
-            <ellipse cx="93" cy="94" rx="6.5" ry="9" fill="url(#eye)"/>
-            <ellipse cx="128" cy="94" rx="6.5" ry="9" fill="url(#eye)"/>
-            <circle cx="91" cy="90" r="3" fill="#fff"/>
-            <circle cx="126" cy="90" r="3" fill="#fff"/>
-            <circle cx="97" cy="97" r="1.5" fill="#fff"/>
-            <circle cx="133" cy="97" r="1.5" fill="#fff"/>
-          </g>
-
-          <!-- Muzzle -->
-          <ellipse cx="110" cy="119" rx="30" ry="21" fill="#f2c59e"/>
-          <ellipse cx="110" cy="111" rx="9" ry="6" fill="#563329"/>
-          <path d="M110 116 Q108 127 100 127 M110 116 Q112 127 120 127"
-            stroke="#754332" stroke-width="2.3" fill="none" stroke-linecap="round"/>
-          <path id="monkey-smile" d="M94 132 Q110 143 126 132"
-            stroke="#683a32" stroke-width="3" fill="none" stroke-linecap="round"/>
-        </g>
-
-        <!-- Left arm -->
-        <path d="M73 150 Q47 152 49 177 Q53 188 65 179 L91 159"
-          fill="none" stroke="#744020" stroke-width="18" stroke-linecap="round"/>
-        <path d="M73 150 Q54 155 53 174"
-          fill="none" stroke="#e0a267" stroke-width="4" opacity=".5" stroke-linecap="round"/>
-
-        <!-- Right arm -->
-        <path id="right-arm" d="M140 151 Q164 144 170 119"
-          fill="none" stroke="#8c552e" stroke-width="18" stroke-linecap="round"/>
-        <path d="M144 150 Q160 143 167 123"
-          fill="none" stroke="#e4a46b" stroke-width="4" opacity=".55" stroke-linecap="round"/>
-        <circle cx="169" cy="118" r="10" fill="#d99a6a"/>
-
-        <!-- Banana -->
-        <g id="banana-group" filter="url(#bananaTexture)">
-          <path d="M145 105 Q171 85 184 111 Q183 151 148 172 Q130 182 116 163 Q141 155 153 133 Q160 118 145 105Z"
-            fill="url(#banana)" stroke="#a76a10" stroke-width="2"/>
-          <path d="M150 110 Q164 112 167 128 Q162 151 140 164"
-            fill="none" stroke="#fff9c7" stroke-width="4" opacity=".85" stroke-linecap="round"/>
-          <path d="M147 119 Q158 126 151 143"
-            fill="none" stroke="#d39b15" stroke-width="1.5" opacity=".5"/>
-          <path d="M145 105 Q140 98 146 94 L154 100 L151 109Z" fill="#5d7b31"/>
-          <path d="M181 110 Q190 107 189 116 Q186 124 181 121Z" fill="#634225"/>
-
-          <!-- Peel flaps -->
-          <path class="peel-left" id="peel-left"
-            d="M145 107 Q124 119 131 151 Q132 166 120 176 Q109 180 111 165 Q113 132 145 105Z"
-            fill="url(#peel)" stroke="#b47a12" stroke-width="2"/>
-          <path class="peel-right" id="peel-right"
-            d="M151 108 Q174 121 170 150 Q169 163 179 171 Q190 174 188 161 Q185 127 151 104Z"
-            fill="url(#peel)" stroke="#b47a12" stroke-width="2"/>
-          <path d="M139 119 Q128 142 121 167 M158 118 Q174 145 181 164"
-            stroke="#fff3a3" stroke-width="2" opacity=".7" fill="none"/>
-        </g>
-      </svg>
-
-      <div class="thought" id="thought">Yammy! 😀</div>
-
-      <div class="sparkle" id="sparkle">
-        <i style="left:15%;top:25%;--x:-20px;--y:-35px">✨</i>
-        <i style="left:80%;top:28%;--x:22px;--y:-35px">⭐</i>
-        <i style="left:20%;top:75%;--x:-25px;--y:20px">💫</i>
-        <i style="left:82%;top:75%;--x:25px;--y:20px">✨</i>
-      </div>
-
-      <div class="check-badge" id="check-badge">✓</div>
+<div id="download-modal" role="dialog" aria-modal="true" aria-labelledby="download-title">
+  <div class="animation-box">
+    <h2 id="download-title">A little treat for you! 🍌</h2>
+    <div class="scene">
+      <div class="monkey" id="monkey">🐵</div>
+      <div class="banana" id="banana">🍌</div>
     </div>
-
-    <div class="status-text" id="animation-status">Preparing PDF...</div>
-
-    <div class="thank-you" id="thank-you">
-      Thank you 💗 for using this site!<br>
-      Happy studying and best of luck! 🌸
-    </div>
+    <h3 id="download-status">Preparing your PDF...</h3>
+    <div class="progress"><span id="download-progress"></span></div>
+    <p class="small">Please wait a moment...</p>
   </div>
 </div>
 
+<!-- Adsterra Popunder -->
+<script data-cfasync="false" src="https://accountut.com/1/07d2295f8a02d938c002ad10e7e9aa40"></script>
 
-<!-- ADSTERRA -->
+<!-- Adsterra Social Bar -->
+<script data-cfasync="false" src="https://bellnewyork.org/14/8d0cb680e487a97a953ce0b5d46f8e20"></script>
 
-<script data-cfasync="false"
-src="https://accountut.com/1/07d2295f8a02d938c002ad10e7e9aa40"></script>
-
-<script data-cfasync="false"
-src="https://bellnewyork.org/14/8d0cb680e487a97a953ce0b5d46f8e20"></script>
-
-<script async fetchpriority="high" data-cfasync="false"
-src="https://bellnewyork.org/21/e2abbe4405daea1c13d24984999c001c"></script>
-
-<script>
-var atOptions={
-  key:'43bcfc2c4caca8f0d4f7ea163679fa2f',
-  format:'iframe',
-  height:300,
-  width:160,
-  params:{}
-};
-</script>
-<script data-cfasync="false"
-src="https://bellnewyork.org/22/43bcfc2c4caca8f0d4f7ea163679fa2f"></script>
-
+<!-- Adsterra 160x300 Banner -->
+<div class="ad-area">
+  <script>
+    atOptions = {
+      'key' : '43bcfc2c4caca8f0d4f7ea163679fa2f',
+      'format' : 'iframe',
+      'height' : 300,
+      'width' : 160,
+      'params' : {}
+    };
+  </script>
+  <script data-cfasync="false" src="https://bellnewyork.org/22/43bcfc2c4caca8f0d4f7ea163679fa2f"></script>
+</div>
 
 <script>
-/* GITHUB CONFIG */
-const OWNER="ER-MUBASHIR-HUSSAIN";
-const REPO="Jkssb-mts-4th-class-2026-27-";
-const BRANCH="main";
+const OWNER = "ER-MUBASHIR-HUSSAIN";
+const REPO = "Jkssb-mts-4th-class-2026-27-";
+const BRANCH = "main";
+const SITE_URL = "https://er-mubashir-hussain.github.io/Jkssb-mts-4th-class-2026-27-/";
+const API = `https://api.github.com/repos/${OWNER}/${REPO}/git/trees/${BRANCH}?recursive=1`;
 
-const API=`https://api.github.com/repos/${OWNER}/${REPO}/git/trees/${BRANCH}?recursive=1`;
-const WEBSITE_URL="https://er-mubashir-hussain.github.io/Jkssb-mts-4th-class-2026-27-/";
-
-const subjects={
-  "general-awareness":{
-    title:"🌍 GENERAL AWARENESS",
-    description:"General Awareness study material and PDFs.",
-    folder:"study-material/general-awareness/"
-  },
-  "english":{
-    title:"🔤 ENGLISH",
-    description:"English grammar and vocabulary PDFs.",
-    folder:"study-material/english/"
-  },
-  "reasoning":{
-    title:"🧠 REASONING",
-    description:"Reasoning notes and practice PDFs.",
-    folder:"study-material/reasoning/"
-  },
-  "numerical-ability":{
-    title:"🔢 NUMERICAL ABILITY",
-    description:"Maths notes and practice PDFs.",
-    folder:"study-material/numerical-ability/"
-  },
-  "computer":{
-    title:"💻 COMPUTER",
-    description:"Computer awareness PDFs.",
-    folder:"study-material/computer/"
-  },
-  "pyq":{
-    title:"📂 PREVIOUS YEAR QUESTIONS",
-    description:"Previous year question papers.",
-    folder:"pyq/"
-  }
+const folders = {
+  "general-awareness":"study-material/general-awareness/",
+  "english":"study-material/english/",
+  "reasoning":"study-material/reasoning/",
+  "numerical-ability":"study-material/numerical-ability/",
+  "computer":"study-material/computer/",
+  "pyq":"pyq/"
+};
+const names = {
+  "general-awareness":"General Awareness",
+  "english":"English",
+  "reasoning":"Reasoning",
+  "numerical-ability":"Numerical Ability",
+  "computer":"Computer",
+  "pyq":"Previous Year Papers"
 };
 
-const homeView=document.getElementById("home-view");
-const contentView=document.getElementById("content-view");
-const feedbackView=document.getElementById("feedback-view");
-const hero=document.getElementById("hero");
-const marquee=document.getElementById("marquee");
-const viewTitle=document.getElementById("view-title");
-const viewDescription=document.getElementById("view-description");
-const pdfList=document.getElementById("pdf-list");
-const pdfSearch=document.getElementById("pdf-search");
-const viewStatus=document.getElementById("view-status");
+let allPDFs = [];
+let currentCategory = "general-awareness";
+let downloadTimer = null;
 
-let allFiles=[];
-let currentPage=null;
-
-
-/* SHARING */
-
-async function shareContent(data){
+function go(page){
+  document.querySelectorAll(".view").forEach(v=>v.classList.remove("active"));
+  const target = document.getElementById(page);
+  if(target) target.classList.add("active");
+  location.hash = page;
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+function openSubject(subject){
+  currentCategory = subject;
+  document.getElementById("subject-heading").textContent = names[subject] || "Study Material";
+  document.getElementById("subject-search").value = "";
+  renderPDFs();
+  go("materials");
+}
+function fileURL(path){
+  return `https://github.com/${OWNER}/${REPO}/raw/refs/heads/${BRANCH}/${path.split("/").map(encodeURIComponent).join("/")}`;
+}
+function downloadURL(path){
+  return `https://github.com/${OWNER}/${REPO}/raw/refs/heads/${BRANCH}/${path.split("/").map(encodeURIComponent).join("/")}`;
+}
+async function loadPDFs(){
+  const list = document.getElementById("pdf-list");
   try{
-    if(navigator.share && (!navigator.canShare || navigator.canShare(data))){
-      await navigator.share(data);
-      return;
-    }
-    const text=data.text+"\n"+data.url;
-    if(navigator.clipboard && window.isSecureContext){
-      await navigator.clipboard.writeText(text);
-      alert("Link copied! Paste it into WhatsApp or Telegram.");
-    }else{
-      prompt("Copy this link:",text);
-    }
+    const response = await fetch(API);
+    if(!response.ok) throw new Error("GitHub API returned " + response.status);
+    const data = await response.json();
+    allPDFs = (data.tree || [])
+      .filter(item=>item.type==="blob" && item.path.toLowerCase().endsWith(".pdf"))
+      .map(item=>({path:item.path,name:item.path.split("/").pop()}));
+    renderPDFs();
   }catch(error){
-    if(error.name!=="AbortError")prompt("Copy this link:",data.url);
+    document.getElementById("pdf-list").innerHTML =
+      '<p class="empty">Could not load PDFs. Please refresh the page and try again.</p>';
+    document.getElementById("pyq-list").innerHTML =
+      '<p class="empty">Could not load previous papers.</p>';
   }
 }
-
-document.getElementById("share-website").addEventListener("click",()=>{
-  shareContent({
-    title:"JKSSB MTS 4TH CLASS 2026–27",
-    text:"🔥 Free JKSSB MTS study material, PDFs and previous year papers:",
-    url:WEBSITE_URL
-  });
-});
-
-
-/* DOWNLOAD ANIMATION */
-
-const overlay=document.getElementById("download-overlay");
-const ring=document.getElementById("progress-ring");
-const number=document.getElementById("progress-number");
-const statusText=document.getElementById("animation-status");
-const thought=document.getElementById("thought");
-const checkBadge=document.getElementById("check-badge");
-const thankYou=document.getElementById("thank-you");
-const leftPeel=document.getElementById("peel-left");
-const rightPeel=document.getElementById("peel-right");
-const banana=document.getElementById("banana-group");
-const rightArm=document.getElementById("right-arm");
-const smile=document.getElementById("monkey-smile");
-const sparkle=document.getElementById("sparkle");
-const eyes=document.getElementById("monkey-eyes");
-const monkeyHead=document.getElementById("monkey-head");
-
-const circumference=2*Math.PI*90;
-ring.style.strokeDasharray=circumference;
-ring.style.strokeDashoffset=circumference;
-
-let animationFrame=null;
-let animationStart=0;
-let selectedPDF=null;
-let downloadInProgress=false;
-
-
-/* RESET FOR A NEW DOWNLOAD CLICK */
-
-function resetAnimation(){
-  if(animationFrame){
-    cancelAnimationFrame(animationFrame);
-    animationFrame=null;
-  }
-
-  downloadInProgress=true;
-
-  ring.style.strokeDashoffset=circumference;
-  ring.classList.remove("ready");
-  number.textContent="0%";
-  statusText.textContent="Preparing PDF...";
-
-  leftPeel.style.transform="rotate(0deg)";
-  rightPeel.style.transform="rotate(0deg)";
-  banana.style.transform="translate(0,0) scale(1)";
-  banana.style.opacity="1";
-  rightArm.style.transform="rotate(0deg)";
-  monkeyHead.style.transform="rotate(0deg)";
-  smile.setAttribute("d","M94 132 Q110 143 126 132");
-  eyes.style.opacity="1";
-
-  thought.className="thought";
-  checkBadge.className="check-badge";
-  sparkle.className="sparkle";
-  thankYou.classList.remove("show");
-}
-
-
-/* EXACT 5-SECOND ANIMATION */
-
-function runAnimation(){
-  resetAnimation();
-  animationStart=performance.now();
-
-  function frame(now){
-    const elapsed=Math.min((now-animationStart)/1000,5);
-    const percent=elapsed/5*100;
-
-    number.textContent=Math.round(percent)+"%";
-    ring.style.strokeDashoffset=circumference-(circumference*percent/100);
-
-    /* 0.0–1.8 seconds: PEELING */
-    if(elapsed<=1.8){
-      const p=elapsed/1.8;
-      statusText.textContent="Preparing PDF...";
-      leftPeel.style.transform=`rotate(${-75*p}deg)`;
-      rightPeel.style.transform=`rotate(${80*p}deg)`;
-    }
-
-    /* 1.8–4.4 seconds: EATING */
-    if(elapsed>1.8 && elapsed<=4.4){
-      const p=(elapsed-1.8)/2.6;
-      statusText.textContent="Generating PDF...";
-
-      if(!thought.classList.contains("show")){
-        thought.classList.add("show");
-      }
-
-      const lift=Math.min(p*1.5,1);
-      const bite=Math.floor(p*5);
-      const chew=Math.sin(elapsed*11)*2;
-
-      rightArm.style.transform=`rotate(${-35*lift}deg)`;
-      banana.style.transform=
-        `translate(${-8*lift}px,${-13*lift}px) scale(${1-bite*.075})`;
-
-      monkeyHead.style.transform=`rotate(${chew}deg)`;
-      eyes.style.opacity=Math.sin(elapsed*5)>.96?".12":"1";
-    }
-
-    /* 4.4–5.0 seconds: FINISHING */
-    if(elapsed>4.4){
-      const p=(elapsed-4.4)/.6;
-
-      statusText.textContent="Finishing...";
-      thought.classList.add("hide");
-
-      monkeyHead.style.transform=
-        `rotate(${Math.sin(p*Math.PI*2)*5}deg)`;
-
-      smile.setAttribute("d","M94 130 Q110 151 126 130");
-
-      if(!sparkle.classList.contains("show")){
-        sparkle.classList.add("show");
-      }
-    }
-
-    if(elapsed<5){
-      animationFrame=requestAnimationFrame(frame);
-    }else{
-      finishAndDownload();
-    }
-  }
-
-  animationFrame=requestAnimationFrame(frame);
-}
-
-
-/* AUTOMATIC DOWNLOAD WHEN ANIMATION FINISHES */
-
-function finishAndDownload(){
-  number.textContent="100%";
-  ring.style.strokeDashoffset=0;
-  ring.classList.add("ready");
-
-  statusText.textContent="PDF Ready!";
-  checkBadge.classList.add("show");
-
-  document.getElementById("modal-title").textContent="Your PDF is ready! 💗";
-
-  /* Start the actual PDF download automatically */
-  const link=document.createElement("a");
-  link.href=selectedPDF.url;
-  link.download=selectedPDF.filename;
-  link.rel="noopener noreferrer";
-  link.style.display="none";
-
-  document.body.appendChild(link);
-  link.click();
-  link.remove();
-
-  /* Thank-you message */
-  thankYou.classList.add("show");
-
-  downloadInProgress=false;
-}
-
-
-/* OPEN ANIMATION WHEN USER CLICKS DOWNLOAD */
-
-function startDownloadAnimation(file){
-  if(downloadInProgress)return;
-
-  selectedPDF=file;
-  document.getElementById("modal-file-name").textContent=file.name;
-
-  overlay.classList.add("active");
-  document.body.style.overflow="hidden";
-
-  runAnimation();
-}
-
-
-/* CLOSE POPUP */
-
-function closeModal(){
-  if(downloadInProgress)return;
-
-  overlay.classList.remove("active");
-  document.body.style.overflow="";
-}
-
-document.getElementById("close-modal").addEventListener("click",closeModal);
-
-overlay.addEventListener("click",event=>{
-  if(event.target===overlay)closeModal();
-});
-
-
-/* CREATE PDF CARD */
-
-function createPDFCard(file){
-  const filename=file.path.split("/").pop();
-  const name=filename.replace(/\.pdf$/i,"").replace(/[-_]+/g," ");
-
-  const encoded=file.path.split("/").map(encodeURIComponent).join("/");
-
-  const viewURL=`https://github.com/${OWNER}/${REPO}/blob/${BRANCH}/${encoded}`;
-  const downloadURL=`https://github.com/${OWNER}/${REPO}/raw/refs/heads/${BRANCH}/${encoded}`;
-
+function makeCard(file){
   const card=document.createElement("article");
-  card.className="paper";
-
-  const heading=document.createElement("h3");
-  heading.textContent="📄 "+name;
-
+  card.className="pdf-card";
+  const name=document.createElement("div");
+  name.className="pdf-name";
+  name.textContent=file.name.replace(/\.pdf$/i,"");
   const actions=document.createElement("div");
-  actions.className="paper-actions";
+  actions.className="pdf-actions";
 
   const view=document.createElement("a");
-  view.className="action";
-  view.href=viewURL;
-  view.target="_blank";
-  view.rel="noopener noreferrer";
-  view.textContent="👁 VIEW PDF";
+  view.className="btn blue";view.textContent="VIEW PDF";
+  view.href=fileURL(file.path);view.target="_blank";view.rel="noopener noreferrer";
 
-  const download=document.createElement("button");
-  download.className="action download-action";
-  download.type="button";
-  download.textContent="⬇ DOWNLOAD";
-
-  download.addEventListener("click",()=>{
-    startDownloadAnimation({
-      name:name,
-      filename:filename,
-      url:downloadURL
-    });
-  });
+  const down=document.createElement("button");
+  down.className="btn green";down.textContent="DOWNLOAD PDF";
+  down.onclick=()=>startDownload(file);
 
   const share=document.createElement("button");
-  share.className="action";
-  share.type="button";
-  share.textContent="📤 SHARE";
+  share.className="btn purple";share.textContent="SHARE MATERIAL";
+  share.onclick=()=>shareMaterial(file);
 
-  share.addEventListener("click",()=>{
-    shareContent({
-      title:name+" - JKSSB MTS Study Material",
-      text:"📚 Check out this JKSSB MTS PDF:",
-      url:viewURL
-    });
-  });
-
-  actions.append(view,download,share);
-  card.append(heading,actions);
+  actions.append(view,down,share);
+  card.append(name,actions);
   return card;
 }
-
-
-/* RENDER PDF LIST */
-
-function renderFiles(){
-  if(!currentPage)return;
-
-  const folder=subjects[currentPage].folder;
-  const query=pdfSearch.value.toLowerCase().trim();
-
-  pdfList.replaceChildren();
-
-  const matches=allFiles.filter(file=>
-    file.path.startsWith(folder) &&
-    file.path.toLowerCase().endsWith(".pdf") &&
-    file.path.toLowerCase().includes(query)
-  );
-
-  matches.forEach(file=>pdfList.appendChild(createPDFCard(file)));
-
-  if(!matches.length){
-    const empty=document.createElement("div");
-    empty.className="empty-message";
-    empty.textContent=query
-      ?"No matching PDFs found."
-      :"No PDFs uploaded yet. Upload PDFs to this folder on GitHub.";
-    pdfList.appendChild(empty);
+function renderInto(container,files){
+  container.innerHTML="";
+  if(!files.length){
+    container.innerHTML='<p class="empty">No PDF uploaded here yet. Please check again later.</p>';
+    return;
   }
-
-  viewStatus.textContent=`${matches.length} PDF file(s) available.`;
+  files.forEach(file=>container.appendChild(makeCard(file)));
+}
+function renderPDFs(){
+  const subjectQuery=(document.getElementById("subject-search")?.value||"").toLowerCase();
+  const pyqQuery=(document.getElementById("pyq-search")?.value||"").toLowerCase();
+  const subjectFiles=allPDFs.filter(f=>f.path.startsWith(folders[currentCategory]) &&
+    f.name.toLowerCase().includes(subjectQuery));
+  const pyqFiles=allPDFs.filter(f=>f.path.startsWith(folders.pyq) &&
+    f.name.toLowerCase().includes(pyqQuery));
+  renderInto(document.getElementById("pdf-list"),subjectFiles);
+  renderInto(document.getElementById("pyq-list"),pyqFiles);
+}
+async function shareWebsite(){
+  try{
+    if(navigator.share) await navigator.share({title:"JKSSB MTS Study Material",text:"Study material and previous papers for JKSSB MTS.",url:SITE_URL});
+    else {await navigator.clipboard.writeText(SITE_URL);alert("Website link copied!");}
+  }catch(e){if(e.name!=="AbortError") prompt("Copy website link:",SITE_URL);}
+}
+async function shareMaterial(file){
+  const url=fileURL(file.path);
+  try{
+    if(navigator.share) await navigator.share({title:file.name,text:"JKSSB MTS study material PDF",url});
+    else {await navigator.clipboard.writeText(url);alert("PDF link copied!");}
+  }catch(e){if(e.name!=="AbortError") prompt("Copy PDF link:",url);}
+}
+function startDownload(file){
+  if(downloadTimer) clearInterval(downloadTimer);
+  const modal=document.getElementById("download-modal");
+  const status=document.getElementById("download-status");
+  const progress=document.getElementById("download-progress");
+  const monkey=document.getElementById("monkey");
+  const banana=document.getElementById("banana");
+  modal.classList.add("show");
+  progress.style.width="0%";
+  monkey.textContent="🐵";banana.textContent="🍌";
+  const start=performance.now();
+  const duration=4800;
+  function frame(now){
+    const pct=Math.min((now-start)/duration,1);
+    progress.style.width=(pct*100)+"%";
+    if(pct<.35){status.textContent="Preparing your PDF...";monkey.textContent="🐵";banana.style.opacity="1";}
+    else if(pct<.8){status.textContent="Enjoying a banana while preparing...";monkey.textContent="🐒";banana.style.transform="scale(.55) rotate(15deg)";banana.style.opacity=".8";}
+    else if(pct<1){status.textContent="Almost ready...";monkey.textContent="🙉";banana.style.opacity="0";}
+    else{
+      status.textContent="PDF Ready! ✓";
+      progress.style.width="100%";
+      monkey.textContent="🐵💚";
+      setTimeout(()=>{
+        modal.classList.remove("show");
+        const a=document.createElement("a");
+        a.href=downloadURL(file.path);
+        a.download=file.name;
+        a.rel="noopener";
+        document.body.appendChild(a);a.click();a.remove();
+        alert("Thank you 💗 for using this site! Happy studying and best of luck!");
+      },450);
+      return;
+    }
+    downloadTimer=requestAnimationFrame(frame);
+  }
+  downloadTimer=requestAnimationFrame(frame);
 }
 
-
-/* NAVIGATION */
-
-function hideAllViews(){
-  homeView.classList.add("hidden");
-  contentView.classList.add("hidden");
-  feedbackView.classList.add("hidden");
-  hero.classList.add("hidden");
-  marquee.classList.add("hidden");
-}
-
-function openPage(page){
-  if(!subjects[page])return;
-
-  currentPage=page;
-  hideAllViews();
-
-  contentView.classList.remove("hidden");
-  viewTitle.textContent=subjects[page].title;
-  viewDescription.textContent=subjects[page].description;
-
-  pdfSearch.value="";
-  renderFiles();
-
-  history.replaceState(null,"","#"+page);
-  window.scrollTo(0,0);
-}
-
-function goHome(){
-  currentPage=null;
-  hideAllViews();
-
-  homeView.classList.remove("hidden");
-  hero.classList.remove("hidden");
-  marquee.classList.remove("hidden");
-
-  history.replaceState(null,"",location.pathname);
-  window.scrollTo(0,0);
-}
-
-document.querySelectorAll("[data-open]").forEach(button=>{
-  button.addEventListener("click",()=>openPage(button.dataset.open));
-});
-
-document.getElementById("back-home").addEventListener("click",goHome);
-document.getElementById("back-home-bottom").addEventListener("click",goHome);
-pdfSearch.addEventListener("input",renderFiles);
-
-
-/* FEEDBACK PAGE */
-
-document.getElementById("open-feedback").addEventListener("click",()=>{
-  hideAllViews();
-  feedbackView.classList.remove("hidden");
-  history.replaceState(null,"","#feedback");
-  window.scrollTo(0,0);
-});
-
-document.getElementById("feedback-back").addEventListener("click",goHome);
-
+/* Feedback: 150-word limit and verified backend response */
 const feedbackForm=document.getElementById("feedback-form");
-const messageInput=document.getElementById("feedback-message");
+const messageBox=document.getElementById("fb-message");
 const wordCount=document.getElementById("word-count");
 const feedbackStatus=document.getElementById("feedback-status");
-const feedbackSubmit=document.getElementById("feedback-submit");
 const feedbackFrame=document.getElementById("feedback-frame");
+let feedbackPending=false;
 
-function countWords(text){
-  const trimmed=text.trim();
-  return trimmed ? trimmed.split(/\s+/).length : 0;
+function countWords(value){
+  return value.trim() ? value.trim().split(/\s+/).length : 0;
 }
-
-messageInput.addEventListener("input",()=>{
-  const count=countWords(messageInput.value);
-  wordCount.textContent=`${count} / 150 words`;
-
-  if(count>150){
-    wordCount.style.color="#b91c1c";
-  }else{
-    wordCount.style.color="#374151";
-  }
+messageBox.addEventListener("input",()=>{
+  const count=countWords(messageBox.value);
+  wordCount.textContent=count+" / 150 words";
+  wordCount.style.color=count>150?"#dc2626":"#596273";
 });
-
-let feedbackSending=false;
-
 feedbackForm.addEventListener("submit",event=>{
-  const count=countWords(messageInput.value);
-
+  const count=countWords(messageBox.value);
   if(count>150){
     event.preventDefault();
     feedbackStatus.textContent="Please keep your message within 150 words.";
     return;
   }
-
-  if(feedbackSending){
+  if(!feedbackForm.reportValidity()){
+    event.preventDefault();return;
+  }
+  if(!feedbackForm.action || feedbackForm.action===location.href){
     event.preventDefault();
+    feedbackStatus.textContent="Feedback setup is not finished yet. Add your Apps Script Web App URL to the form action.";
     return;
   }
-
-  feedbackSending=true;
-  feedbackSubmit.disabled=true;
-  feedbackSubmit.textContent="SENDING...";
-  feedbackStatus.textContent="Sending your feedback... 💗";
+  feedbackPending=true;
+  document.getElementById("feedback-submit").disabled=true;
+  feedbackStatus.textContent="Sending your feedback securely...";
 });
-
-/* Detect the response loaded inside the hidden iframe */
-feedbackFrame.addEventListener("load",()=>{
-  if(!feedbackSending)return;
-
-  feedbackSending=false;
-  feedbackSubmit.disabled=false;
-  feedbackSubmit.textContent="SEND FEEDBACK 💗";
-
-  feedbackStatus.textContent="Thank you 💗 Your feedback has been submitted!";
-
-  feedbackForm.reset();
-  wordCount.textContent="0 / 150 words";
+window.addEventListener("message",event=>{
+  if(event.source!==feedbackFrame.contentWindow) return;
+  if(!event.data || event.data.type!=="feedback-result") return;
+  feedbackPending=false;
+  document.getElementById("feedback-submit").disabled=false;
+  if(event.data.ok){
+    feedbackForm.style.display="none";
+    document.getElementById("feedback-thanks").classList.add("show");
+  }else{
+    feedbackStatus.textContent=event.data.message || "Could not send feedback. Please try again.";
+  }
 });
-
-
-/* LOAD PDFs FROM GITHUB */
-
-async function loadPapers(){
-  viewStatus.textContent="🔄 Loading PDFs from GitHub...";
-
-  try{
-    const response=await fetch(API,{
-      headers:{"Accept":"application/vnd.github+json"}
-    });
-
-    if(!response.ok)throw new Error("GitHub API: "+response.status);
-
-    const data=await response.json();
-
-    if(data.truncated)throw new Error("GitHub file list truncated");
-
-    allFiles=(data.tree||[]).filter(file=>
-      file.type==="blob" &&
-      file.path.toLowerCase().endsWith(".pdf") &&
-      (file.path.startsWith("study-material/") || file.path.startsWith("pyq/"))
-    );
-
-    if(currentPage)renderFiles();
-
-  }catch(error){
-    console.error(error);
-    viewStatus.textContent="⚠️ Could not load PDFs. Check your GitHub repository and internet connection.";
-  }
-}
-
-
-/* RESTORE PAGE FROM URL */
-
-function restorePage(){
-  const page=location.hash.slice(1);
-
-  if(page==="feedback"){
-    hideAllViews();
-    feedbackView.classList.remove("hidden");
-  }else if(subjects[page]){
-    openPage(page);
-  }
-}
-
-
-/* START WEBSITE */
-
-loadPapers();
-restorePage();
-
+loadPDFs();
 </script>
 </body>
 </html>
