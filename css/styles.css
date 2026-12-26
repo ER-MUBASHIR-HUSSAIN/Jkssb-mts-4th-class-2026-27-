@@ -5,3 +5,14 @@
 @media(max-width:520px){.topbar{padding:9px 11px}.brand img{width:40px;height:40px}.brand b{font-size:13px}.brand small{font-size:8px}.pill-link{display:none}.hero h1{font-size:32px}.hero p{font-size:13px}.trust-row{font-size:9px;gap:9px}.section-heading h2{font-size:25px}.subject-grid{gap:10px}.subject-card{min-height:145px;padding:14px}.library-panel{padding:16px}.library-top{align-items:flex-start;flex-direction:column}.library-top select{width:100%}.mock-grid{grid-template-columns:1fr}.mock-banner{padding:19px}.papers-card{align-items:flex-start;flex-direction:column;gap:12px}.pdf-card{align-items:flex-start;flex-direction:column}.pdf-actions{width:100%}.pdf-actions button,.pdf-actions a{flex:1;text-align:center}.modal-actions .btn{flex:1;padding:11px 8px;font-size:10px}}
 /* Selected subject state */
 .subject-card.selected{outline:3px solid #596fd5;outline-offset:2px;transform:translateY(-3px)}
+
+/* Sharing and recently-added resource indicators */
+.share-material{cursor:pointer;border:0;font:inherit}
+.new-badge{display:inline-block;margin-left:6px;padding:3px 7px;border-radius:999px;background:#e43f54;color:#fff;font-size:10px;font-weight:800;letter-spacing:.06em;vertical-align:middle;animation:newPulse 1.8s infinite}
+.recent-note{margin-top:8px;font-size:12px;font-weight:700;color:#df4757}
+.pdf-card.recent-material{outline:2px solid rgba(228,63,84,.22)}
+.pdf-card.shared-highlight{outline:3px solid #e4a52c;box-shadow:0 0 0 6px rgba(228,165,44,.15)}
+@keyframes newPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+.recent-popup{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0;padding:14px 16px;border-radius:18px;background:linear-gradient(110deg,rgba(255,229,231,.96),rgba(255,245,215,.96));box-shadow:0 8px 20px rgba(40,40,70,.08);border:1px solid rgba(228,63,84,.2)}
+.recent-popup[hidden]{display:none}.recent-popup p{margin:5px 0 0;font-size:13px}.recent-popup-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+@media(max-width:520px){.recent-popup{align-items:flex-start;flex-direction:column}.recent-popup-actions{width:100%;justify-content:flex-end}}
