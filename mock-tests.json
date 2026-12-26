@@ -2787,3 +2787,918 @@
     }
   ]
 }
+{
+  "tests": [
+    {
+      "id": "jkssb-mts-mock-006",
+      "title": "JKSSB MTS Mock Test 06",
+      "description": "Complete JKSSB MTS 2026–27 examination practice prepared by ER. Mubashir",
+      "durationMinutes": 120,
+      "totalQuestions": 100,
+      "totalMarks": 100,
+      "published": "2026-12-26",
+      "questions": [
+        {
+          "id": "test06-q001",
+          "subject": "General Awareness & Science",
+          "difficulty": "Easy",
+          "question": "Who was the founder of the Slave Dynasty in India?",
+          "options": ["Qutb-ud-din Aibak", "Iltutmish", "Balban", "Razia Sultan"],
+          "answer": 0,
+          "explanation": "Qutb-ud-din Aibak founded the Slave Dynasty after the death of Muhammad Ghori."
+        },
+        {
+          "id": "test06-q002",
+          "subject": "General Awareness & Science",
+          "difficulty": "Easy",
+          "question": "The Battle of Plassey was fought in which year?",
+          "options": ["1757", "1764", "1765", "1772"],
+          "answer": 0,
+          "explanation": "The Battle of Plassey was fought in 1757 between the East India Company and Nawab Siraj-ud-Daulah."
+        },
+        {
+          "id": "test06-q003",
+          "subject": "General Awareness & Science",
+          "difficulty": "Moderate",
+          "question": "Which Mughal emperor is associated with the construction of the Peacock Throne?",
+          "options": ["Babur", "Akbar", "Shah Jahan", "Aurangzeb"],
+          "answer": 2,
+          "explanation": "The Peacock Throne was built for Emperor Shah Jahan in the Red Fort at Delhi."
+        },
+        {
+          "id": "test06-q004",
+          "subject": "General Awareness & Science",
+          "difficulty": "Hard",
+          "question": "The Treaty of Srirangapatna of 1792 was signed after which Anglo-Mysore War?",
+          "options": ["First Anglo-Mysore War", "Second Anglo-Mysore War", "Third Anglo-Mysore War", "Fourth Anglo-Mysore War"],
+          "answer": 2,
+          "explanation": "The Treaty of Srirangapatna was signed in 1792 after the Third Anglo-Mysore War."
+        },
+        {
+          "id": "test06-q005",
+          "subject": "General Awareness & Science",
+          "difficulty": "Easy",
+          "question": "Which is the largest plateau in India?",
+          "options": ["Deccan Plateau", "Chota Nagpur Plateau", "Malwa Plateau", "Bundelkhand Plateau"],
+          "answer": 0,
+          "explanation": "The Deccan Plateau is the largest plateau in India."
+        },
+        {
+          "id": "test06-q006",
+          "subject": "General Awareness & Science",
+          "difficulty": "Easy",
+          "question": "Which river is traditionally known as the Sorrow of Bihar?",
+          "options": ["Kosi", "Gandak", "Son", "Damodar"],
+          "answer": 0,
+          "explanation": "The Kosi River is known as the Sorrow of Bihar because of its frequent floods."
+        },
+        {
+          "id": "test06-q007",
+          "subject": "General Awareness & Science",
+          "difficulty": "Moderate",
+          "question": "Which mountain range separates the Jammu region from the Kashmir Valley?",
+          "options": ["Pir Panjal Range", "Zanskar Range", "Karakoram Range", "Ladakh Range"],
+          "answer": 0,
+          "explanation": "The Pir Panjal Range separates the Jammu region from the Kashmir Valley."
+        },
+        {
+          "id": "test06-q008",
+          "subject": "General Awareness & Science",
+          "difficulty": "Hard",
+          "question": "Which is the largest peninsular river of India by basin area?",
+          "options": ["Ganga", "Godavari", "Krishna", "Mahanadi"],
+          "answer": 1,
+          "explanation": "The Godavari is the largest peninsular river by basin area. The Ganga is not a peninsular river."
+        },
+        {
+          "id": "test06-q009",
+          "subject": "General Awareness & Science",
+          "difficulty": "Easy",
+          "question": "Which body is regarded as the guardian of the Indian Constitution?",
+          "options": ["President of India", "Parliament of India", "Supreme Court of India", "Election Commission of India"],
+          "answer": 2,
+          "explanation": "The Supreme Court of India is regarded as the guardian of the Constitution."
+        },
+        {
+          "id": "test06-q010",
+          "subject": "General Awareness & Science",
+          "difficulty": "Easy",
+          "question": "Which body conducts elections to the Lok Sabha and State Legislative Assemblies in India?",
+          "options": ["UPSC", "Election Commission of India", "Finance Commission", "NITI Aayog"],
+          "answer": 1,
+          "explanation": "The Election Commission of India conducts elections to the Lok Sabha and State Legislative Assemblies."
+        },
+        {
+          "id": "test06-q011",
+          "subject": "General Awareness & Science",
+          "difficulty": "Easy",
+          "question": "Who administers the oath of office to the President of India?",
+          "options": ["Vice President of India", "Chief Justice of India", "Speaker of the Lok Sabha", "Prime Minister of India"],
+          "answer": 1,
+          "explanation": "The Chief Justice of India administers the oath of office to the President of India."
+        },
+        {
+          "id": "test06-q012",
+          "subject": "General Awareness & Science",
+          "difficulty": "Easy",
+          "question": "Which is the national fruit of India?",
+          "options": ["Apple", "Mango", "Banana", "Orange"],
+          "answer": 1,
+          "explanation": "Mango is the national fruit of India."
+        },
+        {
+          "id": "test06-q013",
+          "subject": "General Awareness & Science",
+          "difficulty": "Moderate",
+          "question": "The Reserve Bank of India was established in which year?",
+          "options": ["1930", "1934", "1935", "1947"],
+          "answer": 2,
+          "explanation": "The Reserve Bank of India was established on 1 April 1935."
+        },
+        {
+          "id": "test06-q014",
+          "subject": "General Awareness & Science",
+          "difficulty": "Hard",
+          "question": "Which authority regulates the Indian capital market?",
+          "options": ["RBI", "SEBI", "IRDAI", "PFRDA"],
+          "answer": 1,
+          "explanation": "The Securities and Exchange Board of India regulates the Indian capital market."
+        },
+        {
+          "id": "test06-q015",
+          "subject": "General Awareness & Science",
+          "difficulty": "Moderate",
+          "question": "Which organisation publishes the Human Development Index?",
+          "options": ["World Bank", "UNDP", "IMF", "WHO"],
+          "answer": 1,
+          "explanation": "The United Nations Development Programme publishes the Human Development Index."
+        },
+        {
+          "id": "test06-q016",
+          "subject": "General Awareness & Science",
+          "difficulty": "Easy",
+          "question": "The Make in India initiative was launched in which year?",
+          "options": ["2014", "2015", "2016", "2017"],
+          "answer": 0,
+          "explanation": "The Make in India initiative was launched in 2014 to promote manufacturing in India."
+        },
+        {
+          "id": "test06-q017",
+          "subject": "General Awareness & Science",
+          "difficulty": "Easy",
+          "question": "How many players are there in a cricket team on the field?",
+          "options": ["9", "10", "11", "12"],
+          "answer": 2,
+          "explanation": "A cricket team has 11 players on the field."
+        },
+        {
+          "id": "test06-q018",
+          "subject": "General Awareness & Science",
+          "difficulty": "Moderate",
+          "question": "Which country won the first ICC Cricket World Cup in 1975?",
+          "options": ["Australia", "England", "West Indies", "India"],
+          "answer": 2,
+          "explanation": "West Indies won the first ICC Cricket World Cup in 1975."
+        },
+        {
+          "id": "test06-q019",
+          "subject": "General Awareness & Science",
+          "difficulty": "Easy",
+          "question": "Which classical dance form originated in Tamil Nadu?",
+          "options": ["Kathak", "Bharatanatyam", "Odissi", "Manipuri"],
+          "answer": 1,
+          "explanation": "Bharatanatyam is a classical dance form that originated in Tamil Nadu."
+        },
+        {
+          "id": "test06-q020",
+          "subject": "General Awareness & Science",
+          "difficulty": "Moderate",
+          "question": "The Ajanta and Ellora caves are located in which state?",
+          "options": ["Maharashtra", "Madhya Pradesh", "Karnataka", "Gujarat"],
+          "answer": 0,
+          "explanation": "The Ajanta and Ellora caves are located in Maharashtra."
+        },
+        {
+          "id": "test06-q021",
+          "subject": "General Awareness & Science",
+          "difficulty": "Easy",
+          "question": "Which organ pumps blood throughout the human body?",
+          "options": ["Lungs", "Heart", "Liver", "Kidney"],
+          "answer": 1,
+          "explanation": "The heart pumps blood throughout the human body."
+        },
+        {
+          "id": "test06-q022",
+          "subject": "General Awareness & Science",
+          "difficulty": "Easy",
+          "question": "Which part of a plant absorbs water and minerals from the soil?",
+          "options": ["Leaves", "Stem", "Roots", "Flowers"],
+          "answer": 2,
+          "explanation": "Roots absorb water and minerals from the soil."
+        },
+        {
+          "id": "test06-q023",
+          "subject": "General Awareness & Science",
+          "difficulty": "Moderate",
+          "question": "Which disease is caused by a deficiency of iron in the human body?",
+          "options": ["Scurvy", "Rickets", "Anaemia", "Beriberi"],
+          "answer": 2,
+          "explanation": "Iron deficiency causes anaemia."
+        },
+        {
+          "id": "test06-q024",
+          "subject": "General Awareness & Science",
+          "difficulty": "Hard",
+          "question": "Which blood group is called the universal donor?",
+          "options": ["AB positive", "O negative", "A positive", "B negative"],
+          "answer": 1,
+          "explanation": "O negative blood is called the universal donor because it can be given to patients of most blood groups."
+        },
+        {
+          "id": "test06-q025",
+          "subject": "General Awareness & Science",
+          "difficulty": "Easy",
+          "question": "Which instrument is used to measure temperature?",
+          "options": ["Barometer", "Thermometer", "Speedometer", "Ammeter"],
+          "answer": 1,
+          "explanation": "A thermometer is used to measure temperature."
+        },
+        {
+          "id": "test06-q026",
+          "subject": "General Awareness & Science",
+          "difficulty": "Moderate",
+          "question": "Which law of motion states that every action has an equal and opposite reaction?",
+          "options": ["Newton's first law", "Newton's second law", "Newton's third law", "Law of gravitation"],
+          "answer": 2,
+          "explanation": "Newton's third law states that every action has an equal and opposite reaction."
+        },
+        {
+          "id": "test06-q027",
+          "subject": "General Awareness & Science",
+          "difficulty": "Hard",
+          "question": "What is the SI unit of power?",
+          "options": ["Joule", "Newton", "Watt", "Pascal"],
+          "answer": 2,
+          "explanation": "The SI unit of power is the watt."
+        },
+        {
+          "id": "test06-q028",
+          "subject": "General Awareness & Science",
+          "difficulty": "Easy",
+          "question": "What is the common name of sodium chloride?",
+          "options": ["Baking soda", "Common salt", "Washing soda", "Lime"],
+          "answer": 1,
+          "explanation": "Sodium chloride is commonly known as common salt."
+        },
+        {
+          "id": "test06-q029",
+          "subject": "General Awareness & Science",
+          "difficulty": "Moderate",
+          "question": "Which gas is commonly used in fire extinguishers?",
+          "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Hydrogen"],
+          "answer": 1,
+          "explanation": "Carbon dioxide is commonly used in fire extinguishers because it does not support combustion."
+        },
+        {
+          "id": "test06-q030",
+          "subject": "General Awareness & Science",
+          "difficulty": "Hard",
+          "question": "What is the atomic number of carbon?",
+          "options": ["4", "6", "8", "12"],
+          "answer": 1,
+          "explanation": "Carbon has 6 protons in its nucleus, so its atomic number is 6."
+        },
+        {
+          "id": "test06-q031",
+          "subject": "General Awareness & Science",
+          "difficulty": "Easy",
+          "question": "What does CPU stand for in computer terminology?",
+          "options": ["Central Programming Unit", "Central Processing Unit", "Computer Personal Unit", "Central Processor Utility"],
+          "answer": 1,
+          "explanation": "CPU stands for Central Processing Unit, the main processing unit of a computer."
+        },
+        {
+          "id": "test06-q032",
+          "subject": "General Awareness & Science",
+          "difficulty": "Moderate",
+          "question": "Which key is used to delete the character to the left of the cursor?",
+          "options": ["Delete", "Backspace", "Enter", "Shift"],
+          "answer": 1,
+          "explanation": "The Backspace key deletes the character to the left of the cursor."
+        },
+        {
+          "id": "test06-q033",
+          "subject": "General Awareness & Science",
+          "difficulty": "Easy",
+          "question": "Which nutrient is mainly needed for body growth and repair?",
+          "options": ["Carbohydrates", "Protein", "Fat", "Water"],
+          "answer": 1,
+          "explanation": "Protein is mainly needed for growth and repair of body tissues."
+        },
+        {
+          "id": "test06-q034",
+          "subject": "General Awareness & Science",
+          "difficulty": "Easy",
+          "question": "Which practice helps prevent the spread of communicable diseases?",
+          "options": ["Sharing towels", "Washing hands regularly", "Drinking untreated water", "Practising open defecation"],
+          "answer": 1,
+          "explanation": "Washing hands regularly helps prevent the spread of communicable diseases."
+        },
+        {
+          "id": "test06-q035",
+          "subject": "General Awareness & Science",
+          "difficulty": "Easy",
+          "question": "Which is the principal crop grown in the Kashmir Valley?",
+          "options": ["Wheat", "Rice", "Cotton", "Sugarcane"],
+          "answer": 1,
+          "explanation": "Rice is the principal crop grown in the Kashmir Valley."
+        },
+        {
+          "id": "test06-q036",
+          "subject": "General Awareness & Science",
+          "difficulty": "Moderate",
+          "question": "Which lake is a well-known freshwater lake in the Jammu region?",
+          "options": ["Mansar Lake", "Dal Lake", "Wular Lake", "Pangong Lake"],
+          "answer": 0,
+          "explanation": "Mansar Lake is a well-known freshwater lake in the Jammu region."
+        },
+        {
+          "id": "test06-q037",
+          "subject": "General Awareness & Science",
+          "difficulty": "Hard",
+          "question": "Which is the highest peak in the Pir Panjal Range?",
+          "options": ["Tatakooti Peak", "K2", "Nun Kun", "Harmukh"],
+          "answer": 0,
+          "explanation": "Tatakooti Peak is the highest peak in the Pir Panjal Range."
+        },
+        {
+          "id": "test06-q038",
+          "subject": "General Awareness & Science",
+          "difficulty": "Moderate",
+          "question": "Who was the founder of the Dogra dynasty in Jammu and Kashmir?",
+          "options": ["Ranjit Singh", "Gulab Singh", "Zorawar Singh", "Hari Singh"],
+          "answer": 1,
+          "explanation": "Gulab Singh founded the Dogra dynasty in Jammu and Kashmir."
+        },
+        {
+          "id": "test06-q039",
+          "subject": "General Awareness & Science",
+          "difficulty": "Hard",
+          "question": "The Treaty of Amritsar of 1846 was signed between Gulab Singh and which British official?",
+          "options": ["Lord Dalhousie", "Lord Hardinge", "Lord Canning", "Lord Cornwallis"],
+          "answer": 1,
+          "explanation": "The Treaty of Amritsar was signed in 1846 between Gulab Singh and Lord Hardinge."
+        },
+        {
+          "id": "test06-q040",
+          "subject": "General Awareness & Science",
+          "difficulty": "Easy",
+          "question": "Which traditional Kashmiri dance is performed by women in a circle?",
+          "options": ["Rouf", "Bhangra", "Garba", "Kathakali"],
+          "answer": 0,
+          "explanation": "Rouf is a traditional Kashmiri dance performed by women in a circle."
+        },
+        {
+          "id": "test06-q041",
+          "subject": "Reasoning",
+          "difficulty": "Easy",
+          "question": "Book is to Reading as Fork is to:",
+          "options": ["Writing", "Eating", "Cooking", "Serving"],
+          "answer": 1,
+          "explanation": "A book is used for reading, and a fork is used for eating."
+        },
+        {
+          "id": "test06-q042",
+          "subject": "Reasoning",
+          "difficulty": "Easy",
+          "question": "If P is Q's father and Q is R's sister, how is P related to R?",
+          "options": ["Uncle", "Father", "Brother", "Grandfather"],
+          "answer": 1,
+          "explanation": "Q is R's sister, so Q and R are siblings. P is Q's father, so P is also R's father."
+        },
+        {
+          "id": "test06-q043",
+          "subject": "Reasoning",
+          "difficulty": "Easy",
+          "question": "A man walks 5 km north, then turns right and walks 3 km. In which direction is he from the starting point?",
+          "options": ["North-west", "North-east", "South-east", "South"],
+          "answer": 1,
+          "explanation": "He moves north and then east, so he is north-east of the starting point."
+        },
+        {
+          "id": "test06-q044",
+          "subject": "Reasoning",
+          "difficulty": "Easy",
+          "question": "Find the next number in the series: 5, 8, 11, 14, ?",
+          "options": ["15", "16", "17", "18"],
+          "answer": 2,
+          "explanation": "The numbers increase by 3 each time, so the next number is 14 + 3 = 17."
+        },
+        {
+          "id": "test06-q045",
+          "subject": "Reasoning",
+          "difficulty": "Easy",
+          "question": "If CAT is coded as 3-1-20, how is DOG coded in the same pattern?",
+          "options": ["4-15-7", "4-14-7", "3-15-7", "4-15-6"],
+          "answer": 0,
+          "explanation": "Using alphabetical positions: D = 4, O = 15 and G = 7, so DOG is coded as 4-15-7."
+        },
+        {
+          "id": "test06-q046",
+          "subject": "Reasoning",
+          "difficulty": "Easy",
+          "question": "If all apples are fruits and all fruits are food, then all apples are:",
+          "options": ["Fruits", "Food", "Vegetables", "None of these"],
+          "answer": 1,
+          "explanation": "Since all apples are fruits and all fruits are food, all apples are food."
+        },
+        {
+          "id": "test06-q047",
+          "subject": "Reasoning",
+          "difficulty": "Easy",
+          "question": "Which one is different from the others: square, rectangle, rhombus, circle?",
+          "options": ["Square", "Rectangle", "Rhombus", "Circle"],
+          "answer": 3,
+          "explanation": "Square, rectangle and rhombus have straight sides, while a circle has no straight sides."
+        },
+        {
+          "id": "test06-q048",
+          "subject": "Reasoning",
+          "difficulty": "Easy",
+          "question": "Complete the figure series: circle, triangle, square, circle, triangle, ?",
+          "options": ["Circle", "Triangle", "Square", "Rectangle"],
+          "answer": 2,
+          "explanation": "The pattern repeats circle, triangle, square. After triangle, the next shape is square."
+        },
+        {
+          "id": "test06-q049",
+          "subject": "Reasoning",
+          "difficulty": "Easy",
+          "question": "Doctor is to Hospital as Teacher is to:",
+          "options": ["Library", "School", "Court", "Bank"],
+          "answer": 1,
+          "explanation": "A doctor works in a hospital, and a teacher works in a school."
+        },
+        {
+          "id": "test06-q050",
+          "subject": "Reasoning",
+          "difficulty": "Easy",
+          "question": "X is the brother of Y and Y is the sister of Z. How is X related to Z?",
+          "options": ["Brother", "Sister", "Father", "Uncle"],
+          "answer": 0,
+          "explanation": "X is the brother of Y, and Y is the sister of Z, so X is also the brother of Z."
+        },
+        {
+          "id": "test06-q051",
+          "subject": "Reasoning",
+          "difficulty": "Moderate",
+          "question": "Find the next number in the series: 3, 7, 15, 31, ?",
+          "options": ["61", "62", "63", "64"],
+          "answer": 2,
+          "explanation": "Each term is double the previous term plus 1: 31 x 2 + 1 = 63."
+        },
+        {
+          "id": "test06-q052",
+          "subject": "Reasoning",
+          "difficulty": "Moderate",
+          "question": "If PEN is coded as QFO, how is INK coded in the same pattern?",
+          "options": ["JOL", "JOK", "HOL", "IOL"],
+          "answer": 0,
+          "explanation": "Each letter is moved one step forward: I becomes J, N becomes O and K becomes L, giving JOL."
+        },
+        {
+          "id": "test06-q053",
+          "subject": "Reasoning",
+          "difficulty": "Moderate",
+          "question": "A person faces south, turns left and then turns right. Which direction is he facing now?",
+          "options": ["East", "West", "South", "North"],
+          "answer": 2,
+          "explanation": "Starting south, a left turn makes him face east, and then a right turn makes him face south again."
+        },
+        {
+          "id": "test06-q054",
+          "subject": "Reasoning",
+          "difficulty": "Moderate",
+          "question": "Pointing to a photograph, a woman says, He is the son of my mother's only son. How is the man related to the woman?",
+          "options": ["Son", "Brother", "Nephew", "Cousin"],
+          "answer": 2,
+          "explanation": "The woman's mother's only son is her brother. His son is her nephew."
+        },
+        {
+          "id": "test06-q055",
+          "subject": "Reasoning",
+          "difficulty": "Moderate",
+          "question": "In a group of 60 people, 35 like tea, 25 like coffee and 10 like both. How many like neither tea nor coffee?",
+          "options": ["5", "10", "15", "20"],
+          "answer": 1,
+          "explanation": "People who like at least one drink = 35 + 25 - 10 = 50. People who like neither = 60 - 50 = 10."
+        },
+        {
+          "id": "test06-q056",
+          "subject": "Reasoning",
+          "difficulty": "Moderate",
+          "question": "Which one does not belong to the group: cube, sphere, cylinder, square?",
+          "options": ["Cube", "Sphere", "Cylinder", "Square"],
+          "answer": 3,
+          "explanation": "Cube, sphere and cylinder are three-dimensional figures, while a square is a two-dimensional figure."
+        },
+        {
+          "id": "test06-q057",
+          "subject": "Reasoning",
+          "difficulty": "Hard",
+          "question": "Find the next number in the series: 1, 4, 10, 22, 46, ?",
+          "options": ["90", "92", "94", "96"],
+          "answer": 2,
+          "explanation": "The pattern is multiply by 2 and add 2: 46 x 2 + 2 = 94."
+        },
+        {
+          "id": "test06-q058",
+          "subject": "Reasoning",
+          "difficulty": "Hard",
+          "question": "In a certain code, MOTOR is written as NUPUS. How is LIGHT written in the same code?",
+          "options": ["MJHIU", "MIHIU", "LJHIU", "MJHIT"],
+          "answer": 0,
+          "explanation": "Each letter is moved one step forward: L becomes M, I becomes J, G becomes H, H becomes I and T becomes U, giving MJHIU."
+        },
+        {
+          "id": "test06-q059",
+          "subject": "Reasoning",
+          "difficulty": "Hard",
+          "question": "A man walks 10 m east, turns left and walks 5 m, then turns left and walks 10 m. How far is he from the starting point?",
+          "options": ["5 m", "10 m", "15 m", "20 m"],
+          "answer": 0,
+          "explanation": "He moves 10 m east, then 5 m north, then 10 m west. He ends 5 m north of the starting point, so the distance is 5 m."
+        },
+        {
+          "id": "test06-q060",
+          "subject": "Reasoning",
+          "difficulty": "Hard",
+          "question": "A is the father of B and B is the son of C. How is A related to C?",
+          "options": ["Brother", "Husband", "Father", "Son"],
+          "answer": 1,
+          "explanation": "A is the father of B and C is the mother of B, so A is the husband of C."
+        },
+        {
+          "id": "test06-q061",
+          "subject": "Mathematics / Numerical Ability",
+          "difficulty": "Easy",
+          "question": "What is 15% of 240?",
+          "options": ["30", "32", "36", "40"],
+          "answer": 2,
+          "explanation": "15% of 240 = 0.15 x 240 = 36."
+        },
+        {
+          "id": "test06-q062",
+          "subject": "Mathematics / Numerical Ability",
+          "difficulty": "Easy",
+          "question": "What is the average of 12, 18, 24 and 30?",
+          "options": ["20", "21", "22", "23"],
+          "answer": 1,
+          "explanation": "Average = (12 + 18 + 24 + 30) / 4 = 84 / 4 = 21."
+        },
+        {
+          "id": "test06-q063",
+          "subject": "Mathematics / Numerical Ability",
+          "difficulty": "Easy",
+          "question": "What is the LCM of 14 and 21?",
+          "options": ["28", "42", "56", "84"],
+          "answer": 1,
+          "explanation": "Multiples of 14 are 14, 28, 42; multiples of 21 are 21, 42. The LCM is 42."
+        },
+        {
+          "id": "test06-q064",
+          "subject": "Mathematics / Numerical Ability",
+          "difficulty": "Easy",
+          "question": "What is the HCF of 48 and 72?",
+          "options": ["12", "18", "24", "36"],
+          "answer": 2,
+          "explanation": "The highest common factor of 48 and 72 is 24."
+        },
+        {
+          "id": "test06-q065",
+          "subject": "Mathematics / Numerical Ability",
+          "difficulty": "Easy",
+          "question": "If 3:5 = 12:x, then x is:",
+          "options": ["15", "18", "20", "25"],
+          "answer": 2,
+          "explanation": "3/5 = 12/x, so 3x = 60 and x = 20."
+        },
+        {
+          "id": "test06-q066",
+          "subject": "Mathematics / Numerical Ability",
+          "difficulty": "Easy",
+          "question": "A can do a work in 10 days and B can do it in 15 days. Working together, they will finish the work in:",
+          "options": ["5 days", "6 days", "7 days", "8 days"],
+          "answer": 1,
+          "explanation": "Work done in one day = 1/10 + 1/15 = 3/30 + 2/30 = 5/30 = 1/6. They finish in 6 days."
+        },
+        {
+          "id": "test06-q067",
+          "subject": "Mathematics / Numerical Ability",
+          "difficulty": "Easy",
+          "question": "A car travels 180 km in 3 hours. What is its speed?",
+          "options": ["50 km/h", "55 km/h", "60 km/h", "65 km/h"],
+          "answer": 2,
+          "explanation": "Speed = distance / time = 180 / 3 = 60 km/h."
+        },
+        {
+          "id": "test06-q068",
+          "subject": "Mathematics / Numerical Ability",
+          "difficulty": "Easy",
+          "question": "A father is 3 times as old as his son. If the son is 12 years old, how old is the father?",
+          "options": ["24 years", "30 years", "36 years", "40 years"],
+          "answer": 2,
+          "explanation": "Father's age = 3 x 12 = 36 years."
+        },
+        {
+          "id": "test06-q069",
+          "subject": "Mathematics / Numerical Ability",
+          "difficulty": "Easy",
+          "question": "What is the area of a rectangle with length 12 m and breadth 8 m?",
+          "options": ["80 sq m", "86 sq m", "96 sq m", "106 sq m"],
+          "answer": 2,
+          "explanation": "Area = length x breadth = 12 x 8 = 96 sq m."
+        },
+        {
+          "id": "test06-q070",
+          "subject": "Mathematics / Numerical Ability",
+          "difficulty": "Easy",
+          "question": "A fair coin is tossed once. What is the probability of getting a head?",
+          "options": ["1/4", "1/3", "1/2", "1"],
+          "answer": 2,
+          "explanation": "There are two equally likely outcomes, head and tail, so the probability of a head is 1/2."
+        },
+        {
+          "id": "test06-q071",
+          "subject": "Mathematics / Numerical Ability",
+          "difficulty": "Moderate",
+          "question": "The price of an article is increased by 20% and then decreased by 20%. What is the net change in price?",
+          "options": ["4% increase", "4% decrease", "No change", "2% decrease"],
+          "answer": 1,
+          "explanation": "Let the original price be 100. After a 20% increase it becomes 120, and after a 20% decrease it becomes 96. The net change is a 4% decrease."
+        },
+        {
+          "id": "test06-q072",
+          "subject": "Mathematics / Numerical Ability",
+          "difficulty": "Moderate",
+          "question": "The average of 5 numbers is 18. If one number is excluded, the average becomes 16. What is the excluded number?",
+          "options": ["22", "24", "26", "28"],
+          "answer": 2,
+          "explanation": "Total of 5 numbers = 5 x 18 = 90. Total of remaining 4 numbers = 4 x 16 = 64. Excluded number = 90 - 64 = 26."
+        },
+        {
+          "id": "test06-q073",
+          "subject": "Mathematics / Numerical Ability",
+          "difficulty": "Moderate",
+          "question": "A and B together can complete a work in 12 days. A alone can do it in 20 days. How long will B alone take?",
+          "options": ["24 days", "28 days", "30 days", "36 days"],
+          "answer": 2,
+          "explanation": "B's one-day work = 1/12 - 1/20 = (5 - 3)/60 = 2/60 = 1/30. B alone will take 30 days."
+        },
+        {
+          "id": "test06-q074",
+          "subject": "Mathematics / Numerical Ability",
+          "difficulty": "Moderate",
+          "question": "A train covers 240 km in 4 hours. How long will it take to cover 360 km at the same speed?",
+          "options": ["5 hours", "6 hours", "7 hours", "8 hours"],
+          "answer": 1,
+          "explanation": "Speed = 240 / 4 = 60 km/h. Time to cover 360 km = 360 / 60 = 6 hours."
+        },
+        {
+          "id": "test06-q075",
+          "subject": "Mathematics / Numerical Ability",
+          "difficulty": "Moderate",
+          "question": "Two numbers are in the ratio 5:7. If their difference is 18, what is the smaller number?",
+          "options": ["36", "40", "45", "54"],
+          "answer": 2,
+          "explanation": "Let the numbers be 5x and 7x. Then 2x = 18, so x = 9. The smaller number is 5 x 9 = 45."
+        },
+        {
+          "id": "test06-q076",
+          "subject": "Mathematics / Numerical Ability",
+          "difficulty": "Moderate",
+          "question": "A bag contains 3 red and 5 blue balls. One ball is drawn at random. What is the probability that it is red?",
+          "options": ["3/5", "3/8", "5/8", "1/3"],
+          "answer": 1,
+          "explanation": "Total balls = 3 + 5 = 8. Probability of a red ball = 3/8."
+        },
+        {
+          "id": "test06-q077",
+          "subject": "Mathematics / Numerical Ability",
+          "difficulty": "Hard",
+          "question": "If A's income is 25% more than B's income, by what percent is B's income less than A's income?",
+          "options": ["15%", "20%", "25%", "30%"],
+          "answer": 1,
+          "explanation": "Let B's income be 100. Then A's income is 125. B's income is 25 less than A's, so the percentage less = 25/125 x 100 = 20%."
+        },
+        {
+          "id": "test06-q078",
+          "subject": "Mathematics / Numerical Ability",
+          "difficulty": "Hard",
+          "question": "A pipe can fill a tank in 6 hours and another pipe can empty it in 9 hours. If both are opened together, how long will it take to fill the tank?",
+          "options": ["12 hours", "15 hours", "18 hours", "24 hours"],
+          "answer": 2,
+          "explanation": "Net work in one hour = 1/6 - 1/9 = (3 - 2)/18 = 1/18. The tank will be filled in 18 hours."
+        },
+        {
+          "id": "test06-q079",
+          "subject": "Mathematics / Numerical Ability",
+          "difficulty": "Hard",
+          "question": "The perimeter of a square is 64 cm. What is its area?",
+          "options": ["128 sq cm", "196 sq cm", "256 sq cm", "324 sq cm"],
+          "answer": 2,
+          "explanation": "Side of the square = 64 / 4 = 16 cm. Area = 16 x 16 = 256 sq cm."
+        },
+        {
+          "id": "test06-q080",
+          "subject": "Mathematics / Numerical Ability",
+          "difficulty": "Hard",
+          "question": "The present ages of A and B are in the ratio 4:5. After 6 years, the ratio becomes 5:6. What is A's present age?",
+          "options": ["20 years", "24 years", "28 years", "30 years"],
+          "answer": 1,
+          "explanation": "Let the ages be 4x and 5x. Then (4x + 6)/(5x + 6) = 5/6. Cross-multiplying gives 24x + 36 = 25x + 30, so x = 6. A's present age = 4 x 6 = 24 years."
+        },
+        {
+          "id": "test06-q081",
+          "subject": "Basic English",
+          "difficulty": "Easy",
+          "question": "She bought ___ umbrella from the shop.",
+          "options": ["a", "an", "the", "no article"],
+          "answer": 1,
+          "explanation": "The word umbrella begins with a vowel sound, so the indefinite article an is used."
+        },
+        {
+          "id": "test06-q082",
+          "subject": "Basic English",
+          "difficulty": "Easy",
+          "question": "He has been living in Delhi ___ 2018.",
+          "options": ["for", "since", "from", "by"],
+          "answer": 1,
+          "explanation": "Since is used with a point of time in the past, such as 2018."
+        },
+        {
+          "id": "test06-q083",
+          "subject": "Basic English",
+          "difficulty": "Easy",
+          "question": "She ___ to school every morning.",
+          "options": ["go", "goes", "going", "gone"],
+          "answer": 1,
+          "explanation": "The subject she is third person singular, so the verb goes is correct."
+        },
+        {
+          "id": "test06-q084",
+          "subject": "Basic English",
+          "difficulty": "Easy",
+          "question": "I have ___ books than you.",
+          "options": ["less", "fewer", "little", "much"],
+          "answer": 1,
+          "explanation": "Fewer is used with countable nouns such as books."
+        },
+        {
+          "id": "test06-q085",
+          "subject": "Basic English",
+          "difficulty": "Easy",
+          "question": "Choose the synonym of happy.",
+          "options": ["Sad", "Glad", "Angry", "Tired"],
+          "answer": 1,
+          "explanation": "Glad is a synonym of happy."
+        },
+        {
+          "id": "test06-q086",
+          "subject": "Basic English",
+          "difficulty": "Easy",
+          "question": "Choose the antonym of ancient.",
+          "options": ["Old", "Modern", "Antique", "Past"],
+          "answer": 1,
+          "explanation": "Modern is the opposite of ancient."
+        },
+        {
+          "id": "test06-q087",
+          "subject": "Basic English",
+          "difficulty": "Easy",
+          "question": "Which word is spelled correctly?",
+          "options": ["Beutiful", "Beautiful", "Beautifull", "Bautiful"],
+          "answer": 1,
+          "explanation": "The correct spelling is Beautiful."
+        },
+        {
+          "id": "test06-q088",
+          "subject": "Basic English",
+          "difficulty": "Easy",
+          "question": "Choose the grammatically correct sentence.",
+          "options": ["She do not like coffee.", "She does not likes coffee.", "She does not like coffee.", "She not like coffee."],
+          "answer": 2,
+          "explanation": "The correct sentence is She does not like coffee."
+        },
+        {
+          "id": "test06-q089",
+          "subject": "Basic English",
+          "difficulty": "Easy",
+          "question": "Find the error in the sentence: He (A) / go (B) / to school (C) / daily (D).",
+          "options": ["A", "B", "C", "D"],
+          "answer": 1,
+          "explanation": "The verb should be goes to agree with the third person singular subject He."
+        },
+        {
+          "id": "test06-q090",
+          "subject": "Basic English",
+          "difficulty": "Easy",
+          "question": "Read the sentence: The sun rises in the east. According to the sentence, where does the sun rise?",
+          "options": ["West", "East", "North", "South"],
+          "answer": 1,
+          "explanation": "The sentence states that the sun rises in the east."
+        },
+        {
+          "id": "test06-q091",
+          "subject": "Basic English",
+          "difficulty": "Moderate",
+          "question": "___ Ganga is a sacred river.",
+          "options": ["A", "An", "The", "No article"],
+          "answer": 2,
+          "explanation": "The definite article the is used before the names of rivers."
+        },
+        {
+          "id": "test06-q092",
+          "subject": "Basic English",
+          "difficulty": "Moderate",
+          "question": "The cat is hiding ___ the bed.",
+          "options": ["on", "under", "over", "above"],
+          "answer": 1,
+          "explanation": "Under is the correct preposition to show that the cat is below the bed."
+        },
+        {
+          "id": "test06-q093",
+          "subject": "Basic English",
+          "difficulty": "Moderate",
+          "question": "By the time we reached the station, the train ___.",
+          "options": ["left", "has left", "had left", "was leaving"],
+          "answer": 2,
+          "explanation": "The past perfect had left is used for an action completed before another past action."
+        },
+        {
+          "id": "test06-q094",
+          "subject": "Basic English",
+          "difficulty": "Moderate",
+          "question": "___ of the two boys was punished.",
+          "options": ["Both", "Either", "All", "Much"],
+          "answer": 1,
+          "explanation": "Either is used for one of two persons or things."
+        },
+        {
+          "id": "test06-q095",
+          "subject": "Basic English",
+          "difficulty": "Moderate",
+          "question": "Choose the synonym of abundant.",
+          "options": ["Scarce", "Plentiful", "Tiny", "Rare"],
+          "answer": 1,
+          "explanation": "Plentiful is a synonym of abundant."
+        },
+        {
+          "id": "test06-q096",
+          "subject": "Basic English",
+          "difficulty": "Moderate",
+          "question": "Choose the antonym of transparent.",
+          "options": ["Clear", "Opaque", "Bright", "Thin"],
+          "answer": 1,
+          "explanation": "Opaque is the opposite of transparent."
+        },
+        {
+          "id": "test06-q097",
+          "subject": "Basic English",
+          "difficulty": "Hard",
+          "question": "Find the error in the sentence: One of my friend (A) / is (B) / coming (C) / today (D).",
+          "options": ["A", "B", "C", "D"],
+          "answer": 0,
+          "explanation": "The correct phrase is One of my friends, so part A contains the error."
+        },
+        {
+          "id": "test06-q098",
+          "subject": "Basic English",
+          "difficulty": "Hard",
+          "question": "Which word is spelled correctly?",
+          "options": ["Accomodation", "Accommodation", "Acommodation", "Accomadation"],
+          "answer": 1,
+          "explanation": "The correct spelling is Accommodation."
+        },
+        {
+          "id": "test06-q099",
+          "subject": "Basic English",
+          "difficulty": "Hard",
+          "question": "Read the passage: Rivers are important sources of water. They support agriculture and provide habitat for many species. However, pollution threatens their health. What is the main idea of the passage?",
+          "options": ["Rivers are useful only for agriculture.", "Rivers are important but face a pollution threat.", "Rivers have no ecological value.", "Pollution improves river health."],
+          "answer": 1,
+          "explanation": "The passage states that rivers are important sources of water and habitat, but pollution threatens them."
+        },
+        {
+          "id": "test06-q100",
+          "subject": "Basic English",
+          "difficulty": "Hard",
+          "question": "Read the passage: Rivers are important sources of water. They support agriculture and provide habitat for many species. However, pollution threatens their health. What can be inferred about polluted rivers?",
+          "options": ["They are always dry.", "They support more species.", "Their health is threatened.", "They are unaffected by human activity."],
+          "answer": 2,
+          "explanation": "The passage directly says that pollution threatens the health of rivers."
+        }
+      ]
+    }
+  ]
+}
