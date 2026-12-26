@@ -6054,407 +6054,475 @@
           ],
           "answer": 1,
           "explanation": "Simple present ('am') shifts to simple past ('was') in indirect speech."
-
-      }
+        }
       ]
     },
     {
-  "test_title": "JKSSB MTS Computer Fundamentals - Super 30 Mock Test",
-  "header": "ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-",
-  "total_questions": 30,
-  "time_limit_minutes": 30,
-  "marks_per_question": 1,
-  "negative_marking": 0.25,
-  "questions": [
-    {
-      "id": 1,
-      "topic": "Memory & Storage",
-      "question": "Which of the following is a volatile primary memory used by the CPU for temporary working data?",
-      "options": [
-        "ROM (Read-Only Memory)",
-        "RAM (Random Access Memory)",
-        "HDD (Hard Disk Drive)",
-        "SSD (Solid State Drive)"
-      ],
-      "correct_answer": "RAM (Random Access Memory)",
-      "explanation": "RAM is volatile memory, meaning its contents are lost when the power is turned off. It temporarily holds running apps and open files for quick CPU access."
-    },
-    {
-      "id": 2,
-      "topic": "Memory & Storage",
-      "question": "Which type of ROM can be erased using ultraviolet (UV) light?",
-      "options": [
-        "PROM",
-        "EPROM",
-        "EEPROM",
-        "Flash Memory"
-      ],
-      "correct_answer": "EPROM",
-      "explanation": "EPROM (Erasable Programmable Read-Only Memory) can be erased by exposing it to strong ultraviolet light and then reprogrammed."
-    },
-    {
-      "id": 3,
-      "topic": "Memory Units",
-      "question": "How many Bits make 1 Nibble?",
-      "options": [
-        "2 Bits",
-        "4 Bits",
-        "8 Bits",
-        "16 Bits"
-      ],
-      "correct_answer": "4 Bits",
-      "explanation": "In computer memory units, 1 Bit is the smallest unit (0 or 1), 4 Bits equal 1 Nibble, and 8 Bits equal 1 Byte."
-    },
-    {
-      "id": 4,
-      "topic": "Memory Units",
-      "question": "1 Kilobyte (KB) is equal to how many Bytes?",
-      "options": [
-        "1000 Bytes",
-        "512 Bytes",
-        "1024 Bytes",
-        "2048 Bytes"
-      ],
-      "correct_answer": "1024 Bytes",
-      "explanation": "In binary computing standards, 1 Kilobyte (KB) equals 2^10 or 1,024 Bytes."
-    },
-    {
-      "id": 5,
-      "topic": "Memory & Storage",
-      "question": "Which storage device uses flash-based technology with no moving parts, making it significantly faster than an HDD?",
-      "options": [
-        "CD-ROM",
-        "Floppy Disk",
-        "SSD (Solid State Drive)",
-        "Magnetic Tape"
-      ],
-      "correct_answer": "SSD (Solid State Drive)",
-      "explanation": "An SSD stores data on flash memory chips with no spinning platters or moving mechanical parts, providing much faster read/write speeds than an HDD."
-    },
-    {
-      "id": 6,
-      "topic": "Software & Operating Systems",
-      "question": "Which of the following is an example of System Software?",
-      "options": [
-        "MS Word",
-        "Google Chrome",
-        "Operating System (Windows/Linux)",
-        "VLC Media Player"
-      ],
-      "correct_answer": "Operating System (Windows/Linux)",
-      "explanation": "System software controls hardware and manages system resources. Examples include Operating Systems, Device Drivers, and BIOS."
-    },
-    {
-      "id": 7,
-      "topic": "Software & Operating Systems",
-      "question": "Which operating system is open-source, widely used in servers, and commonly associated with Ubuntu?",
-      "options": [
-        "Windows",
-        "macOS",
-        "iOS",
-        "Linux"
-      ],
-      "correct_answer": "Linux",
-      "explanation": "Linux is a free, open-source, and secure operating system widely used in servers, development, and distributions like Ubuntu."
-    },
-    {
-      "id": 8,
-      "topic": "Windows Basics & Utilities",
-      "question": "Which Windows shortcut key opens the Task Manager directly to monitor performance or end unresponsive tasks?",
-      "options": [
-        "Win + E",
-        "Ctrl + Shift + Esc",
-        "Win + D",
-        "Alt + Tab"
-      ],
-      "correct_answer": "Ctrl + Shift + Esc",
-      "explanation": "Pressing Ctrl + Shift + Esc directly launches Task Manager in Windows."
-    },
-    {
-      "id": 9,
-      "topic": "MS Word",
-      "question": "Which feature in MS Word is used to send mass personalized letters or emails from a single template and recipient list?",
-      "options": [
-        "Page Setup",
-        "Mail Merge",
-        "Track Changes",
-        "WordArt"
-      ],
-      "correct_answer": "Mail Merge",
-      "explanation": "Mail Merge combines a main document template with a data source (like an Excel sheet of names and addresses) to create personalized documents in bulk."
-    },
-    {
-      "id": 10,
-      "topic": "MS Excel",
-      "question": "What is the intersection of a row and a column in MS Excel called?",
-      "options": [
-        "Workbook",
-        "Worksheet",
-        "Cell",
-        "Formula Bar"
-      ],
-      "correct_answer": "Cell",
-      "explanation": "A Cell is the basic box formed where a row (numbered 1, 2, 3...) and a column (lettered A, B, C...) intersect, identified by addresses like A1 or B5."
-    },
-    {
-      "id": 11,
-      "topic": "MS Excel",
-      "question": "Which Excel function is used to count ONLY the cells containing numerical values in a range?",
-      "options": [
-        "=SUM()",
-        "=COUNT()",
-        "=COUNTA()",
-        "=AVERAGE()"
-      ],
-      "correct_answer": "=COUNT()",
-      "explanation": "The COUNT function counts only cells containing numbers, whereas COUNTA counts all non-empty cells (both text and numbers)."
-    },
-    {
-      "id": 12,
-      "topic": "MS Excel",
-      "question": "Which shortcut key is used to edit the active cell directly in MS Excel?",
-      "options": [
-        "F1",
-        "F2",
-        "F5",
-        "F12"
-      ],
-      "correct_answer": "F2",
-      "explanation": "Pressing F2 puts the active cell into edit mode, allowing you to modify its contents without overwriting them."
-    },
-    {
-      "id": 13,
-      "topic": "MS PowerPoint",
-      "question": "In MS PowerPoint, visual effects that occur when moving from one slide to the next are called:",
-      "options": [
-        "Animations",
-        "Transitions",
-        "Themes",
-        "Layouts"
-      ],
-      "correct_answer": "Transitions",
-      "explanation": "Transitions apply to the movement between slides (e.g., Fade, Push, Wipe), while Animations apply to individual objects on a slide."
-    },
-    {
-      "id": 14,
-      "topic": "MS PowerPoint",
-      "question": "Which function key starts a PowerPoint Slide Show from the beginning?",
-      "options": [
-        "F2",
-        "F5",
-        "Shift + F5",
-        "F12"
-      ],
-      "correct_answer": "F5",
-      "explanation": "F5 starts the slide show from the first slide, while Shift + F5 starts it from the current slide."
-    },
-    {
-      "id": 15,
-      "topic": "MS Access",
-      "question": "In MS Access, what uniquely identifies each record in a table and cannot contain NULL values?",
-      "options": [
-        "Field",
-        "Row",
-        "Primary Key",
-        "Query"
-      ],
-      "correct_answer": "Primary Key",
-      "explanation": "A Primary Key uniquely identifies every row/record in a database table (such as a Roll No. or ID) and prevents duplicate or NULL entries."
-    },
-    {
-      "id": 16,
-      "topic": "Networks & Topologies",
-      "question": "A Bluetooth connection between a smartphone and wireless headphones is an example of which type of network?",
-      "options": [
-        "PAN (Personal Area Network)",
-        "LAN (Local Area Network)",
-        "MAN (Metropolitan Area Network)",
-        "WAN (Wide Area Network)"
-      ],
-      "correct_answer": "PAN (Personal Area Network)",
-      "explanation": "PAN covers the shortest range (around 10 meters) for connecting personal wearable and nearby devices via Bluetooth or hotspot."
-    },
-    {
-      "id": 17,
-      "topic": "Networks & Topologies",
-      "question": "In which network topology are all devices connected to a central Hub or Switch?",
-      "options": [
-        "Bus Topology",
-        "Ring Topology",
-        "Star Topology",
-        "Mesh Topology"
-      ],
-      "correct_answer": "Star Topology",
-      "explanation": "In Star topology, every node connects directly to a central hub/switch. It is easy to troubleshoot, though if the central hub fails, the whole network goes down."
-    },
-    {
-      "id": 18,
-      "topic": "Networking Devices",
-      "question": "Which networking device converts digital signals from a computer into analog signals for transmission over telephone/cable lines?",
-      "options": [
-        "Hub",
-        "Switch",
-        "Modem",
-        "Repeater"
-      ],
-      "correct_answer": "Modem",
-      "explanation": "A Modem (Modulator-Demodulator) performs modulation (digital to analog) and demodulation (analog to digital) to connect a home/office LAN to an ISP."
-    },
-    {
-      "id": 19,
-      "topic": "Networking Devices",
-      "question": "What is the key difference between a Hub and a Switch?",
-      "options": [
-        "A Hub uses a MAC Address table; a Switch broadcasts to all ports.",
-        "A Switch uses a MAC Address table to send data only to the destination port; a Hub broadcasts to all ports.",
-        "A Hub operates at Layer 3; a Switch operates at Layer 1.",
-        "A Hub supports full-duplex; a Switch supports only half-duplex."
-      ],
-      "correct_answer": "A Switch uses a MAC Address table to send data only to the destination port; a Hub broadcasts to all ports.",
-      "explanation": "A Switch is an intelligent Layer 2 device that uses a MAC address table to direct traffic specifically to the intended port, whereas a Hub broadcasts data to all connected ports."
-    },
-    {
-      "id": 20,
-      "topic": "Internet Basics & Addressing",
-      "question": "Who is credited with inventing the World Wide Web (WWW) in 1989?",
-      "options": [
-        "Charles Babbage",
-        "Tim Berners-Lee",
-        "Bill Gates",
-        "Vint Cerf"
-      ],
-      "correct_answer": "Tim Berners-Lee",
-      "explanation": "Tim Berners-Lee created the World Wide Web (WWW) in 1989 as a global collection of hyperlinked documents."
-    },
-    {
-      "id": 21,
-      "topic": "Internet Basics & Addressing",
-      "question": "What is the size of an IPv6 address?",
-      "options": [
-        "32-bit",
-        "64-bit",
-        "128-bit",
-        "256-bit"
-      ],
-      "correct_answer": "128-bit",
-      "explanation": "IPv4 uses 32-bit addresses (~4.3 billion addresses), while IPv6 uses 128-bit addresses written in colon-hexadecimal notation to provide virtually unlimited addresses."
-    },
-    {
-      "id": 22,
-      "topic": "Internet Basics & Addressing",
-      "question": "Which system acts as the 'Phonebook of the Internet' by converting domain names (like google.com) into IP addresses?",
-      "options": [
-        "HTTP",
-        "DNS (Domain Name System)",
-        "URL",
-        "SSL/TLS"
-      ],
-      "correct_answer": "DNS (Domain Name System)",
-      "explanation": "DNS translates human-readable domain names into machine-readable IP addresses so browsers can load websites."
-    },
-    {
-      "id": 23,
-      "topic": "Email & e-Governance",
-      "question": "In an email, what does 'BCC' stand for?",
-      "options": [
-        "Basic Carbon Copy",
-        "Blind Carbon Copy",
-        "Binary Communication Code",
-        "Broadcast Control Copy"
-      ],
-      "correct_answer": "Blind Carbon Copy",
-      "explanation": "BCC (Blind Carbon Copy) lets you send a copy of an email to recipients whose email addresses remain hidden from other recipients."
-    },
-    {
-      "id": 24,
-      "topic": "Email & e-Governance",
-      "question": "Which email protocol is used primarily for SENDING outgoing emails from a client to a server?",
-      "options": [
-        "POP3",
-        "IMAP",
-        "SMTP",
-        "HTTP"
-      ],
-      "correct_answer": "SMTP",
-      "explanation": "SMTP (Simple Mail Transfer Protocol) handles outgoing mail delivery, while POP3 and IMAP are used for receiving/retrieving emails."
-    },
-    {
-      "id": 25,
-      "topic": "Email & e-Governance",
-      "question": "Which Digital India initiative provides a secure cloud platform for storing and verifying official documents digitally?",
-      "options": [
-        "MyGov",
-        "DigiLocker",
-        "BHIM",
-        "e-Hospital"
-      ],
-      "correct_answer": "DigiLocker",
-      "explanation": "DigiLocker is a flagship Digital India platform for issuing, storing, and verifying official digital documents."
-    },
-    {
-      "id": 26,
-      "topic": "Malware & Cyber Threats",
-      "question": "Which type of malware encrypts a user's files and demands payment for the decryption key?",
-      "options": [
-        "Adware",
-        "Spyware",
-        "Ransomware",
-        "Trojan Horse"
-      ],
-      "correct_answer": "Ransomware",
-      "explanation": "Ransomware locks or encrypts victim data and demands a ransom (payment) to restore access. Common examples include WannaCry and CryptoLocker."
-    },
-    {
-      "id": 27,
-      "topic": "Malware & Cyber Threats",
-      "question": "How does a computer Worm differ from a Virus?",
-      "options": [
-        "A Worm needs a host file and human action to spread.",
-        "A Worm is a standalone, self-replicating program that spreads automatically across networks without a host file.",
-        "A Virus can only spread via email attachments.",
-        "A Worm only displays pop-up ads."
-      ],
-      "correct_answer": "A Worm is a standalone, self-replicating program that spreads automatically across networks without a host file.",
-      "explanation": "Unlike a virus, which attaches to a host file and needs user action to execute, a worm replicates independently across network connections."
-    },
-    {
-      "id": 28,
-      "topic": "Cyber Security Tools",
-      "question": "Which security system acts as a barrier between a trusted internal network and an untrusted external network to block unauthorized access?",
-      "options": [
-        "Disk Defragmenter",
-        "Firewall",
-        "Browser Cache",
-        "Password Manager"
-      ],
-      "correct_answer": "Firewall",
-      "explanation": "A firewall (hardware or software) monitors and filters incoming and outgoing network traffic based on predetermined security rules."
-    },
-    {
-      "id": 29,
-      "topic": "Important IT Abbreviations",
-      "question": "What does 'ASCII' stand for?",
-      "options": [
-        "American Standard Code for Information Interchange",
-        "Advanced System Code for Internet Integration",
-        "Automated Standard Computer Interface Index",
-        "Application Software Code for Internal Input"
-      ],
-      "correct_answer": "American Standard Code for Information Interchange",
-      "explanation": "ASCII is a widely used 7-bit character encoding standard for representing text in computers and communication devices."
-    },
-    {
-      "id": 30,
-      "topic": "Windows & MS Office Shortcuts",
-      "question": "Which keyboard shortcut permanently deletes a selected file in Windows without sending it to the Recycle Bin?",
-      "options": [
-        "Ctrl + Delete",
-        "Alt + F4",
-        "Shift + Delete",
-        "Ctrl + X"
-      ],
-      "correct_answer": "Shift + Delete",
-      "explanation": "Pressing Shift + Delete bypasses the Recycle Bin and permanently deletes the selected file or folder."
+      "id": "jkssb-mts-mock-008",
+      "title": "JKSSB MTS Computer Fundamentals - Super 30 Mock Test",
+      "description": "30-question Computer Fundamentals practice test. 30 minutes; 1 mark per correct answer and 0.25 negative marking for each incorrect answer.",
+      "durationMinutes": 30,
+      "totalQuestions": 30,
+      "totalMarks": 30,
+      "published": "2026-12-26",
+      "markingScheme": {
+        "correct": 1,
+        "incorrect": -0.25,
+        "unanswered": 0,
+        "negativeMarkingConfigurable": false
+      },
+      "questions": [
+        {
+          "id": "test08-q001",
+          "subject": "Computer",
+          "topic": "Memory & Storage",
+          "difficulty": "Moderate",
+          "question": "Which of the following is a volatile primary memory used by the CPU for temporary working data?",
+          "options": [
+            "ROM (Read-Only Memory)",
+            "RAM (Random Access Memory)",
+            "HDD (Hard Disk Drive)",
+            "SSD (Solid State Drive)"
+          ],
+          "answer": 1,
+          "explanation": "RAM is volatile memory, meaning its contents are lost when the power is turned off. It temporarily holds running apps and open files for quick CPU access."
+        },
+        {
+          "id": "test08-q002",
+          "subject": "Computer",
+          "topic": "Memory & Storage",
+          "difficulty": "Moderate",
+          "question": "Which type of ROM can be erased using ultraviolet (UV) light?",
+          "options": [
+            "PROM",
+            "EPROM",
+            "EEPROM",
+            "Flash Memory"
+          ],
+          "answer": 1,
+          "explanation": "EPROM (Erasable Programmable Read-Only Memory) can be erased by exposing it to strong ultraviolet light and then reprogrammed."
+        },
+        {
+          "id": "test08-q003",
+          "subject": "Computer",
+          "topic": "Memory Units",
+          "difficulty": "Moderate",
+          "question": "How many Bits make 1 Nibble?",
+          "options": [
+            "2 Bits",
+            "4 Bits",
+            "8 Bits",
+            "16 Bits"
+          ],
+          "answer": 1,
+          "explanation": "In computer memory units, 1 Bit is the smallest unit (0 or 1), 4 Bits equal 1 Nibble, and 8 Bits equal 1 Byte."
+        },
+        {
+          "id": "test08-q004",
+          "subject": "Computer",
+          "topic": "Memory Units",
+          "difficulty": "Moderate",
+          "question": "1 Kilobyte (KB) is equal to how many Bytes?",
+          "options": [
+            "1000 Bytes",
+            "512 Bytes",
+            "1024 Bytes",
+            "2048 Bytes"
+          ],
+          "answer": 2,
+          "explanation": "In binary computing standards, 1 Kilobyte (KB) equals 2^10 or 1,024 Bytes."
+        },
+        {
+          "id": "test08-q005",
+          "subject": "Computer",
+          "topic": "Memory & Storage",
+          "difficulty": "Moderate",
+          "question": "Which storage device uses flash-based technology with no moving parts, making it significantly faster than an HDD?",
+          "options": [
+            "CD-ROM",
+            "Floppy Disk",
+            "SSD (Solid State Drive)",
+            "Magnetic Tape"
+          ],
+          "answer": 2,
+          "explanation": "An SSD stores data on flash memory chips with no spinning platters or moving mechanical parts, providing much faster read/write speeds than an HDD."
+        },
+        {
+          "id": "test08-q006",
+          "subject": "Computer",
+          "topic": "Software & Operating Systems",
+          "difficulty": "Moderate",
+          "question": "Which of the following is an example of System Software?",
+          "options": [
+            "MS Word",
+            "Google Chrome",
+            "Operating System (Windows/Linux)",
+            "VLC Media Player"
+          ],
+          "answer": 2,
+          "explanation": "System software controls hardware and manages system resources. Examples include Operating Systems, Device Drivers, and BIOS."
+        },
+        {
+          "id": "test08-q007",
+          "subject": "Computer",
+          "topic": "Software & Operating Systems",
+          "difficulty": "Moderate",
+          "question": "Which operating system is open-source, widely used in servers, and commonly associated with Ubuntu?",
+          "options": [
+            "Windows",
+            "macOS",
+            "iOS",
+            "Linux"
+          ],
+          "answer": 3,
+          "explanation": "Linux is a free, open-source, and secure operating system widely used in servers, development, and distributions like Ubuntu."
+        },
+        {
+          "id": "test08-q008",
+          "subject": "Computer",
+          "topic": "Windows Basics & Utilities",
+          "difficulty": "Moderate",
+          "question": "Which Windows shortcut key opens the Task Manager directly to monitor performance or end unresponsive tasks?",
+          "options": [
+            "Win + E",
+            "Ctrl + Shift + Esc",
+            "Win + D",
+            "Alt + Tab"
+          ],
+          "answer": 1,
+          "explanation": "Pressing Ctrl + Shift + Esc directly launches Task Manager in Windows."
+        },
+        {
+          "id": "test08-q009",
+          "subject": "Computer",
+          "topic": "MS Word",
+          "difficulty": "Moderate",
+          "question": "Which feature in MS Word is used to send mass personalized letters or emails from a single template and recipient list?",
+          "options": [
+            "Page Setup",
+            "Mail Merge",
+            "Track Changes",
+            "WordArt"
+          ],
+          "answer": 1,
+          "explanation": "Mail Merge combines a main document template with a data source (like an Excel sheet of names and addresses) to create personalized documents in bulk."
+        },
+        {
+          "id": "test08-q010",
+          "subject": "Computer",
+          "topic": "MS Excel",
+          "difficulty": "Moderate",
+          "question": "What is the intersection of a row and a column in MS Excel called?",
+          "options": [
+            "Workbook",
+            "Worksheet",
+            "Cell",
+            "Formula Bar"
+          ],
+          "answer": 2,
+          "explanation": "A Cell is the basic box formed where a row (numbered 1, 2, 3...) and a column (lettered A, B, C...) intersect, identified by addresses like A1 or B5."
+        },
+        {
+          "id": "test08-q011",
+          "subject": "Computer",
+          "topic": "MS Excel",
+          "difficulty": "Moderate",
+          "question": "Which Excel function is used to count ONLY the cells containing numerical values in a range?",
+          "options": [
+            "=SUM()",
+            "=COUNT()",
+            "=COUNTA()",
+            "=AVERAGE()"
+          ],
+          "answer": 1,
+          "explanation": "The COUNT function counts only cells containing numbers, whereas COUNTA counts all non-empty cells (both text and numbers)."
+        },
+        {
+          "id": "test08-q012",
+          "subject": "Computer",
+          "topic": "MS Excel",
+          "difficulty": "Moderate",
+          "question": "Which shortcut key is used to edit the active cell directly in MS Excel?",
+          "options": [
+            "F1",
+            "F2",
+            "F5",
+            "F12"
+          ],
+          "answer": 1,
+          "explanation": "Pressing F2 puts the active cell into edit mode, allowing you to modify its contents without overwriting them."
+        },
+        {
+          "id": "test08-q013",
+          "subject": "Computer",
+          "topic": "MS PowerPoint",
+          "difficulty": "Moderate",
+          "question": "In MS PowerPoint, visual effects that occur when moving from one slide to the next are called:",
+          "options": [
+            "Animations",
+            "Transitions",
+            "Themes",
+            "Layouts"
+          ],
+          "answer": 1,
+          "explanation": "Transitions apply to the movement between slides (e.g., Fade, Push, Wipe), while Animations apply to individual objects on a slide."
+        },
+        {
+          "id": "test08-q014",
+          "subject": "Computer",
+          "topic": "MS PowerPoint",
+          "difficulty": "Moderate",
+          "question": "Which function key starts a PowerPoint Slide Show from the beginning?",
+          "options": [
+            "F2",
+            "F5",
+            "Shift + F5",
+            "F12"
+          ],
+          "answer": 1,
+          "explanation": "F5 starts the slide show from the first slide, while Shift + F5 starts it from the current slide."
+        },
+        {
+          "id": "test08-q015",
+          "subject": "Computer",
+          "topic": "MS Access",
+          "difficulty": "Moderate",
+          "question": "In MS Access, what uniquely identifies each record in a table and cannot contain NULL values?",
+          "options": [
+            "Field",
+            "Row",
+            "Primary Key",
+            "Query"
+          ],
+          "answer": 2,
+          "explanation": "A Primary Key uniquely identifies every row/record in a database table (such as a Roll No. or ID) and prevents duplicate or NULL entries."
+        },
+        {
+          "id": "test08-q016",
+          "subject": "Computer",
+          "topic": "Networks & Topologies",
+          "difficulty": "Moderate",
+          "question": "A Bluetooth connection between a smartphone and wireless headphones is an example of which type of network?",
+          "options": [
+            "PAN (Personal Area Network)",
+            "LAN (Local Area Network)",
+            "MAN (Metropolitan Area Network)",
+            "WAN (Wide Area Network)"
+          ],
+          "answer": 0,
+          "explanation": "PAN covers the shortest range (around 10 meters) for connecting personal wearable and nearby devices via Bluetooth or hotspot."
+        },
+        {
+          "id": "test08-q017",
+          "subject": "Computer",
+          "topic": "Networks & Topologies",
+          "difficulty": "Moderate",
+          "question": "In which network topology are all devices connected to a central Hub or Switch?",
+          "options": [
+            "Bus Topology",
+            "Ring Topology",
+            "Star Topology",
+            "Mesh Topology"
+          ],
+          "answer": 2,
+          "explanation": "In Star topology, every node connects directly to a central hub/switch. It is easy to troubleshoot, though if the central hub fails, the whole network goes down."
+        },
+        {
+          "id": "test08-q018",
+          "subject": "Computer",
+          "topic": "Networking Devices",
+          "difficulty": "Moderate",
+          "question": "Which networking device converts digital signals from a computer into analog signals for transmission over telephone/cable lines?",
+          "options": [
+            "Hub",
+            "Switch",
+            "Modem",
+            "Repeater"
+          ],
+          "answer": 2,
+          "explanation": "A Modem (Modulator-Demodulator) performs modulation (digital to analog) and demodulation (analog to digital) to connect a home/office LAN to an ISP."
+        },
+        {
+          "id": "test08-q019",
+          "subject": "Computer",
+          "topic": "Networking Devices",
+          "difficulty": "Moderate",
+          "question": "What is the key difference between a Hub and a Switch?",
+          "options": [
+            "A Hub uses a MAC Address table; a Switch broadcasts to all ports.",
+            "A Switch uses a MAC Address table to send data only to the destination port; a Hub broadcasts to all ports.",
+            "A Hub operates at Layer 3; a Switch operates at Layer 1.",
+            "A Hub supports full-duplex; a Switch supports only half-duplex."
+          ],
+          "answer": 1,
+          "explanation": "A Switch is an intelligent Layer 2 device that uses a MAC address table to direct traffic specifically to the intended port, whereas a Hub broadcasts data to all connected ports."
+        },
+        {
+          "id": "test08-q020",
+          "subject": "Computer",
+          "topic": "Internet Basics & Addressing",
+          "difficulty": "Moderate",
+          "question": "Who is credited with inventing the World Wide Web (WWW) in 1989?",
+          "options": [
+            "Charles Babbage",
+            "Tim Berners-Lee",
+            "Bill Gates",
+            "Vint Cerf"
+          ],
+          "answer": 1,
+          "explanation": "Tim Berners-Lee created the World Wide Web (WWW) in 1989 as a global collection of hyperlinked documents."
+        },
+        {
+          "id": "test08-q021",
+          "subject": "Computer",
+          "topic": "Internet Basics & Addressing",
+          "difficulty": "Moderate",
+          "question": "What is the size of an IPv6 address?",
+          "options": [
+            "32-bit",
+            "64-bit",
+            "128-bit",
+            "256-bit"
+          ],
+          "answer": 2,
+          "explanation": "IPv4 uses 32-bit addresses (~4.3 billion addresses), while IPv6 uses 128-bit addresses written in colon-hexadecimal notation to provide virtually unlimited addresses."
+        },
+        {
+          "id": "test08-q022",
+          "subject": "Computer",
+          "topic": "Internet Basics & Addressing",
+          "difficulty": "Moderate",
+          "question": "Which system acts as the 'Phonebook of the Internet' by converting domain names (like google.com) into IP addresses?",
+          "options": [
+            "HTTP",
+            "DNS (Domain Name System)",
+            "URL",
+            "SSL/TLS"
+          ],
+          "answer": 1,
+          "explanation": "DNS translates human-readable domain names into machine-readable IP addresses so browsers can load websites."
+        },
+        {
+          "id": "test08-q023",
+          "subject": "Computer",
+          "topic": "Email & e-Governance",
+          "difficulty": "Moderate",
+          "question": "In an email, what does 'BCC' stand for?",
+          "options": [
+            "Basic Carbon Copy",
+            "Blind Carbon Copy",
+            "Binary Communication Code",
+            "Broadcast Control Copy"
+          ],
+          "answer": 1,
+          "explanation": "BCC (Blind Carbon Copy) lets you send a copy of an email to recipients whose email addresses remain hidden from other recipients."
+        },
+        {
+          "id": "test08-q024",
+          "subject": "Computer",
+          "topic": "Email & e-Governance",
+          "difficulty": "Moderate",
+          "question": "Which email protocol is used primarily for SENDING outgoing emails from a client to a server?",
+          "options": [
+            "POP3",
+            "IMAP",
+            "SMTP",
+            "HTTP"
+          ],
+          "answer": 2,
+          "explanation": "SMTP (Simple Mail Transfer Protocol) handles outgoing mail delivery, while POP3 and IMAP are used for receiving/retrieving emails."
+        },
+        {
+          "id": "test08-q025",
+          "subject": "Computer",
+          "topic": "Email & e-Governance",
+          "difficulty": "Moderate",
+          "question": "Which Digital India initiative provides a secure cloud platform for storing and verifying official documents digitally?",
+          "options": [
+            "MyGov",
+            "DigiLocker",
+            "BHIM",
+            "e-Hospital"
+          ],
+          "answer": 1,
+          "explanation": "DigiLocker is a flagship Digital India platform for issuing, storing, and verifying official digital documents."
+        },
+        {
+          "id": "test08-q026",
+          "subject": "Computer",
+          "topic": "Malware & Cyber Threats",
+          "difficulty": "Moderate",
+          "question": "Which type of malware encrypts a user's files and demands payment for the decryption key?",
+          "options": [
+            "Adware",
+            "Spyware",
+            "Ransomware",
+            "Trojan Horse"
+          ],
+          "answer": 2,
+          "explanation": "Ransomware locks or encrypts victim data and demands a ransom (payment) to restore access. Common examples include WannaCry and CryptoLocker."
+        },
+        {
+          "id": "test08-q027",
+          "subject": "Computer",
+          "topic": "Malware & Cyber Threats",
+          "difficulty": "Moderate",
+          "question": "How does a computer Worm differ from a Virus?",
+          "options": [
+            "A Worm needs a host file and human action to spread.",
+            "A Worm is a standalone, self-replicating program that spreads automatically across networks without a host file.",
+            "A Virus can only spread via email attachments.",
+            "A Worm only displays pop-up ads."
+          ],
+          "answer": 1,
+          "explanation": "Unlike a virus, which attaches to a host file and needs user action to execute, a worm replicates independently across network connections."
+        },
+        {
+          "id": "test08-q028",
+          "subject": "Computer",
+          "topic": "Cyber Security Tools",
+          "difficulty": "Moderate",
+          "question": "Which security system acts as a barrier between a trusted internal network and an untrusted external network to block unauthorized access?",
+          "options": [
+            "Disk Defragmenter",
+            "Firewall",
+            "Browser Cache",
+            "Password Manager"
+          ],
+          "answer": 1,
+          "explanation": "A firewall (hardware or software) monitors and filters incoming and outgoing network traffic based on predetermined security rules."
+        },
+        {
+          "id": "test08-q029",
+          "subject": "Computer",
+          "topic": "Important IT Abbreviations",
+          "difficulty": "Moderate",
+          "question": "What does 'ASCII' stand for?",
+          "options": [
+            "American Standard Code for Information Interchange",
+            "Advanced System Code for Internet Integration",
+            "Automated Standard Computer Interface Index",
+            "Application Software Code for Internal Input"
+          ],
+          "answer": 0,
+          "explanation": "ASCII is a widely used 7-bit character encoding standard for representing text in computers and communication devices."
+        },
+        {
+          "id": "test08-q030",
+          "subject": "Computer",
+          "topic": "Windows & MS Office Shortcuts",
+          "difficulty": "Moderate",
+          "question": "Which keyboard shortcut permanently deletes a selected file in Windows without sending it to the Recycle Bin?",
+          "options": [
+            "Ctrl + Delete",
+            "Alt + F4",
+            "Shift + Delete",
+            "Ctrl + X"
+          ],
+          "answer": 2,
+          "explanation": "Pressing Shift + Delete bypasses the Recycle Bin and permanently deletes the selected file or folder."
+        }
+      ]
     }
   ]
 }
