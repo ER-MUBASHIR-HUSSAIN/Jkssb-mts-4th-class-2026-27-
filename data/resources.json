@@ -1,8 +1,3 @@
 {
-  "announcements": [
-    {
-      "title": "Welcome to JKSSB MTS Study Hub",
-      "message": "New notes and mock tests will be added here regularly."
-    }
-  ]
+  "announcement": "Welcome to the JKSSB MTS free study hub."
 }
