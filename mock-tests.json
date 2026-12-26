@@ -1,0 +1,99 @@
+{
+  "tests": [
+    {
+      "id": "jkssb-demo-001",
+      "title": "JKSSB MTS Practice Demo 01",
+      "description": "A short demo quiz to test the new test interface. Replace with your full 60-question mock test.",
+      "durationMinutes": 60,
+      "totalQuestions": 6,
+      "totalMarks": 6,
+      "published": "2026-12-26",
+      "questions": [
+        {
+          "id": "demo-q001",
+          "subject": "History",
+          "difficulty": "Easy",
+          "question": "Who founded the Maurya Empire?",
+          "options": [
+            "Ashoka",
+            "Chandragupta Maurya",
+            "Bindusara",
+            "Harsha"
+          ],
+          "answer": 1,
+          "explanation": "Chandragupta Maurya founded the Maurya Empire with the guidance of Chanakya."
+        },
+        {
+          "id": "demo-q002",
+          "subject": "Geography",
+          "difficulty": "Easy",
+          "question": "Which is the largest planet in our Solar System?",
+          "options": [
+            "Earth",
+            "Mars",
+            "Jupiter",
+            "Venus"
+          ],
+          "answer": 2,
+          "explanation": "Jupiter is the largest planet in the Solar System."
+        },
+        {
+          "id": "demo-q003",
+          "subject": "Indian Polity",
+          "difficulty": "Easy",
+          "question": "The Constitution of India came into effect on which date?",
+          "options": [
+            "15 August 1947",
+            "26 January 1950",
+            "26 November 1949",
+            "2 October 1950"
+          ],
+          "answer": 1,
+          "explanation": "The Constitution came into effect on 26 January 1950."
+        },
+        {
+          "id": "demo-q004",
+          "subject": "General Science",
+          "difficulty": "Easy",
+          "question": "Which gas do plants primarily absorb during photosynthesis?",
+          "options": [
+            "Oxygen",
+            "Nitrogen",
+            "Carbon dioxide",
+            "Hydrogen"
+          ],
+          "answer": 2,
+          "explanation": "Plants absorb carbon dioxide and use light energy to make sugars during photosynthesis."
+        },
+        {
+          "id": "demo-q005",
+          "subject": "Reasoning",
+          "difficulty": "Easy",
+          "question": "Find the next number: 2, 4, 8, 16, __.",
+          "options": [
+            "18",
+            "24",
+            "30",
+            "32"
+          ],
+          "answer": 3,
+          "explanation": "Each number is multiplied by 2, so 16 × 2 = 32."
+        },
+        {
+          "id": "demo-q006",
+          "subject": "Mathematics",
+          "difficulty": "Easy",
+          "question": "What is 15% of 200?",
+          "options": [
+            "15",
+            "20",
+            "30",
+            "35"
+          ],
+          "answer": 2,
+          "explanation": "15% of 200 = 15/100 × 200 = 30."
+        }
+      ]
+    }
+  ]
+}
