@@ -1,67 +1,132 @@
-# JKSSB MTS Professional Learning Dashboard
+<div align="center">
 
-A mobile-first static GitHub Pages study hub for JKSSB MTS 4th Class.
+# 📚 JKSSB MTS & 4th Class (2026–27) Preparation Portal
 
-## Deploy to the existing repository
+**A fast, accessible, and exam-focused static web portal for Jammu & Kashmir Services Selection Board (JKSSB) aspirants.**
 
-Repository: `ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-`  
-Branch: `main`
+[![GitHub Pages](https://img.shields.io/badge/Live%20Site-GitHub%20Pages-22c55e?style=for-the-badge&logo=githubpages&logoColor=white)](https://er-mubashir-hussain.github.io/Jkssb-mts-4th-class-2026-27-/)
+[![Repository](https://img.shields.io/badge/Repo-JKSSB--MTS--2026--27-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-)
+[![Status](https://img.shields.io/badge/Status-Active-3b82f6?style=for-the-badge)](https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-/commits/main)
+[![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge)](LICENSE)
 
-Upload the **contents** of this folder into the repository root, preserving the folders. Replace `index.html`, `css/styles.css`, `js/app.js`, `assets/logo.svg`, `manifest.webmanifest`, and the JSON files. Keep your existing PDFs in `study-material/` and `pyq/`.
+[🌐 Visit Live Website](https://er-mubashir-hussain.github.io/Jkssb-mts-4th-class-2026-27-/) • [🐛 Report an Issue](https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-/issues) • [🤝 Contribute](https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-/pulls)
 
-Expected layout:
+</div>
 
+---
+
+## 📖 About the Project
+
+The **JKSSB MTS & 4th Class (2026–27) Preparation Portal** is an open, lightweight web resource built to help candidates prepare systematically for the upcoming JKSSB Multi-Tasking Staff (MTS) and Class IV recruitment examinations. Hosted on GitHub Pages, it provides instant, mobile-friendly access to syllabus guidance, structured study material, and practice resources without requiring sign-ups or heavy downloads.
+
+---
+
+## ✨ Key Features
+
+- **📋 Exam Pattern & Syllabus Overview** — Clear breakdown of subjects, weightage, and topic-wise coverage for 2026–27.
+- **📘 Structured Subject Resources** — Organized sections covering:
+  - General English
+  - General Awareness (with a dedicated focus on Jammu & Kashmir)
+  - Basic Mathematics
+  - Basic Reasoning
+- **📱 Responsive & Lightweight UI** — Designed to load quickly on mobile devices and low-bandwidth connections.
+- **🔄 Continuously Updated** — Easily extensible structure for adding new notes, mock sets, and current affairs updates.
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+| :--- | :--- |
+| **Markup** | HTML5 |
+| **Styling** | CSS3 |
+| **Interactivity** | JavaScript (ES6+) |
+| **Hosting** | GitHub Pages |
+
+---
+
+## 📂 Project Structure
+
+```text
+Jkssb-mts-4th-class-2026-27-/
+├── index.html          # Main landing page
+├── css/                # Stylesheets
+├── js/                 # Scripts for interactive features
+├── assets/             # Images, icons, or downloadable study resources
+└── README.md           # Project documentation
 ```
-index.html
-manifest.webmanifest
-.nojekyll
-css/styles.css
-js/app.js
-assets/logo.svg
-data/resources.json
-data/mock-tests.json
-study-material/general-awareness/*.pdf
-study-material/english/*.pdf
-study-material/reasoning/*.pdf
-study-material/numerical-ability/*.pdf
-study-material/computer/*.pdf
-pyq/*.pdf
-```
 
-## PDF discovery
+*(Adjust folder names above if your repository layout differs.)*
 
-The app reads the public GitHub repository tree and falls back to the GitHub Contents API. PDFs must be committed to the exact folders above, on the `main` branch. The repository must be public for anonymous visitors to load its files. Preview opens an embedded PDF frame; if a browser blocks embedded PDF rendering, use Open in new tab.
+---
 
-## Add a daily mock test
+## 🚀 Getting Started Locally
 
-Edit `data/mock-tests.json` and add another object inside the `tests` array. Example:
+No build tools or package installations are required.
 
-```json
-{
-  "id": "mts-mock-02",
-  "title": "JKSSB MTS Daily Mock Test 02",
-  "description": "General awareness and English practice",
-  "subject": "Mixed Practice",
-  "durationMinutes": 20,
-  "published": "2026-12-27",
-  "questions": [
-    {
-      "question": "Your question goes here?",
-      "options": ["Option A", "Option B", "Option C", "Option D"],
-      "answer": 1,
-      "explanation": "Write a short explanation here."
-    }
-  ]
-}
-```
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-.git
+   ```
+2. **Navigate into the project directory**
+   ```bash
+   cd Jkssb-mts-4th-class-2026-27-
+   ```
+3. **Launch the site**
+   Open `index.html` directly in your browser, or serve it locally:
+   ```bash
+   npx serve .
+   ```
 
-`answer` is a zero-based option index: 0 for A, 1 for B, 2 for C, 3 for D. Keep valid JSON (commas and quotation marks matter). Commit the file; the test will appear automatically. Do not add answers in any public question text if you want to keep them hidden until submission—the answer key is in the client-side JSON and is therefore visible to technically curious visitors.
+---
 
-## Adcash
+## 🌐 Deployment (GitHub Pages)
 
-The supplied Adcash AutoTag script and zone ID are included in `index.html`. Third-party ad behavior is controlled by Adcash, not this app. Remove that script block if you no longer want AutoTag ads.
+This site is configured for automatic deployment via **GitHub Pages**:
 
-## Important
+1. Navigate to **Settings → Pages** in the repository.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select the **`main`** branch and **`/ (root)`** folder, then click **Save**.
+4. Your site will be live at:  
+   **`https://er-mubashir-hussain.github.io/Jkssb-mts-4th-class-2026-27-/`**
 
-- Static GitHub Pages cannot provide a private admin panel by itself. To add tests daily, edit `data/mock-tests.json` in GitHub (or upload the updated file).
-- This is an independent educational resource and is not affiliated with JKSSB or any government department.
+---
+
+## 🤝 Contributing
+
+Contributions from fellow educators, developers, and aspirants are warmly welcomed!
+
+1. Fork the repository.
+2. Create a new branch (`git checkout -b feature/add-jk-history-notes`).
+3. Commit your changes (`git commit -m "Add J&K History summary notes"`).
+4. Push to your branch (`git push origin feature/add-jk-history-notes`).
+5. Open a **Pull Request**.
+
+If you spot an error in any question, syllabus detail, or link, please [open an issue](https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-/issues).
+
+---
+
+## ⚠️ Disclaimer
+
+This website is an independent, community-oriented educational resource created solely for exam preparation. It is **not** affiliated with or endorsed by the **Jammu & Kashmir Services Selection Board (JKSSB)** or any government entity. Candidates are advised to verify official notifications, eligibility criteria, exam dates, and syllabi directly on the official JKSSB website.
+
+---
+
+## 👤 Author
+
+**Er. Mubashir Hussain**  
+- GitHub: [@ER-MUBASHIR-HUSSAIN](https://github.com/ER-MUBASHIR-HUSSAIN)
+
+---
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+---
+
+<div align="center">
+
+⭐ **If you find this portal helpful for your preparation, please consider starring the repository!**
+
+</div>
