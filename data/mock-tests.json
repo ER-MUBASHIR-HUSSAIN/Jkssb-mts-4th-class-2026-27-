@@ -1,1 +1,69 @@
-
+{
+  "tests": [
+    {
+      "id": "demo-mts-01",
+      "title": "JKSSB MTS Mini Mock Test 01",
+      "description": "A starter practice test. Replace or add questions in this file whenever you publish a new mock test.",
+      "subject": "Mixed Practice",
+      "durationMinutes": 10,
+      "published": "2026-12-26",
+      "questions": [
+        {
+          "question": "Which of the following is the capital of Jammu and Kashmir (UT)?",
+          "options": [
+            "Jammu",
+            "Srinagar",
+            "Both Jammu and Srinagar are seasonal capitals",
+            "Leh"
+          ],
+          "answer": 2,
+          "explanation": "Jammu and Srinagar serve as the winter and summer capitals respectively."
+        },
+        {
+          "question": "Choose the correctly spelled word.",
+          "options": [
+            "Accomodation",
+            "Accommodation",
+            "Acommodation",
+            "Accommadation"
+          ],
+          "answer": 1,
+          "explanation": "Accommodation is spelled with double c and double m."
+        },
+        {
+          "question": "What is 15% of 200?",
+          "options": [
+            "15",
+            "20",
+            "30",
+            "35"
+          ],
+          "answer": 2,
+          "explanation": "15% of 200 = 0.15 \u00d7 200 = 30."
+        },
+        {
+          "question": "Which device is used to input text into a computer?",
+          "options": [
+            "Monitor",
+            "Keyboard",
+            "Speaker",
+            "Printer"
+          ],
+          "answer": 1,
+          "explanation": "A keyboard is an input device used to enter text and commands."
+        },
+        {
+          "question": "Find the next number: 2, 4, 8, 16, __",
+          "options": [
+            "18",
+            "24",
+            "30",
+            "32"
+          ],
+          "answer": 3,
+          "explanation": "Each term is multiplied by 2, so the next number is 32."
+        }
+      ]
+    }
+  ]
+}
