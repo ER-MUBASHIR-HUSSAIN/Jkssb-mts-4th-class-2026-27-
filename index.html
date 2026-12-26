@@ -11,7 +11,7 @@
   <header class="topbar clay">
     <a class="brand" href="index.html"><img src="assets/jkssb-mts-logo-wallpaper.jpg" alt="JKSSB MTS logo"><span><b>JKSSB MTS</b><small>FREE STUDY HUB · 2026–27</small></span></a>
     <nav class="desktop-nav"><a href="#materials">Study Library</a><a href="#mock-tests">Mock Tests</a><a href="#papers">Previous Papers</a></nav>
-    <div class="top-actions"><button class="icon-btn" id="themeToggle" aria-label="Toggle theme">☾</button><button class="pill-link" id="shareWebsite" type="button">Share website ↗</button><a class="pill-link" href="https://t.me/KnowledgeSmuggle" target="_blank" rel="noopener">Telegram ↗</a></div>
+    <div class="top-actions"><button class="icon-btn" id="themeToggle" aria-label="Toggle theme">☾</button><button class="pill-link" id="shareWebsite" type="button">Share website ↗</button><a class="pill-link" href="#feedback">Feedback ✉</a><a class="pill-link" href="https://t.me/KnowledgeSmuggle" target="_blank" rel="noopener">Telegram ↗</a></div>
   </header>
 
   <main class="shell">
@@ -60,7 +60,21 @@
     <section class="section-block" id="papers">
       <div class="papers-card clay"><div><span class="eyebrow">PREVIOUS YEAR PRACTICE</span><h2>Previous Year Question Papers</h2><p>Open the PYQ library and practise with available papers.</p></div><a class="btn btn-dark" href="#materials" id="openPyq">Explore papers →</a></div>
     </section>
-    <section class="footer-card clay"><div class="footer-brand"><img src="assets/jkssb-mts-logo-wallpaper.jpg" alt=""><b>JKSSB MTS 4th Class 2026–27</b></div><p>Independent educational resource. Not affiliated with JKSSB or any government department.</p><a href="https://t.me/KnowledgeSmuggle" target="_blank" rel="noopener">Join Telegram channel ↗</a><small>Designed & maintained by ER.SYED~MUBASHIR</small></section>
+
+    <section class="section-block" id="feedback">
+      <div class="section-heading"><div><span class="eyebrow">HELP US IMPROVE</span><h2>Send your feedback</h2><p>Share a suggestion, report a problem or tell us what would help your preparation.</p></div><span class="section-icon">💌</span></div>
+      <div class="feedback-panel clay">
+        <form id="feedbackForm" action="#" method="post" target="feedbackFrame" data-script-url="https://script.google.com/macros/s/AKfycby_I3gWekooKsIAZJLqJgl8PzrnVCLqFyUxinqnoyzsJeppU5KuSgMx8iAYjZJeEmBv2g/exec">
+          <div class="feedback-fields"><label>Name<input name="name" type="text" maxlength="80" autocomplete="name" required placeholder="Your name"></label><label>Email<input name="email" type="email" maxlength="120" autocomplete="email" required placeholder="Your email address"></label></div>
+          <label>Message<textarea name="message" rows="5" maxlength="2000" required placeholder="Write your feedback here..."></textarea></label>
+          <label class="website-trap" aria-hidden="true">Leave this field empty<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+          <input type="hidden" name="formStartedAt" id="feedbackStartedAt">
+          <button class="btn btn-dark" type="submit">Send feedback ↗</button><p id="feedbackStatus" class="feedback-status" role="status">Your email address is used only to reply to your feedback.</p>
+        </form>
+        <iframe name="feedbackFrame" id="feedbackFrame" title="Feedback submission" class="feedback-frame"></iframe>
+      </div>
+    </section>
+    <section class="footer-card clay"><div class="footer-brand"><img src="assets/jkssb-mts-logo-wallpaper.jpg" alt=""><b>JKSSB MTS 4th Class 2026–27</b></div><p>Independent educational resource. Not affiliated with JKSSB or any government department.</p><a href="#feedback">Send feedback ✉</a> · <a href="https://t.me/KnowledgeSmuggle" target="_blank" rel="noopener">Join Telegram channel ↗</a><small>Designed & maintained by ER.SYED~MUBASHIR</small></section>
   </main>
 
   <nav class="mobile-dock clay"><a href="#">⌂<small>Home</small></a><a href="#materials">▤<small>Library</small></a><a href="#mock-tests">✎<small>Mock tests</small></a><a href="#papers">▣<small>PYQ</small></a></nav>
@@ -69,5 +83,5 @@
 
   <script src="js/app.js"></script>
   <script id="aclib" type="text/javascript" src="//acscdn.com/script/aclib.js"></script>
-  <script type="text/javascript">if (window.aclib) { window.aclib.runAutoTag({ zoneId: 'awjyyuzl9c' }); }</script>
+  <script type="text/javascript">if (window.aclib) { window.aclib.runAutoTag({ zoneId: 'bkp4mih4ma' }); }</script>
 </body></html>
