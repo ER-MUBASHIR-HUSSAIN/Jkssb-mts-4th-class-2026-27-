@@ -1,4 +1,4 @@
-}{
+{
   "tests": [
     {
       "id": "jkssb-mts-mock-001",
@@ -6054,12 +6054,11 @@
           ],
           "answer": 1,
           "explanation": "Simple present ('am') shifts to simple past ('was') in indirect speech."
-        }
+
+      }
       ]
-    }
-  ]
-},
-{
+    },
+    {
   "test_title": "JKSSB MTS Computer Fundamentals - Super 30 Mock Test",
   "header": "ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-",
   "total_questions": 30,
