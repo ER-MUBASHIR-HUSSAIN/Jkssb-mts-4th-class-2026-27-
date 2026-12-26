@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f4f0"><meta name="description" content="JKSSB MTS free study hub, PDFs and mock tests">
+  <title>JKSSB MTS 4th Class 2026–27 | Study Hub</title>
+  <link rel="icon" href="assets/jkssb-mts-logo-wallpaper.jpg"><link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="home-page">
+  <div class="wallpaper-wash"></div>
+  <header class="topbar clay">
+    <a class="brand" href="index.html"><img src="assets/jkssb-mts-logo-wallpaper.jpg" alt="JKSSB MTS logo"><span><b>JKSSB MTS</b><small>FREE STUDY HUB · 2026–27</small></span></a>
+    <nav class="desktop-nav"><a href="#materials">Study Library</a><a href="#mock-tests">Mock Tests</a><a href="#papers">Previous Papers</a></nav>
+    <div class="top-actions"><button class="icon-btn" id="themeToggle" aria-label="Toggle theme">☾</button><button class="pill-link" id="shareWebsite" type="button">Share website ↗</button><a class="pill-link" href="https://t.me/KnowledgeSmuggle" target="_blank" rel="noopener">Telegram ↗</a></div>
+  </header>
+
+  <main class="shell">
+    <section class="hero clay">
+      <div class="hero-copy">
+        <span class="eyebrow">YOUR FREE EXAM PREPARATION HUB</span>
+        <h1>Prepare with focus.<br><em>Perform with confidence.</em></h1>
+        <p>Study notes, previous papers and daily practice for JKSSB MTS 4th Class 2026–27.</p>
+        <div class="hero-actions"><a class="btn btn-dark" href="#materials">Explore materials <span>→</span></a><a class="btn btn-light" href="#mock-tests">Start a mock test</a></div>
+        <div class="trust-row"><span>✦ Free resources</span><span>✦ Mobile friendly</span><span>✦ Practice daily</span></div>
+      </div>
+      <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><img src="assets/jkssb-mts-logo-wallpaper.jpg" alt="JKSSB MTS study emblem"></div>
+      <span class="float-dot dot-red"></span><span class="float-dot dot-yellow"></span><span class="float-dot dot-blue"></span>
+    </section>
+
+    <section class="stats-grid">
+      <article class="stat clay"><b id="pdfCount">—</b><span>PDF resources</span></article>
+      <article class="stat clay"><b>05</b><span>Subjects</span></article>
+      <article class="stat clay"><b id="testCount">0</b><span>Mock tests</span></article>
+      <article class="stat clay"><b>FREE</b><span>Always accessible</span></article>
+    </section>
+
+    <section class="section-block" id="materials">
+      <div class="section-heading"><div><span class="eyebrow">LEARN BY SUBJECT</span><h2>Study library</h2><p>Browse PDF notes organised by subject.</p></div><span class="section-icon">📚</span></div>
+      <div class="subject-grid">
+        <button class="subject-card red clay" data-subject="general-awareness"><span>🌍</span><b>General Awareness</b><small>GK, current affairs & more</small></button>
+        <button class="subject-card yellow clay" data-subject="english"><span>📖</span><b>English</b><small>Grammar, vocabulary & notes</small></button>
+        <button class="subject-card pink clay" data-subject="reasoning"><span>🧠</span><b>Reasoning</b><small>Practice and concepts</small></button>
+        <button class="subject-card green clay" data-subject="numerical-ability"><span>🔢</span><b>Numerical Ability</b><small>Maths and shortcuts</small></button>
+        <button class="subject-card blue clay" data-subject="computer"><span>💻</span><b>Computer</b><small>Computer fundamentals</small></button>
+      </div>
+      <div class="library-panel clay">
+        <div class="library-top"><div><h3 id="libraryTitle">All study materials</h3><p id="libraryHint">Browse available PDFs by subject.</p></div><select id="subjectFilter" aria-label="Filter subject"><option value="all">All subjects</option><option value="general-awareness">General Awareness</option><option value="english">English</option><option value="reasoning">Reasoning</option><option value="numerical-ability">Numerical Ability</option><option value="computer">Computer</option><option value="pyq">Previous Papers</option></select></div>
+        <div id="pdfStatus" class="status-line">Connecting to study library…</div><div id="recentMaterialPopup" class="recent-popup" hidden></div><div id="pdfList" class="pdf-grid"></div>
+        <button class="btn btn-light load-more" id="retryPdfs">Refresh PDF list</button>
+      </div>
+    </section>
+
+    <section class="section-block mock-section" id="mock-tests">
+      <div class="section-heading"><div><span class="eyebrow">PRACTICE MAKES PROGRESS</span><h2>Mock test arena</h2><p>Choose a test, read the instructions and start when ready.</p></div><span class="section-icon">⏱️</span></div>
+      <div class="mock-banner clay"><div><span class="eyebrow">YOUR DAILY CHALLENGE</span><h3>Build speed. Improve accuracy.</h3><p>Timed practice with instant results and answer explanations.</p></div><div class="banner-bubble">60<span>MIN</span></div></div>
+      <div id="mockTestList" class="mock-grid"><div class="empty-state clay">Loading mock tests…</div></div>
+      <p class="small-note">New tests can be added to <code>data/mock-tests.json</code>. Keep existing test entries when adding new ones.</p>
+    </section>
+
+    <section class="section-block" id="papers">
+      <div class="papers-card clay"><div><span class="eyebrow">PREVIOUS YEAR PRACTICE</span><h2>Previous Year Question Papers</h2><p>Open the PYQ library and practise with available papers.</p></div><a class="btn btn-dark" href="#materials" id="openPyq">Explore papers →</a></div>
+    </section>
+    <section class="footer-card clay"><div class="footer-brand"><img src="assets/jkssb-mts-logo-wallpaper.jpg" alt=""><b>JKSSB MTS 4th Class 2026–27</b></div><p>Independent educational resource. Not affiliated with JKSSB or any government department.</p><a href="https://t.me/KnowledgeSmuggle" target="_blank" rel="noopener">Join Telegram channel ↗</a><small>Designed & maintained by ER.SYED~MUBASHIR</small></section>
+  </main>
+
+  <nav class="mobile-dock clay"><a href="#">⌂<small>Home</small></a><a href="#materials">▤<small>Library</small></a><a href="#mock-tests">✎<small>Mock tests</small></a><a href="#papers">▣<small>PYQ</small></a></nav>
+
+  <div class="modal-backdrop" id="pdfModal" aria-hidden="true"><div class="pdf-modal clay"><div class="modal-head"><div><b id="pdfModalTitle">PDF Preview</b><small>Study material preview</small></div><button class="icon-btn" id="closePdf" aria-label="Close">✕</button></div><iframe id="pdfFrame" title="PDF preview" src="about:blank"></iframe><div class="modal-actions"><a id="openPdfTab" class="btn btn-light" target="_blank" rel="noopener">Open in new tab</a><a id="downloadPdf" class="btn btn-dark" download>Download PDF</a></div></div></div>
+
+  <script src="js/app.js"></script>
+  <script id="aclib" type="text/javascript" src="//acscdn.com/script/aclib.js"></script>
+  <script type="text/javascript">if (window.aclib) { window.aclib.runAutoTag({ zoneId: 'awjyyuzl9c' }); }</script>
+</body></html>
