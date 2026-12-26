@@ -2785,10 +2785,6 @@
         }
       ]
     }
-  ]
-}
-{
-  "tests": [
     {
       "id": "jkssb-mts-mock-006",
       "title": "JKSSB MTS Mock Test 06",
@@ -3697,6 +3693,380 @@
           "options": ["They are always dry.", "They support more species.", "Their health is threatened.", "They are unaffected by human activity."],
           "answer": 2,
           "explanation": "The passage directly says that pollution threatens the health of rivers."
+        }
+      ]
+    }
+    {
+  "exam": "JKSSB MTS (4th Class) 2026-27",
+  "subject": "English",
+  "repository": "https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-",
+  "author": "Er. Mubashir Hussain",
+  "total_questions": 25,
+  "time_limit_minutes": 25,
+  "marking_scheme": {
+    "correct": 1,
+    "incorrect": -0.25,
+    "unanswered": 0
+  },
+  "sections": [
+    {
+      "topic": "Prepositions (Time, Place & Direction)",
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "question": "He was born ___ 1998.",
+          "options": [
+            "A) on",
+            "B) at",
+            "C) in",
+            "D) by"
+          ],
+          "answer": "C",
+          "explanation": "Use 'in' for years, months, and longer periods."
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "question": "The boy jumped ___ the river.",
+          "options": [
+            "A) in",
+            "B) into",
+            "C) on",
+            "D) at"
+          ],
+          "answer": "B",
+          "explanation": "'Into' shows movement from outside to inside."
+        },
+        {
+          "id": 3,
+          "type": "mcq",
+          "question": "She goes to school ___ bus.",
+          "options": [
+            "A) at",
+            "B) in",
+            "C) by",
+            "D) on"
+          ],
+          "answer": "C",
+          "explanation": "Use 'by' for modes of transport."
+        }
+      ]
+    },
+    {
+      "topic": "Sentences: Types, Clauses & Rearrangement",
+      "questions": [
+        {
+          "id": 4,
+          "type": "mcq",
+          "question": "Identify the sentence type: 'May you succeed in your exam!'",
+          "options": [
+            "A) Declarative",
+            "B) Interrogative",
+            "C) Optative",
+            "D) Imperative"
+          ],
+          "answer": "C",
+          "explanation": "Optative sentences express a wish, desire, or prayer."
+        },
+        {
+          "id": 5,
+          "type": "mcq",
+          "question": "Rearrange using SVOPT: went / in Srinagar / to the market / yesterday / Bilal",
+          "options": [
+            "A) Bilal went yesterday to the market in Srinagar.",
+            "B) Bilal went to the market in Srinagar yesterday.",
+            "C) In Srinagar went Bilal to the market yesterday.",
+            "D) Yesterday Bilal in Srinagar went to the market."
+          ],
+          "answer": "B",
+          "explanation": "Standard order follows Subject + Verb + Object/Place + Time."
+        },
+        {
+          "id": 6,
+          "type": "mcq",
+          "question": "Choose the correct clause pairing: 'Although he was tired, ___.'",
+          "options": [
+            "A) but he studied",
+            "B) he studied",
+            "C) yet he studied",
+            "D) so he studied"
+          ],
+          "answer": "B",
+          "explanation": "Do not pair 'Although' with 'but' in the same sentence."
+        }
+      ]
+    },
+    {
+      "topic": "Sentences: Error Spotting",
+      "questions": [
+        {
+          "id": 7,
+          "type": "mcq",
+          "question": "Spot the error: No sooner did the bell ring (A) / when the students (B) / hurried out of (C) / the classroom. (D)",
+          "options": [
+            "A) A",
+            "B) B",
+            "C) C",
+            "D) D"
+          ],
+          "answer": "B",
+          "explanation": "'No sooner' pairs with 'than', not 'when'."
+        },
+        {
+          "id": 8,
+          "type": "mcq",
+          "question": "Fill in the blank: Hardly had she arrived ___ it began to pour.",
+          "options": [
+            "A) than",
+            "B) when",
+            "C) then",
+            "D) while"
+          ],
+          "answer": "B",
+          "explanation": "'Hardly/Scarcely' pairs with 'when' or 'before'."
+        },
+        {
+          "id": 9,
+          "type": "mcq",
+          "question": "Choose the grammatically correct sentence:",
+          "options": [
+            "A) One of the boy is playing.",
+            "B) One of the boys is playing.",
+            "C) One of the boys are playing.",
+            "D) One of the boy are playing."
+          ],
+          "answer": "B",
+          "explanation": "'One of + plural noun + singular verb'."
+        },
+        {
+          "id": 10,
+          "type": "mcq",
+          "question": "Spot the error: Run fast lest (A) / you should not (B) / miss the train. (C) / No error (D)",
+          "options": [
+            "A) A",
+            "B) B",
+            "C) C",
+            "D) D"
+          ],
+          "answer": "B",
+          "explanation": "'Lest' is followed by 'should' without 'not' (avoids double negative)."
+        }
+      ]
+    },
+    {
+      "topic": "Synonyms & Antonyms (Top 500 & Tricks)",
+      "questions": [
+        {
+          "id": 11,
+          "type": "mcq",
+          "question": "Choose the synonym of 'Abundant':",
+          "options": [
+            "A) Scarce",
+            "B) Plentiful",
+            "C) Rare",
+            "D) Limited"
+          ],
+          "answer": "B",
+          "explanation": "'Abundant' means existing in large quantities (plentiful)."
+        },
+        {
+          "id": 12,
+          "type": "mcq",
+          "question": "Choose the antonym of 'Hostile':",
+          "options": [
+            "A) Aggressive",
+            "B) Friendly",
+            "C) Bitter",
+            "D) Unkind"
+          ],
+          "answer": "B",
+          "explanation": "The opposite of 'Hostile' is 'Friendly'."
+        },
+        {
+          "id": 13,
+          "type": "mcq",
+          "question": "Choose the synonym of 'Benevolent':",
+          "options": [
+            "A) Cruel",
+            "B) Kind",
+            "C) Malicious",
+            "D) Stubborn"
+          ],
+          "answer": "B",
+          "explanation": "Root 'bene-' means good/well; 'benevolent' means kind."
+        },
+        {
+          "id": 14,
+          "type": "mcq",
+          "question": "Choose the antonym of 'Apex':",
+          "options": [
+            "A) Summit",
+            "B) Peak",
+            "C) Nadir",
+            "D) Crest"
+          ],
+          "answer": "C",
+          "explanation": "'Apex' (highest point) is contrasted with 'Nadir' (lowest point)."
+        },
+        {
+          "id": 15,
+          "type": "mcq",
+          "question": "Choose the synonym of 'Obsolete':",
+          "options": [
+            "A) Modern",
+            "B) Outdated",
+            "C) Current",
+            "D) New"
+          ],
+          "answer": "B",
+          "explanation": "'Obsolete' means no longer in use or outdated."
+        }
+      ]
+    },
+    {
+      "topic": "Spellings (Rules & Traps)",
+      "questions": [
+        {
+          "id": 16,
+          "type": "mcq",
+          "question": "Choose the correctly spelled word:",
+          "options": [
+            "A) Comittee",
+            "B) Committee",
+            "C) Comitte",
+            "D) Commitee"
+          ],
+          "answer": "B",
+          "explanation": "'Committee' has double m, double t, and double e."
+        },
+        {
+          "id": 17,
+          "type": "mcq",
+          "question": "Which of the following is spelled correctly?",
+          "options": [
+            "A) Seperate",
+            "B) Seperat",
+            "C) Separate",
+            "D) Seprate"
+          ],
+          "answer": "C",
+          "explanation": "'Separate' has 'a' in the middle (sep-a-rate)."
+        },
+        {
+          "id": 18,
+          "type": "mcq",
+          "question": "Find the correct spelling:",
+          "options": [
+            "A) Vacum",
+            "B) Vaccum",
+            "C) Vaccuum",
+            "D) Vacuum"
+          ],
+          "answer": "D",
+          "explanation": "'Vacuum' has a single 'c' and double 'u'."
+        },
+        {
+          "id": 19,
+          "type": "mcq",
+          "question": "Identify the word following the 'i before e except after c' rule:",
+          "options": [
+            "A) Acheive",
+            "B) Recieve",
+            "C) Receive",
+            "D) Wierd"
+          ],
+          "answer": "C",
+          "explanation": "After 'c', 'e' precedes 'i' (receive)."
+        }
+      ]
+    },
+    {
+      "topic": "Reading Comprehension & Inference",
+      "passage": "Jammu and Kashmir is globally renowned for its exquisite handicrafts, which reflect the region's rich cultural heritage. Pashmina shawls are hand-woven from the fine undercoat of Himalayan goats, while Kashmiri carpets (Kaleen) are knotted by hand. Papier-mache, brought to Kashmir in the 14th century, and walnut wood carving sustain thousands of local artisans.",
+      "questions": [
+        {
+          "id": 20,
+          "type": "mcq",
+          "question": "What is the primary material used for hand-weaving Pashmina shawls?",
+          "options": [
+            "A) Sheep wool",
+            "B) Goats' fine undercoat",
+            "C) Silk yarn",
+            "D) Cotton fibers"
+          ],
+          "answer": "B",
+          "explanation": "Directly stated in the passage."
+        },
+        {
+          "id": 21,
+          "type": "mcq",
+          "question": "When was papier-mache introduced to Kashmir according to the passage?",
+          "options": [
+            "A) 12th century",
+            "B) 14th century",
+            "C) 16th century",
+            "D) 18th century"
+          ],
+          "answer": "B",
+          "explanation": "Mentioned as the 14th century."
+        },
+        {
+          "id": 22,
+          "type": "mcq",
+          "question": "Which inference is best supported by the passage?",
+          "options": [
+            "A) Handicrafts have no economic role in Kashmir.",
+            "B) Traditional crafts support local livelihoods and heritage.",
+            "C) All Kashmiri carpets are machine-made.",
+            "D) Walnut wood carving replaced Pashmina."
+          ],
+          "answer": "B",
+          "explanation": "The passage notes artisans' livelihoods and cultural heritage are sustained."
+        }
+      ]
+    },
+    {
+      "topic": "Bonus Topics: Idioms, Homophones, Speech & Punctuation",
+      "questions": [
+        {
+          "id": 23,
+          "type": "mcq",
+          "question": "What does the idiom 'Once in a blue moon' mean?",
+          "options": [
+            "A) Every night",
+            "B) Very rarely",
+            "C) During winter",
+            "D) Very quickly"
+          ],
+          "answer": "B",
+          "explanation": "'Once in a blue moon' means very rarely or almost never."
+        },
+        {
+          "id": 24,
+          "type": "mcq",
+          "question": "Choose the right word: 'The ___ of our college addressed the students.'",
+          "options": [
+            "A) principle",
+            "B) principal",
+            "C) principall",
+            "D) principl"
+          ],
+          "answer": "B",
+          "explanation": "'Principal' refers to the head of an institution; 'principle' is a rule/truth."
+        },
+        {
+          "id": 25,
+          "type": "mcq",
+          "question": "Convert to indirect speech: He said, 'I am ill.'",
+          "options": [
+            "A) He said that he is ill.",
+            "B) He said that he was ill.",
+            "C) He said that I was ill.",
+            "D) He told that he was ill."
+          ],
+          "answer": "B",
+          "explanation": "Simple present ('am') shifts to simple past ('was') in indirect speech."
         }
       ]
     }
