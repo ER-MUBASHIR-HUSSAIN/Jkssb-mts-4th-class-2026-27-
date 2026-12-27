@@ -1,125 +1,224 @@
+<div align="center"><!-- WINTER ANIMATED HEADER --><img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:0F3B70,65:2563EB,100:67E8F9&height=230&section=header&text=JKSSB%20STUDY%20HUB&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=WINTER%20EDITION%20%7C%20MTS%20%26%20CLASS%20IV%20%7C%202026%E2%80%9327&descSize=15&descAlignY=60&animation=fadeIn" width="100%" alt="JKSSB Winter Edition"/><br/><!-- LOGO --><img src="https://img.icons8.com/fluency/144/graduation-cap.png" width="100" alt="JKSSB Study Hub Logo"/><br/>JKSSB MTS & CLASS IV
 
-�
+WINTER EDITION ❄️ 2026–27
 
+A Modern Educational & Examination Preparation Platform
 
-�
-JKSSB MTS & CLASS IV
-Preparation Portal · 2026–27
-A modern, student-focused learning platform for JKSSB aspirants.
-Organized study resources, subject-wise preparation and practice support — brought together in one accessible portal.
-� �
-� � � �
-LEARN · PRACTICE · IMPROVE · SUCCEED
+An independent learning initiative designed to help JKSSB aspirants prepare with structured resources, subject-wise learning and practice-oriented study materials.
 
-❄️ Welcome to the JKSSB Preparation Portal
-The JKSSB MTS & Class IV Preparation Portal (2026–27) is an independent educational initiative intended to make exam preparation more organized and accessible. It brings preparation resources and practice material together in one place for candidates preparing for Jammu & Kashmir Services Selection Board recruitment examinations.
-Project goals
-One learning destination: Keep useful preparation resources together.
-Subject-wise organization: Make it easier to navigate key study areas.
-Practice-oriented preparation: Support revision and exam readiness.
-Accessible design: Provide a convenient experience across phones, tablets and desktops.
-Ongoing improvement: Refine the portal and its resources over time.
-✨ Platform features
-Area
-What it offers
-Study materials
-Organized notes, learning resources and topic summaries
-Subject-wise preparation
-Dedicated areas for major examination subjects
-Mock tests
-Practice opportunities, where available on the portal
-Previous-year papers
-Previous examination questions and practice resources, where available
-PDF resources
-Portable study material for convenient revision
-Responsive interface
-Layout designed for mobile, tablet and desktop screens
-Easy navigation
-Clear sections to help users find resources efficiently
-📚 Subjects and learning areas
-Subject
-Preparation coverage
-General Awareness
-General Knowledge, Current Affairs and Jammu & Kashmir GK
-General English
-Grammar, Vocabulary and Reading Comprehension
-Numerical Ability
-Arithmetic and foundational Mathematics
-Reasoning Ability
-Logical and Analytical Reasoning
-Computer Knowledge
-Computer Fundamentals and basic concepts
-🧰 Technology stack
+<br/><a href="https://jkssb-mts-4th-class-2026-27.er-mubashir-2028.workers.dev/">
+<img src="https://img.shields.io/badge/❄️_VISIT_LIVE_PORTAL-2563EB?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Live Portal"/>
+</a><a href="https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-">
+<img src="https://img.shields.io/badge/SOURCE_CODE-GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a><br/><br/>
 
-� � � � �
+""Status" (https://img.shields.io/badge/STATUS-ACTIVE-16A34A?style=flat-square)" (https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-/commits/main)
+""License" (https://img.shields.io/badge/LICENSE-MIT-2563EB?style=flat-square)" (LICENSE)
+""Hosting" (https://img.shields.io/badge/HOSTING-CLOUDFLARE-F38020?style=flat-square&logo=cloudflare)" (https://developers.cloudflare.com/workers/)
+""Platform" (https://img.shields.io/badge/PLATFORM-WEB-0891B2?style=flat-square)" (https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-)
 
-Technology
-Role
-HTML5
-Website structure and content
-CSS3
-Visual styling, layout and responsive presentation
-JavaScript
-Client-side interactions and functionality
-Cloudflare Workers
-Hosting and deployment of the live portal
-Git & GitHub
-Version control and source-code collaboration
-🌐 Live portal
+<br/>LEARN • PRACTICE • IMPROVE • SUCCEED
 
-Visit the live JKSSB Study Hub
-�
-jkssb-mts-4th-class-2026-27.er-mubashir-2028.workers.dev
+</div>---
 
-💻 Run locally
-Requirements
-Git
-A modern web browser
-Node.js and npm (only if you want to use the optional local server)
-1. Clone the repository
+01. Welcome to JKSSB Study Hub
+
+Welcome to the JKSSB MTS & Class IV Preparation Portal (2026–27).
+
+This project is an independent educational initiative created to make examination preparation more organized, accessible and convenient for candidates preparing for Jammu & Kashmir Services Selection Board recruitment examinations.
+
+Our goal is to bring essential educational resources into one learning environment and support aspirants throughout their preparation journey.
+
+Our Mission
+
+- Provide organized educational resources.
+- Encourage consistent and systematic preparation.
+- Make subject-wise learning accessible.
+- Support practice and examination readiness.
+- Deliver a smooth experience across devices.
+
+---
+
+02. Platform Features
+
+Feature| Description
+Study Materials| Organized notes and educational resources.
+Subject-wise Learning| Structured preparation across major subjects.
+Mock Tests| Practice opportunities for examination readiness.
+Previous Year Papers| Previous examination question resources.
+PDF Resources| Accessible study materials.
+Responsive Design| Mobile, tablet and desktop compatibility.
+User-friendly Interface| Simple navigation and organized content.
+
+---
+
+03. Subjects Covered
+
+Subject| Preparation Areas
+General Awareness| General Knowledge, Current Affairs and J&K GK
+General English| Grammar, Vocabulary and Comprehension
+Numerical Ability| Arithmetic and Basic Mathematics
+Reasoning Ability| Logical and Analytical Reasoning
+Computer Knowledge| Computer Fundamentals and Basic Concepts
+
+---
+
+04. Technology Stack
+
+<div align="center">Built With Modern Web Technologies
+
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+<img src="https://skillicons.dev/icons?i=html" width="55" alt="HTML5"/>
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+<img src="https://skillicons.dev/icons?i=css" width="55" alt="CSS3"/>
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+<img src="https://skillicons.dev/icons?i=js" width="55" alt="JavaScript"/>
+</a>
+<a href="https://developers.cloudflare.com/workers/">
+<img src="https://skillicons.dev/icons?i=cloudflare" width="55" alt="Cloudflare"/>
+</a>
+<a href="https://github.com/">
+<img src="https://skillicons.dev/icons?i=github" width="55" alt="GitHub"/>
+</a></div>Technology| Purpose
+HTML5| Website structure
+CSS3| Styling, responsive layouts and animations
+JavaScript| Interactive functionality
+Cloudflare Workers| Website deployment and hosting
+Git| Version control
+GitHub| Source code management
+
+---
+
+05. Live Website
+
+<div align="center">Explore the Preparation Portal
+
+<a href="https://jkssb-mts-4th-class-2026-27.er-mubashir-2028.workers.dev/">
+<img src="https://img.shields.io/badge/OPEN_LIVE_WEBSITE-Launch_Now-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Live Website"/>
+</a><br/><br/>
+
+Production URL
+
+https://jkssb-mts-4th-class-2026-27.er-mubashir-2028.workers.dev/
+
+<sub>Hosted on Cloudflare Workers.</sub>
+
+</div>---
+
+06. Installation & Local Setup
+
+You can run this project locally by following these steps.
+
+Step 1 — Clone Repository
+
 git clone https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-.git
-2. Open the project directory
+
+Step 2 — Open Project Directory
+
 cd Jkssb-mts-4th-class-2026-27-
-3. Start a local server (optional)
+
+Step 3 — Run Locally
+
+Open "index.html" in your browser.
+
+Alternatively, use a local development server:
+
 npx serve .
-You can also open index.html directly in your browser if the project is configured as a standard static website.
-🗂️ Repository structure
+
+---
+
+07. Repository Structure
+
 Jkssb-mts-4th-class-2026-27-/
+│
 ├── index.html
 ├── css/
 ├── js/
 ├── assets/
-│   ├── winter-header.gif
-│   └── project-logo.png
+│   ├── images/
+│   ├── icons/
+│   └── resources/
+│
 ├── LICENSE
 └── README.md
-The structure above is illustrative. Keep the actual folder and file names from your repository; the two image files shown here are the README artwork supplied with this Winter Edition.
-🤝 Contributing
-Suggestions, corrections and code contributions are welcome.
-Fork the repository.
-Create a branch for your change.
-Make and test your updates.
-Commit and push your branch.
-Open a Pull Request describing your contribution.
+
+Note: This is an illustrative project structure. Actual repository files may differ.
+
+---
+
+08. Contributing
+
+Contributions from developers, educators and students are welcome.
+
+You can contribute by improving the website, correcting educational content, adding study resources or suggesting new features.
+
+Contribution Steps
+
+1. Fork the repository.
+2. Create a new feature branch.
+3. Make your improvements.
+4. Commit your changes.
+5. Push your branch.
+6. Submit a Pull Request.
+
 git checkout -b feature/your-improvement
+
 git add .
+
 git commit -m "Improve JKSSB preparation portal"
+
 git push origin feature/your-improvement
-For bugs, broken links or content corrections, open an issue.
-⚠️ Disclaimer
-This is an independent educational project created for learning and examination-preparation purposes. It is not affiliated with, sponsored by, or officially endorsed by the Jammu & Kashmir Services Selection Board (JKSSB) or any government organization.
-Candidates should verify recruitment notifications, eligibility requirements, examination dates, syllabus details and other official information through JKSSB's official channels.
-👨‍💻 Project maintainer
 
-Er. Mubashir Hussain
-Developer · Project Creator · Maintainer
-�
+Report Issues
 
-📄 License
-Distributed under the MIT License. See LICENSE for details.
+<a href="https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-/issues">
+<img src="https://img.shields.io/badge/REPORT_AN_ISSUE-EA4335?style=for-the-badge&logo=github&logoColor=white" alt="Report Issue"/>
+</a>---
 
-Support the project
-If this portal is useful to you or another JKSSB aspirant, please consider giving the repository a star.
-�
-STAY CONSISTENT · KEEP LEARNING · MOVE FORWARD
-Wishing every JKSSB aspirant success in their preparation.
+09. Disclaimer
+
+This website is an independent educational project created exclusively for learning and examination preparation.
+
+It is not affiliated with, sponsored by, or officially endorsed by the Jammu & Kashmir Services Selection Board (JKSSB) or any government organization.
+
+Candidates should always verify recruitment notifications, eligibility criteria, examination schedules and syllabus details through official JKSSB sources.
+
+---
+
+10. Developer & Project Maintainer
+
+<div align="center"><img src="https://img.icons8.com/fluency/96/developer.png" width="75" alt="Developer Icon"/>Er. Mubashir Hussain
+
+Developer | Project Creator | Maintainer
+
+<a href="https://github.com/ER-MUBASHIR-HUSSAIN">
+<img src="https://img.shields.io/badge/GITHUB-ER--MUBASHIR--HUSSAIN-181717?style=for-the-badge&logo=github&logoColor=white" alt="Developer Profile"/>
+</a></div>---
+
+11. License
+
+This project is distributed under the MIT License.
+
+See the ""LICENSE"" (LICENSE) file for complete details.
+
+---
+
+<div align="center">Support This Project
+
+If this educational platform helps your preparation, please consider starring the repository.
+
+<a href="https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-/stargazers">
+<img src="https://img.shields.io/badge/⭐_STAR_THIS_REPOSITORY-FFD700?style=for-the-badge&logo=github&logoColor=181717" alt="Star Repository"/>
+</a><br/><br/>
+
+❄️ WINTER EDITION · 2026–27
+
+A BETTER WAY TO PREPARE. A SMARTER WAY TO SUCCEED.
+
+"LEARN" · "PRACTICE" · "IMPROVE" · "SUCCEED"
+
+<br/><img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:1D4ED8,100:67E8F9&height=120&section=footer" width="100%" alt="Winter Footer"/><sub>© 2026–27 JKSSB MTS & Class IV Preparation Portal</sub>
+
+</div>
