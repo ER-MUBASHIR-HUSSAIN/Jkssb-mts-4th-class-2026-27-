@@ -1,132 +1,278 @@
-<div align="center">
+<div align="center"><!-- ANIMATED HEADER --><img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,35:0f766e,70:2563eb,100:7c3aed&text=JKSSB%20STUDY%20HUB&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=MTS%20%26%204th%20CLASS%20EXAM%20PREPARATION%202026%E2%80%9327&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="JKSSB Study Hub"/><a href="https://jkssb-mts-4th-class-2026-27.er-mubashir-2028.workers.dev/">
+<img src="https://img.shields.io/badge/🚀_EXPLORE_LIVE_WEBSITE-00D4AA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website"/>
+</a><br/><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=700&lines=YOUR+FREE+JKSSB+PREPARATION+HUB;LEARN+SMARTER.+PRACTICE+HARDER.;DREAM+BIG.+ACHIEVE+YOUR+GOAL.;ONE+STEP+CLOSER+TO+SUCCESS!" alt="Animated tagline"/><br/>""Live Website" (https://img.shields.io/badge/WEBSITE-LIVE-00C853?style=for-the-badge&logo=cloudflare&logoColor=white)" (https://jkssb-mts-4th-class-2026-27.er-mubashir-2028.workers.dev/)
+""GitHub Repository" (https://img.shields.io/badge/GITHUB-REPOSITORY-181717?style=for-the-badge&logo=github)" (https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-)
+""Status" (https://img.shields.io/badge/STATUS-ACTIVE-0EA5E9?style=for-the-badge&logo=statuspage)" (https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-/commits/main)
+""License" (https://img.shields.io/badge/LICENSE-MIT-F59E0B?style=for-the-badge&logo=opensourceinitiative&logoColor=white)" (LICENSE)
 
-# 📚 JKSSB MTS & 4th Class (2026–27) Preparation Portal
+<br/>A Modern • Free • Mobile-Friendly • Student-Focused Learning Platform
 
-**A fast, accessible, and exam-focused static web portal for Jammu & Kashmir Services Selection Board (JKSSB) aspirants.**
+Empowering JKSSB aspirants with organized study materials, previous-year papers and mock-test practice.
 
-[![GitHub Pages](https://img.shields.io/badge/Live%20Site-GitHub%20Pages-22c55e?style=for-the-badge&logo=githubpages&logoColor=white)](https://er-mubashir-hussain.github.io/Jkssb-mts-4th-class-2026-27-/)
-[![Repository](https://img.shields.io/badge/Repo-JKSSB--MTS--2026--27-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-)
-[![Status](https://img.shields.io/badge/Status-Active-3b82f6?style=for-the-badge)](https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-/commits/main)
-[![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge)](LICENSE)
+</div>---
 
-[🌐 Visit Live Website](https://er-mubashir-hussain.github.io/Jkssb-mts-4th-class-2026-27-/) • [🐛 Report an Issue](https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-/issues) • [🤝 Contribute](https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-/pulls)
+🌐 LIVE PROJECT PREVIEW
 
-</div>
+<div align="center">🎓 Your Preparation Starts Here
 
----
+<a href="https://jkssb-mts-4th-class-2026-27.er-mubashir-2028.workers.dev/">
+<img src="https://img.shields.io/badge/OPEN_STUDY_HUB-CLICK_HERE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" height="45"/>
+</a>Prepare with focus. Perform with confidence.
 
-## 📖 About the Project
+</div>---
 
-The **JKSSB MTS & 4th Class (2026–27) Preparation Portal** is an open, lightweight web resource built to help candidates prepare systematically for the upcoming JKSSB Multi-Tasking Staff (MTS) and Class IV recruitment examinations. Hosted on GitHub Pages, it provides instant, mobile-friendly access to syllabus guidance, structured study material, and practice resources without requiring sign-ups or heavy downloads.
+✨ ABOUT THE PROJECT
 
----
+JKSSB MTS & 4th Class Study Hub 2026–27 is a free educational platform designed to support candidates preparing for Jammu and Kashmir Services Selection Board recruitment examinations.
 
-## ✨ Key Features
+The platform brings essential learning resources together in one accessible place.
 
-- **📋 Exam Pattern & Syllabus Overview** — Clear breakdown of subjects, weightage, and topic-wise coverage for 2026–27.
-- **📘 Structured Subject Resources** — Organized sections covering:
-  - General English
-  - General Awareness (with a dedicated focus on Jammu & Kashmir)
-  - Basic Mathematics
-  - Basic Reasoning
-- **📱 Responsive & Lightweight UI** — Designed to load quickly on mobile devices and low-bandwidth connections.
-- **🔄 Continuously Updated** — Easily extensible structure for adding new notes, mock sets, and current affairs updates.
+Whether you are studying General Awareness, improving English, solving Reasoning questions, or practising Numerical Ability, this portal aims to make your preparation more organized and effective.
 
----
+🎯 Our Mission
 
-## 🛠️ Tech Stack
-
-| Layer | Technology |
-| :--- | :--- |
-| **Markup** | HTML5 |
-| **Styling** | CSS3 |
-| **Interactivity** | JavaScript (ES6+) |
-| **Hosting** | GitHub Pages |
+- 📚 Make exam preparation resources accessible.
+- 🧠 Encourage concept-based learning.
+- 📝 Support regular mock-test practice.
+- 📖 Provide access to previous-year question papers.
+- 📱 Deliver a smooth experience across mobile and desktop devices.
 
 ---
 
-## 📂 Project Structure
+🚀 KEY FEATURES
 
-```text
+<table>
+<tr>
+<td width="50%">📚 Study Library
+
+- Subject-wise PDF resources
+- Organized learning materials
+- Easy access to notes
+- Convenient PDF preview
+
+</td>
+<td width="50%">📝 Mock Test Arena
+
+- Online practice environment
+- Test-based preparation
+- Improve speed and accuracy
+- Prepare with confidence
+
+</td>
+</tr>
+<tr>
+<td width="50%">📄 Previous Year Papers
+
+- Previous-year question paper section
+- Exam-oriented practice
+- Familiarize yourself with question formats
+
+</td>
+<td width="50%">📱 Responsive Experience
+
+- Mobile-friendly interface
+- Desktop compatibility
+- Lightweight design
+- Easy navigation
+
+</td>
+</tr>
+<tr>
+<td width="50%">🌙 Modern Interface
+
+- Dark mode support
+- Clean visual layout
+- Smooth navigation
+- Modern study dashboard
+
+</td>
+<td width="50%">💌 Feedback System
+
+- Submit suggestions
+- Report website problems
+- Help improve the platform
+
+</td>
+</tr>
+</table>---
+
+📖 SUBJECT-WISE LEARNING
+
+<div align="center">Subject| Learning Focus
+🌍 General Awareness| GK, Current Affairs & General Knowledge
+📖 General English| Grammar, Vocabulary & Language Skills
+🧠 Reasoning| Logical Thinking & Reasoning Practice
+🔢 Numerical Ability| Mathematics & Calculation Skills
+💻 Computer| Computer Fundamentals
+
+</div>---
+
+🛠️ TECHNOLOGY STACK
+
+<div align="center">Built With Modern Web Technologies
+
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+<img src="https://skillicons.dev/icons?i=html" width="60" alt="HTML5"/>
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+<img src="https://skillicons.dev/icons?i=css" width="60" alt="CSS3"/>
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+<img src="https://skillicons.dev/icons?i=js" width="60" alt="JavaScript"/>
+</a>
+<a href="https://developers.cloudflare.com/workers/">
+<img src="https://skillicons.dev/icons?i=cloudflare" width="60" alt="Cloudflare"/>
+</a>
+<a href="https://git-scm.com/">
+<img src="https://skillicons.dev/icons?i=git" width="60" alt="Git"/>
+</a>
+<a href="https://github.com/">
+<img src="https://skillicons.dev/icons?i=github" width="60" alt="GitHub"/>
+</a></div>Technology| Purpose
+HTML5| Website structure
+CSS3| Styling and responsive design
+JavaScript| Interactive functionality
+Cloudflare Workers| Live website hosting
+Git & GitHub| Version control and source management
+
+---
+
+📂 PROJECT STRUCTURE
+
 Jkssb-mts-4th-class-2026-27-/
-├── index.html          # Main landing page
-├── css/                # Stylesheets
-├── js/                 # Scripts for interactive features
-├── assets/             # Images, icons, or downloadable study resources
-└── README.md           # Project documentation
-```
+│
+├── index.html
+│
+├── css/
+│   └── styles.css
+│
+├── js/
+│   └── script.js
+│
+├── assets/
+│   ├── images/
+│   ├── icons/
+│   └── resources/
+│
+├── data/
+│   └── mock-tests.json
+│
+├── LICENSE
+│
+└── README.md
 
-*(Adjust folder names above if your repository layout differs.)*
-
----
-
-## 🚀 Getting Started Locally
-
-No build tools or package installations are required.
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-.git
-   ```
-2. **Navigate into the project directory**
-   ```bash
-   cd Jkssb-mts-4th-class-2026-27-
-   ```
-3. **Launch the site**
-   Open `index.html` directly in your browser, or serve it locally:
-   ```bash
-   npx serve .
-   ```
+Note: This is an illustrative project structure. Actual folders and filenames may differ.
 
 ---
 
-## 🌐 Deployment (GitHub Pages)
+⚡ GETTING STARTED
 
-This site is configured for automatic deployment via **GitHub Pages**:
+Want to run this project locally?
 
-1. Navigate to **Settings → Pages** in the repository.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select the **`main`** branch and **`/ (root)`** folder, then click **Save**.
-4. Your site will be live at:  
-   **`https://er-mubashir-hussain.github.io/Jkssb-mts-4th-class-2026-27-/`**
+1. Clone the repository
 
----
+git clone https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-.git
 
-## 🤝 Contributing
+2. Open the project directory
 
-Contributions from fellow educators, developers, and aspirants are warmly welcomed!
+cd Jkssb-mts-4th-class-2026-27-
 
-1. Fork the repository.
-2. Create a new branch (`git checkout -b feature/add-jk-history-notes`).
-3. Commit your changes (`git commit -m "Add J&K History summary notes"`).
-4. Push to your branch (`git push origin feature/add-jk-history-notes`).
-5. Open a **Pull Request**.
+3. Launch the website
 
-If you spot an error in any question, syllabus detail, or link, please [open an issue](https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-/issues).
+Open "index.html" in your browser.
+
+Alternatively, use a local development server:
+
+npx serve .
 
 ---
 
-## ⚠️ Disclaimer
+🌍 LIVE DEPLOYMENT
 
-This website is an independent, community-oriented educational resource created solely for exam preparation. It is **not** affiliated with or endorsed by the **Jammu & Kashmir Services Selection Board (JKSSB)** or any government entity. Candidates are advised to verify official notifications, eligibility criteria, exam dates, and syllabi directly on the official JKSSB website.
+The website is currently accessible through Cloudflare Workers.
+
+<div align="center"><a href="https://jkssb-mts-4th-class-2026-27.er-mubashir-2028.workers.dev/">
+<img src="https://img.shields.io/badge/CLOUDFLARE-WORKERS-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+</a><br/>Live URL
+
+https://jkssb-mts-4th-class-2026-27.er-mubashir-2028.workers.dev/
+
+</div>---
+
+🤝 CONTRIBUTION GUIDELINES
+
+Contributions, suggestions, corrections and educational resources are welcome!
+
+How to contribute
+
+1. Fork this repository.
+2. Create a new branch.
+3. Make your improvements.
+4. Commit your changes.
+5. Push your branch.
+6. Submit a Pull Request.
+
+git checkout -b feature/new-study-material
+git add .
+git commit -m "Add new study material"
+git push origin feature/new-study-material
+
+Found a bug or incorrect resource?
+
+<a href="https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-/issues">
+<img src="https://img.shields.io/badge/REPORT_AN_ISSUE-EA4335?style=for-the-badge&logo=github"/>
+</a>---
+
+📢 CONNECT WITH THE COMMUNITY
+
+<div align="center"><a href="https://github.com/ER-MUBASHIR-HUSSAIN">
+<img src="https://img.shields.io/badge/GitHub-Follow%20Developer-181717?style=for-the-badge&logo=github"/>
+</a><a href="https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-/issues">
+<img src="https://img.shields.io/badge/Feedback-Open%20Issue-blue?style=for-the-badge&logo=github"/>
+</a><a href="https://jkssb-mts-4th-class-2026-27.er-mubashir-2028.workers.dev/">
+<img src="https://img.shields.io/badge/Visit-Study%20Portal-00C853?style=for-the-badge&logo=googlechrome"/>
+</a></div>---
+
+⚠️ DISCLAIMER
+
+This is an independent educational project created for examination preparation and learning purposes.
+
+It is not affiliated with, sponsored by, or officially endorsed by the Jammu & Kashmir Services Selection Board (JKSSB) or any government department.
+
+Candidates should always verify official notifications, recruitment advertisements, eligibility criteria, examination schedules and syllabi through official JKSSB sources.
 
 ---
 
-## 👤 Author
+👨‍💻 DEVELOPER
 
-**Er. Mubashir Hussain**  
-- GitHub: [@ER-MUBASHIR-HUSSAIN](https://github.com/ER-MUBASHIR-HUSSAIN)
+<div align="center"><img src="https://img.shields.io/badge/DEVELOPED%20BY-ER.SYED%20MUBASHIR-2563EB?style=for-the-badge&logo=github&logoColor=white"/>ER. Mubashir Hussain
+
+Developer • Project Creator • Educational Resource Initiative
+
+<a href="https://github.com/ER-MUBASHIR-HUSSAIN">
+<img src="https://img.shields.io/badge/GitHub-ER--MUBASHIR--HUSSAIN-181717?style=for-the-badge&logo=github"/>
+</a></div>---
+
+📜 LICENSE
+
+This project is licensed under the MIT License.
+
+See the "LICENSE" (LICENSE) file for details.
 
 ---
 
-## 📄 License
+<div align="center">⭐ SUPPORT THE PROJECT
 
-This project is open source and available under the [MIT License](LICENSE).
+If this platform helps your preparation, don't forget to give the repository a STAR!
 
----
+<a href="https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-/stargazers">
+<img src="https://img.shields.io/badge/⭐_STAR_THIS_REPOSITORY-FFD700?style=for-the-badge&logo=github&logoColor=black"/>
+</a><br/><br/>
 
-<div align="center">
+Your support motivates us to keep improving and expanding free educational resources.
 
-⭐ **If you find this portal helpful for your preparation, please consider starring the repository!**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:2563eb,100:0f766e&height=120&section=footer&animation=fadeIn" width="100%"/>PREPARE • PRACTICE • PROGRESS • SUCCEED
+
+© 2026–27 JKSSB MTS & 4th Class Study Hub
 
 </div>
