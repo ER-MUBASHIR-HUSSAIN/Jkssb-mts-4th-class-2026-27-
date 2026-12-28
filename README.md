@@ -1,62 +1,66 @@
 
+✦ JKSSB MTS 4th Class — Study Hub
+YOUR PREPARATION. YOUR PROGRESS. YOUR SUCCESS.
+A free, mobile-friendly study platform for JKSSB MTS 4th Class aspirants.
+￼ 
 
-￼
-ER. SYED MUBASHIR
-Electrical Engineering | Education Technology | Digital Learning
-Building accessible preparation resources for JKSSB MTS / 4th Class aspirants.
-￼ ￼ 
+￼ ￼ ￼ ￼ 
 
-￼ ￼ ￼
+Designed & maintained by ER. SYED-MUBASHIR
 
-01 / Project Overview
-JKSSB MTS 4th Class 2026–27 is an independent digital learning platform created to support candidates preparing for the Jammu and Kashmir Services Selection Board (JKSSB) Multi-Tasking Staff examination.
-The platform brings preparation resources and practice opportunities together in one accessible place. Its focus is simple: make learning material easier to find, easier to use, and convenient on mobile devices.
-Whether you are revising concepts, opening study PDFs, or practising with mock tests, the platform is designed to support a more organised preparation journey.
-02 / Platform Features
-Feature
-What it provides
-📚 Study Resources
-Access educational preparation material.
-📄 PDF Library
-Open available study PDFs.
+01 / ABOUT THE PROJECT
+JKSSB MTS 4th Class Study Hub 2026–27 is an independent educational website created to make exam-preparation resources easier to access and use.
+The platform brings study material, practice tests and previous-year question papers together in one place. It is designed with a simple interface and mobile-friendly layout so aspirants can study from their phones, tablets or computers.
+02 / EXPLORE THE PLATFORM
+Section
+What you can do
+📚 Study Library
+Browse study PDFs organised by subject.
+🌍 General Awareness
+Access GK, current-affairs and related study material.
+📖 English
+Find grammar, vocabulary and English notes.
+🧠 Reasoning
+Study reasoning concepts and practise questions.
+🔢 Numerical Ability
+Access maths notes and practice resources.
+💻 Computer
+Study computer fundamentals.
 📝 Mock Tests
-Practise with available online tests.
-📱 Mobile Friendly
-Responsive layout for phones, tablets and desktops.
-⚡ Simple Interface
-Clear navigation and an accessible learning experience.
-🌐 Online Access
-Use the platform through its live website.
-03 / Live Platform
+Open available online practice tests.
+📄 Previous Year Papers
+Access the previous-year question paper section.
+💬 Feedback
+Send suggestions or report a website issue.
+03 / LIVE WEBSITE
 
-Your Preparation. Your Progress. Your Success.
-￼ 
-Website:
-https://jkssb-mts-4th-class-2026-27.er-mubashir-2028.workers.dev/
-
-04 / Technology Stack
-The project uses a lightweight web architecture:
-HTML5 — website structure.
-CSS3 — styling and responsive presentation.
-JavaScript — interactive website functionality.
-JSON — structured test and content data.
-Cloudflare — website deployment and hosting.
-05 / Project Philosophy
-Quality preparation resources should be easier to access.
-The goal is to create a useful, accessible and organised learning experience for JKSSB MTS aspirants without unnecessary complexity.
-06 / Community
-Stay connected and follow educational updates.
-
+PREPARE WITH FOCUS. PERFORM WITH CONFIDENCE.
 ￼ 
 
-07 / Important Disclaimer
-This is an independent educational initiative.
-It is not affiliated with, authorised by, or officially connected to JKSSB or any government department.
-All official examination notifications, eligibility criteria, dates, syllabus updates and recruitment information should be verified through the relevant official JKSSB sources.
-08 / Creator & Project Identity
-Created and maintained by: ER. SYED-MUBASHIR
-An independent educational project built with the aim of helping aspirants prepare in a more organised and accessible way.
 
-JKSSB MTS 4th Class 2026–27
-Learn • Practise • Revise • Progress
-Built for accessible learning. Maintained independently.
+Website URL
+https://er-mubashir-hussain.github.io/Jkssb-mts-4th-class-2026-27-/
+
+04 / TECHNOLOGY
+The project is built using lightweight web technologies:
+HTML5 — page structure and content.
+CSS3 — visual design and responsive layout.
+JavaScript — interactive features and page behaviour.
+JSON — structured data for study and mock-test content.
+GitHub Pages — website hosting and deployment.
+05 / PROJECT GOAL
+Quality preparation resources should be simple to find and accessible to everyone.
+The aim is to provide an organised digital study space where JKSSB MTS aspirants can access learning material and practise regularly.
+06 / COMMUNITY & FEEDBACK
+Have a suggestion, found an issue, or want to share feedback? Use the feedback section on the website.
+For study updates and community announcements, visit the Telegram link available on the live platform.
+07 / DISCLAIMER
+This website is an independent educational initiative. It is not affiliated with, authorised by, endorsed by, or officially connected to the Jammu and Kashmir Services Selection Board (JKSSB) or any government department.
+The website is a study-support resource. Always verify official notifications, eligibility conditions, examination dates, syllabus changes and recruitment updates through official JKSSB sources.
+08 / CREATOR
+
+ER. SYED-MUBASHIR
+Creator & Maintainer
+An independent educational project developed to support a more organised and accessible preparation experience for JKSSB MTS 4th Class aspirants.
+LEARN · PRACTISE · REVISE · PROGRESS
+JKSSB MTS 4th Class Study Hub · 2026–27
