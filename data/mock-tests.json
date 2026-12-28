@@ -7214,6 +7214,923 @@
           "explanation": "Sum of angles in a triangle = 180°.\nTotal parts = 1 + 2 + 3 = 6 parts = 180°.\n1 part = 30°.\nLargest angle = 3 parts = 3 × 30° = 90°."
         }
       ]
+    },
+    {
+      "id": "jkssb-mts-medieval-history-mock-01",
+      "title": "JKSSB MTS Medieval History Mock Test - 1",
+      "description": "60-question Medieval History of India mock test based on the Ultimate Guide to Medieval History of India by @ER.MUBASHIR. Duration: 60 minutes.",
+      "durationMinutes": 60,
+      "totalQuestions": 60,
+      "totalMarks": 60,
+      "published": "2026-12-28",
+      "markingScheme": {
+        "correct": 1,
+        "incorrect": -0.25,
+        "unanswered": 0,
+        "negativeMarkingConfigurable": true
+      },
+      "questions": [
+        {
+          "id": "mh-q001",
+          "subject": "Medieval History",
+          "topic": "Muslim Invasions",
+          "difficulty": "Easy",
+          "question": "Who led the Arab invasion of Sindh in 712 CE and defeated King Dahir?",
+          "options": [
+            "Mahmud of Ghazni",
+            "Muhammad bin Qasim",
+            "Muhammad Ghori",
+            "Al-Masudi"
+          ],
+          "answer": 1,
+          "explanation": "Muhammad bin Qasim led the Arab invasion of Sindh in 712 CE, captured Debal port, and defeated King Dahir."
+        },
+        {
+          "id": "mh-q002",
+          "subject": "Medieval History",
+          "topic": "Muslim Invasions",
+          "difficulty": "Easy",
+          "question": "How many raids did Mahmud of Ghazni conduct in India between 1000 and 1027 CE?",
+          "options": [
+            "7",
+            "12",
+            "17",
+            "21"
+          ],
+          "answer": 2,
+          "explanation": "Mahmud of Ghazni carried out 17 raids in India for wealth and plunder, including the Somnath raid in 1025 CE."
+        },
+        {
+          "id": "mh-q003",
+          "subject": "Medieval History",
+          "topic": "Muslim Invasions",
+          "difficulty": "Moderate",
+          "question": "Which scholar accompanied Mahmud of Ghazni and authored 'Kitab-ul-Hind'?",
+          "options": [
+            "Firdausi",
+            "Al-Biruni",
+            "Ibn Battuta",
+            "Amir Khusrau"
+          ],
+          "answer": 1,
+          "explanation": "Al-Biruni accompanied Mahmud of Ghazni and wrote Kitab-ul-Hind, while Firdausi wrote Shahnama."
+        },
+        {
+          "id": "mh-q004",
+          "subject": "Medieval History",
+          "topic": "Muslim Invasions",
+          "difficulty": "Easy",
+          "question": "In which year was the Second Battle of Tarain fought, laying the foundation for Turkish rule in India?",
+          "options": [
+            "1191 CE",
+            "1192 CE",
+            "1194 CE",
+            "1206 CE"
+          ],
+          "answer": 1,
+          "explanation": "Muhammad Ghori defeated Prithviraj Chauhan in the Second Battle of Tarain in 1192 CE."
+        },
+        {
+          "id": "mh-q005",
+          "subject": "Medieval History",
+          "topic": "Muslim Invasions",
+          "difficulty": "Moderate",
+          "question": "Who destroyed the ancient university of Nalanda during the Turkish invasions?",
+          "options": [
+            "Muhammad Ghori",
+            "Bakhtiyar Khalji",
+            "Mahmud of Ghazni",
+            "Qutb-ud-din Aibak"
+          ],
+          "answer": 1,
+          "explanation": "Bakhtiyar Khalji is noted for the destruction of Nalanda University."
+        },
+        {
+          "id": "mh-q006",
+          "subject": "Medieval History",
+          "topic": "Slave Dynasty",
+          "difficulty": "Easy",
+          "question": "Which founder of the Slave (Mamluk) Dynasty was known as 'Lakh Baksh' and died playing chaugan (polo)?",
+          "options": [
+            "Iltutmish",
+            "Qutb-ud-din Aibak",
+            "Balban",
+            "Razia Sultan"
+          ],
+          "answer": 1,
+          "explanation": "Qutb-ud-din Aibak founded the Slave Dynasty in 1206, was called Lakh Baksh, started the Qutub Minar, and died playing chaugan."
+        },
+        {
+          "id": "mh-q007",
+          "subject": "Medieval History",
+          "topic": "Slave Dynasty",
+          "difficulty": "Moderate",
+          "question": "Who introduced the silver Tanka and copper Jital, organized the Iqta system, and created Turkan-i-Chahalgani?",
+          "options": [
+            "Qutb-ud-din Aibak",
+            "Iltutmish",
+            "Balban",
+            "Nasiruddin Mahmud"
+          ],
+          "answer": 1,
+          "explanation": "Iltutmish (1211–1236) shifted the capital to Delhi, introduced silver Tanka and copper Jital, organized the Iqta system, and formed the Turkan-i-Chahalgani (Corps of Forty)."
+        },
+        {
+          "id": "mh-q008",
+          "subject": "Medieval History",
+          "topic": "Slave Dynasty",
+          "difficulty": "Easy",
+          "question": "Who was the first and only female Muslim ruler of the Delhi Sultanate?",
+          "options": [
+            "Gulbadan Begum",
+            "Nur Jahan",
+            "Razia Sultan",
+            "Mumtaz Mahal"
+          ],
+          "answer": 2,
+          "explanation": "Razia Sultan ruled from 1236 to 1240 and was the first and only female Muslim ruler of Delhi."
+        },
+        {
+          "id": "mh-q009",
+          "subject": "Medieval History",
+          "topic": "Slave Dynasty",
+          "difficulty": "Moderate",
+          "question": "Which Sultan adopted the 'Blood and Iron' policy, introduced Sijda and Paibos, and called himself Zil-i-Illahi?",
+          "options": [
+            "Iltutmish",
+            "Balban",
+            "Alauddin Khalji",
+            "Ghiyasuddin Tughlaq"
+          ],
+          "answer": 1,
+          "explanation": "Balban (1266–1287) adopted the Blood and Iron policy, created Diwan-i-Arz, introduced Sijda and Paibos, and proclaimed the kingship theory of Zil-i-Illahi."
+        },
+        {
+          "id": "mh-q010",
+          "subject": "Medieval History",
+          "topic": "Khalji Dynasty",
+          "difficulty": "Easy",
+          "question": "Who founded the Khalji Dynasty in 1290 after deposing the last Slave ruler Kayumars?",
+          "options": [
+            "Alauddin Khalji",
+            "Jalaluddin Khalji",
+            "Malik Kafur",
+            "Ghiyasuddin Tughlaq"
+          ],
+          "answer": 1,
+          "explanation": "Jalaluddin Khalji founded the Khalji Dynasty in 1290."
+        },
+        {
+          "id": "mh-q011",
+          "subject": "Medieval History",
+          "topic": "Khalji Dynasty",
+          "difficulty": "Moderate",
+          "question": "Who led Alauddin Khalji's Deccan campaigns (1309–1311) against the Yadavas, Kakatiyas, and Hoysalas?",
+          "options": [
+            "Bairam Khan",
+            "Malik Kafur",
+            "Ustad Ali",
+            "Man Singh"
+          ],
+          "answer": 1,
+          "explanation": "Malik Kafur, acquired during the 1299 Gujarat campaign, led Alauddin Khalji's Deccan campaigns."
+        },
+        {
+          "id": "mh-q012",
+          "subject": "Medieval History",
+          "topic": "Khalji Dynasty",
+          "difficulty": "Moderate",
+          "question": "What were 'Dagh' and 'Chehra' in Alauddin Khalji's military reforms?",
+          "options": [
+            "Taxation and spy network",
+            "Branding of horses and descriptive rolls of soldiers",
+            "Grain storage and price control",
+            "Land measurement and irrigation"
+          ],
+          "answer": 1,
+          "explanation": "Alauddin Khalji introduced Dagh (branding of horses) and Chehra (descriptive rolls of soldiers) to maintain a disciplined standing army."
+        },
+        {
+          "id": "mh-q013",
+          "subject": "Medieval History",
+          "topic": "Khalji Dynasty",
+          "difficulty": "Hard",
+          "question": "Which title did Alauddin Khalji adopt on his coins?",
+          "options": [
+            "Alamgir",
+            "Sikandar-i-Sani",
+            "Zinda Pir",
+            "Shah-i-Bekhabar"
+          ],
+          "answer": 1,
+          "explanation": "Alauddin Khalji adopted the title Sikandar-i-Sani (Second Alexander) on his coins."
+        },
+        {
+          "id": "mh-q014",
+          "subject": "Medieval History",
+          "topic": "Tughlaq Dynasty",
+          "difficulty": "Moderate",
+          "question": "To which city did Muhammad bin Tughlaq transfer his capital in 1327 CE?",
+          "options": [
+            "Agra",
+            "Fatehpur Sikri",
+            "Daulatabad (Devagiri)",
+            "Jaunpur"
+          ],
+          "answer": 2,
+          "explanation": "Muhammad bin Tughlaq transferred the capital from Delhi to Daulatabad (Devagiri) in 1327 CE to centralize Deccan control."
+        },
+        {
+          "id": "mh-q015",
+          "subject": "Medieval History",
+          "topic": "Tughlaq Dynasty",
+          "difficulty": "Moderate",
+          "question": "Which department of agriculture was set up by Muhammad bin Tughlaq to provide 'sondhar' loans to farmers?",
+          "options": [
+            "Diwan-i-Khairat",
+            "Diwan-i-Kohi",
+            "Diwan-i-Bandagan",
+            "Diwan-i-Riyasat"
+          ],
+          "answer": 1,
+          "explanation": "Muhammad bin Tughlaq established Diwan-i-Kohi (department of agriculture) and offered sondhar loans."
+        },
+        {
+          "id": "mh-q016",
+          "subject": "Medieval History",
+          "topic": "Tughlaq Dynasty",
+          "difficulty": "Easy",
+          "question": "Which Sultan set up Diwan-i-Khairat (charity), Dar-ul-Shifa (free hospitals), and Diwan-i-Bandagan (department of slaves)?",
+          "options": [
+            "Balban",
+            "Alauddin Khalji",
+            "Firoz Shah Tughlaq",
+            "Sikandar Lodi"
+          ],
+          "answer": 2,
+          "explanation": "Firoz Shah Tughlaq (1351–1388) established Diwan-i-Khairat, Dar-ul-Shifa, Diwan-i-Bandagan, and levied Haq-i-Sharb (irrigation tax)."
+        },
+        {
+          "id": "mh-q017",
+          "subject": "Medieval History",
+          "topic": "Tughlaq Dynasty",
+          "difficulty": "Moderate",
+          "question": "During whose reign did Timur invade Delhi in 1398 CE?",
+          "options": [
+            "Muhammad bin Tughlaq",
+            "Firoz Shah Tughlaq",
+            "Nasiruddin Mahmud Tughlaq",
+            "Bahlul Lodi"
+          ],
+          "answer": 2,
+          "explanation": "Timur invaded Delhi in 1398 CE during the reign of Nasiruddin Mahmud Tughlaq."
+        },
+        {
+          "id": "mh-q018",
+          "subject": "Medieval History",
+          "topic": "Lodi Dynasty",
+          "difficulty": "Easy",
+          "question": "Which Lodi ruler founded the city of Agra in 1504 and wrote poetry under the pen name 'Gulrukhi'?",
+          "options": [
+            "Bahlul Lodi",
+            "Sikandar Lodi",
+            "Ibrahim Lodi",
+            "Daulat Khan Lodi"
+          ],
+          "answer": 1,
+          "explanation": "Sikandar Lodi (1489–1517) founded Agra in 1504, introduced Gaz-i-Sikandari, and wrote poetry as Gulrukhi."
+        },
+        {
+          "id": "mh-q019",
+          "subject": "Medieval History",
+          "topic": "Lodi Dynasty",
+          "difficulty": "Easy",
+          "question": "Who was the only Sultan of Delhi to die on the battlefield?",
+          "options": [
+            "Razia Sultan",
+            "Alauddin Khalji",
+            "Ibrahim Lodi",
+            "Firoz Shah Tughlaq"
+          ],
+          "answer": 2,
+          "explanation": "Ibrahim Lodi was defeated and killed by Babur in the First Battle of Panipat in 1526."
+        },
+        {
+          "id": "mh-q020",
+          "subject": "Medieval History",
+          "topic": "Vijayanagara Empire",
+          "difficulty": "Easy",
+          "question": "In 1336, who founded the Vijayanagara Empire on the banks of the Tungabhadra River?",
+          "options": [
+            "Krishnadevaraya",
+            "Harihara and Bukka",
+            "Saluva Narasimha",
+            "Rama Raya"
+          ],
+          "answer": 1,
+          "explanation": "Harihara and Bukka founded the Vijayanagara Empire in 1336 under the guidance of sage Vidyaranya, with Hampi as its capital."
+        },
+        {
+          "id": "mh-q021",
+          "subject": "Medieval History",
+          "topic": "Vijayanagara Empire",
+          "difficulty": "Moderate",
+          "question": "To which dynasty did the famous Vijayanagara ruler Krishnadevaraya belong?",
+          "options": [
+            "Sangama",
+            "Saluva",
+            "Tuluva",
+            "Aravidu"
+          ],
+          "answer": 2,
+          "explanation": "Krishnadevaraya (1509–1529) belonged to the Tuluva dynasty and wrote Amuktamalyada in Telugu."
+        },
+        {
+          "id": "mh-q022",
+          "subject": "Medieval History",
+          "topic": "Vijayanagara Empire",
+          "difficulty": "Moderate",
+          "question": "Which battle in 1565 led to the destruction of Hampi and the fall of the Vijayanagara Empire?",
+          "options": [
+            "Battle of Khanwa",
+            "Battle of Talikota",
+            "Battle of Chandawar",
+            "Battle of Waihind"
+          ],
+          "answer": 1,
+          "explanation": "In the Battle of Talikota (1565), the Deccan Sultanates defeated Rama Raya and destroyed Hampi."
+        },
+        {
+          "id": "mh-q023",
+          "subject": "Medieval History",
+          "topic": "Sultanate Administration",
+          "difficulty": "Moderate",
+          "question": "In the Delhi Sultanate, which department was headed by the Wazir and dealt with finance and revenue?",
+          "options": [
+            "Diwan-i-Arz",
+            "Diwan-i-Wizarat",
+            "Diwan-i-Insha",
+            "Diwan-i-Risalat"
+          ],
+          "answer": 1,
+          "explanation": "Diwan-i-Wizarat, headed by the Wazir, oversaw finance, revenue, and general administration."
+        },
+        {
+          "id": "mh-q024",
+          "subject": "Medieval History",
+          "topic": "Sultanate Administration",
+          "difficulty": "Hard",
+          "question": "In the Delhi Sultanate taxation system, what was 'Khams'?",
+          "options": [
+            "Land tax",
+            "Tax on non-Muslims",
+            "1/5th state share of war booty",
+            "Religious charity tax"
+          ],
+          "answer": 2,
+          "explanation": "Khams was the state's 1/5th share of war booty."
+        },
+        {
+          "id": "mh-q025",
+          "subject": "Medieval History",
+          "topic": "Sultanate Architecture",
+          "difficulty": "Moderate",
+          "question": "Which was the first mosque built by the Delhi Sultanate?",
+          "options": [
+            "Jama Masjid",
+            "Quwwat-ul-Islam Mosque",
+            "Badshahi Mosque",
+            "Moti Masjid"
+          ],
+          "answer": 1,
+          "explanation": "Quwwat-ul-Islam Mosque in Delhi was built by Qutb-ud-din Aibak and was the first mosque of the Delhi Sultanate."
+        },
+        {
+          "id": "mh-q026",
+          "subject": "Medieval History",
+          "topic": "Sultanate Architecture",
+          "difficulty": "Hard",
+          "question": "During which period were double domes introduced into Indo-Islamic tomb architecture?",
+          "options": [
+            "Slave period",
+            "Khalji period",
+            "Tughlaq period",
+            "Lodi period"
+          ],
+          "answer": 3,
+          "explanation": "Double domes and octagonal garden tombs were introduced during the Lodi period."
+        },
+        {
+          "id": "mh-q027",
+          "subject": "Medieval History",
+          "topic": "Sultanate Literature",
+          "difficulty": "Easy",
+          "question": "Who was known as 'Tuti-i-Hind' (Parrot of India) and pioneered Qawwali?",
+          "options": [
+            "Ziauddin Barani",
+            "Amir Khusrau",
+            "Minhaj-us-Siraj",
+            "Hasan Nizami"
+          ],
+          "answer": 1,
+          "explanation": "Amir Khusrau, disciple of Nizamuddin Auliya, was called Tuti-i-Hind and authored Khazain-ul-Futuh, Nuh Sipihr, and Tughlaqnama."
+        },
+        {
+          "id": "mh-q028",
+          "subject": "Medieval History",
+          "topic": "Sultanate Literature",
+          "difficulty": "Moderate",
+          "question": "Who authored 'Tarikh-i-Firozshahi' covering the period from Balban to early Firoz Shah Tughlaq?",
+          "options": [
+            "Amir Khusrau",
+            "Ziauddin Barani",
+            "Ibn Battuta",
+            "Zia Nakhshabi"
+          ],
+          "answer": 1,
+          "explanation": "Ziauddin Barani authored Tarikh-i-Firozshahi."
+        },
+        {
+          "id": "mh-q029",
+          "subject": "Medieval History",
+          "topic": "Provincial & Deccan Dynasties",
+          "difficulty": "Easy",
+          "question": "Who founded the Kashmir Sultanate in 1339 CE as Sultan Shams-ud-din?",
+          "options": [
+            "Zain-ul-Abidin",
+            "Shah Mir",
+            "Rana Kumbha",
+            "Mahmud Begada"
+          ],
+          "answer": 1,
+          "explanation": "Shah Mir founded Muslim dynastic rule in Kashmir in 1339 CE."
+        },
+        {
+          "id": "mh-q030",
+          "subject": "Medieval History",
+          "topic": "Provincial & Deccan Dynasties",
+          "difficulty": "Easy",
+          "question": "Which ruler of Kashmir was known as 'Budshah' (Great King), abolished Jizya, and had Mahabharata and Rajatarangini translated into Persian?",
+          "options": [
+            "Shah Mir",
+            "Zain-ul-Abidin",
+            "Yusuf Shah Chak",
+            "Shamsuddin Ilyas Shah"
+          ],
+          "answer": 1,
+          "explanation": "Zain-ul-Abidin (1420–1470 CE), known as Budshah, abolished Jizya, built canals, promoted shawl-making, and sponsored Persian translations."
+        },
+        {
+          "id": "mh-q031",
+          "subject": "Medieval History",
+          "topic": "Provincial & Deccan Dynasties",
+          "difficulty": "Moderate",
+          "question": "Which Deccan Sultanate built the famous Gol Gumbaz?",
+          "options": [
+            "Golconda (Qutb Shahi)",
+            "Bijapur (Adil Shahi)",
+            "Ahmadnagar (Nizam Shahi)",
+            "Bidar (Barid Shahi)"
+          ],
+          "answer": 1,
+          "explanation": "The Adil Shahi dynasty of Bijapur built Gol Gumbaz, while Qutb Shahi of Golconda built Charminar."
+        },
+        {
+          "id": "mh-q032",
+          "subject": "Medieval History",
+          "topic": "Provincial & Deccan Dynasties",
+          "difficulty": "Hard",
+          "question": "Who founded the Bahmani Kingdom in 1347 CE?",
+          "options": [
+            "Mahmud Gawan",
+            "Alauddin Hasan Bahman Shah",
+            "Ibrahim Adil Shah II",
+            "Malik Sarwar"
+          ],
+          "answer": 1,
+          "explanation": "Alauddin Hasan Bahman Shah founded the Bahmani Kingdom in 1347 CE."
+        },
+        {
+          "id": "mh-q033",
+          "subject": "Medieval History",
+          "topic": "Bhakti & Sufi Movement",
+          "difficulty": "Moderate",
+          "question": "Which Bhakti philosopher propounded 'Advaita' (Non-dualism) and established four Mathas?",
+          "options": [
+            "Ramanuja",
+            "Shankaracharya",
+            "Madhvacharya",
+            "Chaitanya"
+          ],
+          "answer": 1,
+          "explanation": "Shankaracharya taught Advaita (non-dualism). Ramanuja taught Vishishtadvaita, and Madhvacharya taught Dvaita."
+        },
+        {
+          "id": "mh-q034",
+          "subject": "Medieval History",
+          "topic": "Bhakti & Sufi Movement",
+          "difficulty": "Easy",
+          "question": "Which Kashmiri mystic saint was known as 'Alamdar-e-Kashmir' and founded the Rishi Order?",
+          "options": [
+            "Lal Ded",
+            "Sheikh Noor-ud-din (Nund Rishi)",
+            "Baba Farid",
+            "Nizamuddin Auliya"
+          ],
+          "answer": 1,
+          "explanation": "Sheikh Noor-ud-din (Nund Rishi) founded the Rishi Order, composed Shruks, and is called Alamdar-e-Kashmir."
+        },
+        {
+          "id": "mh-q035",
+          "subject": "Medieval History",
+          "topic": "Bhakti & Sufi Movement",
+          "difficulty": "Easy",
+          "question": "What are the mystical verses composed by Lal Ded (Lalleshwari) called?",
+          "options": [
+            "Shruks",
+            "Vakhs",
+            "Bhajans",
+            "Bijak"
+          ],
+          "answer": 1,
+          "explanation": "Lal Ded composed verses called Vakhs advocating universal spiritual love."
+        },
+        {
+          "id": "mh-q036",
+          "subject": "Medieval History",
+          "topic": "Babur & Humayun",
+          "difficulty": "Easy",
+          "question": "In which language did Babur write his autobiography 'Tuzuk-i-Baburi' (Baburnama)?",
+          "options": [
+            "Persian",
+            "Arabic",
+            "Chagatai Turki",
+            "Sanskrit"
+          ],
+          "answer": 2,
+          "explanation": "Babur wrote Tuzuk-i-Baburi in Chagatai Turki."
+        },
+        {
+          "id": "mh-q037",
+          "subject": "Medieval History",
+          "topic": "Babur & Humayun",
+          "difficulty": "Moderate",
+          "question": "In which battle of 1527 did Babur defeat Rana Sanga of Mewar and assume the title of 'Ghazi'?",
+          "options": [
+            "First Battle of Panipat",
+            "Battle of Khanwa",
+            "Battle of Chanderi",
+            "Battle of Ghaghra"
+          ],
+          "answer": 1,
+          "explanation": "Babur defeated Rana Sanga at the Battle of Khanwa in 1527."
+        },
+        {
+          "id": "mh-q038",
+          "subject": "Medieval History",
+          "topic": "Babur & Humayun",
+          "difficulty": "Easy",
+          "question": "Who authored 'Humayunnama'?",
+          "options": [
+            "Abul Fazl",
+            "Gulbadan Begum",
+            "Humayun",
+            "Badauni"
+          ],
+          "answer": 1,
+          "explanation": "Humayunnama was written by Humayun's sister, Gulbadan Begum."
+        },
+        {
+          "id": "mh-q039",
+          "subject": "Medieval History",
+          "topic": "Sher Shah Suri",
+          "difficulty": "Easy",
+          "question": "Which ruler introduced the silver Rupiya and copper Dam, and restored the Grand Trunk Road?",
+          "options": [
+            "Babur",
+            "Humayun",
+            "Sher Shah Suri",
+            "Akbar"
+          ],
+          "answer": 2,
+          "explanation": "Sher Shah Suri (1540–1545) introduced the silver Rupiya, copper Dam, Patta & Qabuliyat, and restored the Grand Trunk Road."
+        },
+        {
+          "id": "mh-q040",
+          "subject": "Medieval History",
+          "topic": "Sher Shah Suri",
+          "difficulty": "Moderate",
+          "question": "Where is Sher Shah Suri's famous tomb located?",
+          "options": [
+            "Delhi",
+            "Agra",
+            "Sasaram (Bihar)",
+            "Sikandra"
+          ],
+          "answer": 2,
+          "explanation": "Sher Shah Suri built Purana Qila in Delhi and his famous tomb is at Sasaram in Bihar."
+        },
+        {
+          "id": "mh-q041",
+          "subject": "Medieval History",
+          "topic": "Akbar",
+          "difficulty": "Easy",
+          "question": "In which year did Akbar annex Kashmir into the Mughal Empire?",
+          "options": [
+            "1572",
+            "1576",
+            "1586",
+            "1601"
+          ],
+          "answer": 2,
+          "explanation": "Akbar annexed Jammu & Kashmir into the Mughal Empire in 1586."
+        },
+        {
+          "id": "mh-q042",
+          "subject": "Medieval History",
+          "topic": "Akbar",
+          "difficulty": "Moderate",
+          "question": "Which Navratna in Akbar's court was the revenue minister who introduced the Dahsala (Zabti) system?",
+          "options": [
+            "Birbal",
+            "Todar Mal",
+            "Abul Fazl",
+            "Man Singh"
+          ],
+          "answer": 1,
+          "explanation": "Todar Mal introduced the Dahsala system based on a 10-year average yield."
+        },
+        {
+          "id": "mh-q043",
+          "subject": "Medieval History",
+          "topic": "Akbar",
+          "difficulty": "Easy",
+          "question": "In which year did Akbar abolish the Jizya tax?",
+          "options": [
+            "1563",
+            "1564",
+            "1575",
+            "1582"
+          ],
+          "answer": 1,
+          "explanation": "Akbar abolished the pilgrim tax in 1563 and Jizya in 1564."
+        },
+        {
+          "id": "mh-q044",
+          "subject": "Medieval History",
+          "topic": "Jahangir & Shah Jahan",
+          "difficulty": "Moderate",
+          "question": "Which British envoy obtained trade concessions from Jahangir in 1615?",
+          "options": [
+            "Ralph Fitch",
+            "Sir Thomas Roe",
+            "Peter Mundy",
+            "Niccolao Manucci"
+          ],
+          "answer": 1,
+          "explanation": "Sir Thomas Roe (1615–1619) was the ambassador of King James I who obtained trade concessions for the East India Company."
+        },
+        {
+          "id": "mh-q045",
+          "subject": "Medieval History",
+          "topic": "Jahangir & Shah Jahan",
+          "difficulty": "Easy",
+          "question": "Who was the chief architect of the Taj Mahal?",
+          "options": [
+            "Mir Sayyid Ali",
+            "Ustad Ahmad Lahori",
+            "Abdul Hamid Lahori",
+            "Ali Mardan Khan"
+          ],
+          "answer": 1,
+          "explanation": "Ustad Ahmad Lahori was the chief architect of the Taj Mahal, built by Shah Jahan."
+        },
+        {
+          "id": "mh-q046",
+          "subject": "Medieval History",
+          "topic": "Aurangzeb",
+          "difficulty": "Moderate",
+          "question": "Which Mughal emperor compiled the legal digest 'Fatawa-i-Alamgiri' and reimposed Jizya in 1679 CE?",
+          "options": [
+            "Shah Jahan",
+            "Aurangzeb",
+            "Bahadur Shah I",
+            "Farrukhsiyar"
+          ],
+          "answer": 1,
+          "explanation": "Aurangzeb (Alamgir, 1658–1707) commissioned Fatawa-i-Alamgiri, built Badshahi Mosque (Lahore), and reimposed Jizya in 1679 CE."
+        },
+        {
+          "id": "mh-q047",
+          "subject": "Medieval History",
+          "topic": "Mughal Administration",
+          "difficulty": "Moderate",
+          "question": "In the Mughal central administration, who headed the military, intelligence, and Mansabdari records?",
+          "options": [
+            "Diwan-i-Ala",
+            "Mir Bakshi",
+            "Mir Saman",
+            "Sadr-us-Sudur"
+          ],
+          "answer": 1,
+          "explanation": "Mir Bakshi headed military organization, payroll, intelligence, and Mansabdari records."
+        },
+        {
+          "id": "mh-q048",
+          "subject": "Medieval History",
+          "topic": "Mughal Administration",
+          "difficulty": "Hard",
+          "question": "In the Mansabdari system, what did 'Zat' and 'Sawar' represent?",
+          "options": [
+            "Land area and crop tax",
+            "Personal rank/salary and number of cavalry troops maintained",
+            "Religious grant and judicial power",
+            "Governor and village head"
+          ],
+          "answer": 1,
+          "explanation": "Zat indicated personal rank and salary, while Sawar indicated the number of cavalry troops a Mansabdar had to maintain."
+        },
+        {
+          "id": "mh-q049",
+          "subject": "Medieval History",
+          "topic": "Mughal Art & Literature",
+          "difficulty": "Moderate",
+          "question": "Under which Mughal ruler did miniature painting reach its golden age, with Ustad Mansur earning the title 'Nadir-ul-Asr'?",
+          "options": [
+            "Humayun",
+            "Akbar",
+            "Jahangir",
+            "Shah Jahan"
+          ],
+          "answer": 2,
+          "explanation": "Mughal painting peaked under Jahangir, with Ustad Mansur famous for rare flora and fauna."
+        },
+        {
+          "id": "mh-q050",
+          "subject": "Medieval History",
+          "topic": "Mughal Art & Literature",
+          "difficulty": "Moderate",
+          "question": "Under what name was the Mahabharata translated into Persian during Akbar's reign?",
+          "options": [
+            "Sirr-i-Akbar",
+            "Razmnama",
+            "Padshahnama",
+            "Alamgirnama"
+          ],
+          "answer": 1,
+          "explanation": "Razmnama is the Persian translation of the Mahabharata; Sirr-i-Akbar is Dara Shikoh's Persian translation of 50 Upanishads."
+        },
+        {
+          "id": "mh-q051",
+          "subject": "Medieval History",
+          "topic": "Mughal Gardens & Kashmir",
+          "difficulty": "Easy",
+          "question": "Which Mughal garden in Srinagar was built by Dara Shikoh as a seven-terraced astronomical and educational retreat?",
+          "options": [
+            "Nishat Bagh",
+            "Shalimar Bagh",
+            "Chashma Shahi",
+            "Pari Mahal"
+          ],
+          "answer": 3,
+          "explanation": "Pari Mahal was built by Dara Shikoh in Srinagar."
+        },
+        {
+          "id": "mh-q052",
+          "subject": "Medieval History",
+          "topic": "Sikh Gurus",
+          "difficulty": "Easy",
+          "question": "Which Sikh Guru compiled the Adi Granth (1604) and built Harmandir Sahib?",
+          "options": [
+            "Guru Nanak",
+            "Guru Angad",
+            "Guru Arjan Dev",
+            "Guru Hargobind"
+          ],
+          "answer": 2,
+          "explanation": "Guru Arjan Dev, the fifth Guru and first Sikh martyr (1606), compiled the Adi Granth and built Harmandir Sahib."
+        },
+        {
+          "id": "mh-q053",
+          "subject": "Medieval History",
+          "topic": "Sikh Gurus",
+          "difficulty": "Moderate",
+          "question": "Which Sikh Guru introduced the concepts of 'Miri' and 'Piri' and built the Akal Takht?",
+          "options": [
+            "Guru Ram Das",
+            "Guru Hargobind",
+            "Guru Har Rai",
+            "Guru Tegh Bahadur"
+          ],
+          "answer": 1,
+          "explanation": "Guru Hargobind (6th Guru) introduced Miri and Piri (temporal and spiritual authority) and built the Akal Takht."
+        },
+        {
+          "id": "mh-q054",
+          "subject": "Medieval History",
+          "topic": "Marathas",
+          "difficulty": "Easy",
+          "question": "What was the council of eight ministers in Shivaji's administration called?",
+          "options": [
+            "Ashtadiggajas",
+            "Ashtapradhan",
+            "Navratnas",
+            "Turkan-i-Chahalgani"
+          ],
+          "answer": 1,
+          "explanation": "Shivaji administered his kingdom through the Ashtapradhan, headed by the Peshwa."
+        },
+        {
+          "id": "mh-q055",
+          "subject": "Medieval History",
+          "topic": "Marathas",
+          "difficulty": "Moderate",
+          "question": "In the Maratha Confederacy, where were the Scindias based?",
+          "options": [
+            "Pune",
+            "Gwalior",
+            "Indore",
+            "Baroda"
+          ],
+          "answer": 1,
+          "explanation": "Peshwa: Pune; Scindia: Gwalior; Holkar: Indore; Gaekwad: Baroda; Bhonsle: Nagpur."
+        },
+        {
+          "id": "mh-q056",
+          "subject": "Medieval History",
+          "topic": "Disintegration of Mughals",
+          "difficulty": "Easy",
+          "question": "Which Persian invader defeated Muhammad Shah at the Battle of Karnal (1739) and took the Peacock Throne and Koh-i-Noor?",
+          "options": [
+            "Ahmad Shah Abdali",
+            "Nadir Shah",
+            "Timur",
+            "Babur"
+          ],
+          "answer": 1,
+          "explanation": "Nadir Shah invaded in 1739, defeated the Mughals at Karnal, and looted Delhi."
+        },
+        {
+          "id": "mh-q057",
+          "subject": "Medieval History",
+          "topic": "Disintegration of Mughals",
+          "difficulty": "Moderate",
+          "question": "Who founded the autonomous state of Hyderabad in 1724?",
+          "options": [
+            "Saadat Khan",
+            "Nizam-ul-Mulk",
+            "Murshid Quli Khan",
+            "Shuja-ud-Daula"
+          ],
+          "answer": 1,
+          "explanation": "Nizam-ul-Mulk founded Hyderabad (1724), Saadat Khan founded Awadh (1722), and Murshid Quli Khan founded Bengal."
+        },
+        {
+          "id": "mh-q058",
+          "subject": "Medieval History",
+          "topic": "Important Battles",
+          "difficulty": "Hard",
+          "question": "In which battle of 1671 did the Ahom general Lachit Borphukan defeat Mughal forces on the Brahmaputra?",
+          "options": [
+            "Battle of Samugarh",
+            "Battle of Saraighat",
+            "Battle of Haldighati",
+            "Battle of Ghaghra"
+          ],
+          "answer": 1,
+          "explanation": "Ahom general Lachit Borphukan defeated the Mughals in the Battle of Saraighat in 1671."
+        },
+        {
+          "id": "mh-q059",
+          "subject": "Medieval History",
+          "topic": "Foreign Travellers",
+          "difficulty": "Easy",
+          "question": "Which Moroccan scholar wrote 'Rehla' and was appointed Chief Qazi of Delhi by Muhammad bin Tughlaq?",
+          "options": [
+            "Al-Biruni",
+            "Marco Polo",
+            "Ibn Battuta",
+            "Abdur Razzaq"
+          ],
+          "answer": 2,
+          "explanation": "Ibn Battuta visited India during Muhammad bin Tughlaq's reign (1333–1342 CE) and wrote Rehla."
+        },
+        {
+          "id": "mh-q060",
+          "subject": "Medieval History",
+          "topic": "Foreign Travellers",
+          "difficulty": "Moderate",
+          "question": "Which French physician served Dara Shikoh, wrote 'Travels in the Mogul Empire', and visited Kashmir with Aurangzeb's entourage?",
+          "options": [
+            "Jean-Baptiste Tavernier",
+            "Francois Bernier",
+            "Niccolao Manucci",
+            "Peter Mundy"
+          ],
+          "answer": 1,
+          "explanation": "Francois Bernier was a French physician who wrote Travels in the Mogul Empire and gave detailed accounts of Kashmir."
+        }
+      ]
     }
   ]
 }
