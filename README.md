@@ -1,9 +1,11 @@
-<!-- Animated Banner -->
+<!-- Header Banner -->
+<h1 align="center">JKSSB MTS & 4th Class 2026–27</h1>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:3F3D9E,100:1E1B4B&height=200&section=header&text=JKSSB%20MTS%20%26%204th%20Class%202026-27&fontSize=40&fontColor=ffffff&animation=fadeIn" alt="Header Banner" />
+  <strong>Prepare with focus. Perform with confidence.</strong><br/>
+  <em>Study notes, previous papers and daily practice for JKSSB MTS 4th Class 2026–27.</em>
 </p>
 
-<!-- Badges -->
 <p align="center">
   <a href="https://er-mubashir-hussain.github.io/Jkssb-mts-4th-class-2026-27-/">
     <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Site-6C63FF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Live Demo" />
@@ -14,15 +16,15 @@
   <a href="https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-/pulls">
     <img src="https://img.shields.io/github/issues-pr/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-?style=for-the-badge&color=4ECDC4&logo=git-pull-request" alt="PRs" />
   </a>
-  <a href="#license">
+  <a href="#-license">
     <img src="https://img.shields.io/badge/License-MIT-FFD93D?style=for-the-badge&logo=opensourceinitiative&logoColor=black" alt="MIT License" />
   </a>
 </p>
 
-<!-- Stats Cards -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ER-MUBASHIR-HUSSAIN&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=4ECDC4&text_color=c9d1d9" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ER-MUBASHIR-HUSSAIN&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&text_color=c9d1d9" alt="Top Languages" height="165" />
+  <img src="https://img.shields.io/github/last-commit/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-?style=for-the-badge&color=4ECDC4&logo=git" alt="Last Commit" />
+  <img src="https://img.shields.io/github/repo-size/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-?style=for-the-badge&color=FFD93D&logo=github" alt="Repo Size" />
+  <img src="https://img.shields.io/github/license/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-?style=for-the-badge&color=6C63FF&logo=opensourceinitiative" alt="License" />
 </p>
 
 ---
@@ -40,9 +42,10 @@
 | Feature | Description |
 | :--- | :--- |
 | 📚 **Exam Pattern & Syllabus** | Clear breakdown of subjects, weightage, and topic-wise coverage. |
-| 🗂️ **Structured Resources** | Sections for General English, General Awareness, Mathematics, and Reasoning. |
+| 🗂️ **Structured Resources** | Sections for General English, General Awareness (J&K focus), Mathematics, and Reasoning. |
 | 📱 **Responsive UI** | Loads quickly on mobile devices and low-bandwidth connections. |
 | 📝 **Mock Test Arena** | Full-length and sectional tests with instant feedback. |
+| 🎯 **Practice Makes Progress** | Timed tests with negative marking and detailed performance analysis. |
 
 ---
 
@@ -55,11 +58,25 @@
   <img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages" />
 </p>
 
+| Layer | Technology |
+| :--- | :--- |
+| **Markup** | HTML5 |
+| **Styling** | CSS3 |
+| **Interactivity** | JavaScript (ES6+) |
+| **Hosting** | GitHub Pages |
+
 ---
 
-## 🚀 Getting Started
+## 🚀 Getting Started Locally
+
+No build tools or package installations are required. Follow these steps:
 
 ```bash
+# 1. Clone the repository
 git clone https://github.com/ER-MUBASHIR-HUSSAIN/Jkssb-mts-4th-class-2026-27-.git
+
+# 2. Navigate into the project directory
 cd Jkssb-mts-4th-class-2026-27-
-# Open index.html in your browser
+
+# 3. Launch the site
+# Open index.html directly in your browser
