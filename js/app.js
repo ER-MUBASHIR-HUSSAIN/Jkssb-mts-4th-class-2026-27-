@@ -3,6 +3,7 @@ const SITE_URL=`https://${OWNER.toLowerCase()}.github.io/${REPO}/`;
 const treeUrl=`https://api.github.com/repos/${OWNER}/${REPO}/git/trees/${BRANCH}?recursive=1`;
 const folders={"study-material/general-awareness/":"General Awareness","study-material/english/":"English","study-material/reasoning/":"Reasoning","study-material/numerical-ability/":"Numerical Ability","study-material/computer/":"Computer","pyq/":"Previous Papers"};
 let allPdfs=[],recentPaths=new Set();
+let pdfDoc=null,currentPdfPage=1,currentPdfUrl="",pdfRenderTask=null,openedPreviewHistory=false;
 const $=s=>document.querySelector(s);
 function esc(s){return String(s??"").replace(/[&<>\"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function prettyName(path){return path.split("/").pop().replace(/\.pdf$/i,"").replace(/[-_]/g," ");}
@@ -29,9 +30,90 @@ function renderPdfsCore(){const filter=$("#subjectFilter").value,items=allPdfs.f
  document.querySelectorAll("[data-preview]").forEach(b=>b.addEventListener("click",()=>openPreview(decodeURIComponent(b.dataset.preview),b.dataset.title)));document.querySelectorAll("[data-share]").forEach(b=>b.addEventListener("click",()=>shareMaterial(decodeURIComponent(b.dataset.share))));}
 async function loadRecentMaterials(){try{const r=await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/commits?per_page=8`);if(!r.ok)return;const commits=await r.json();const cutoff=Date.now()-7*86400000;for(const c of commits.slice(0,5)){if(new Date(c.commit?.committer?.date||c.commit?.author?.date||0).getTime()<cutoff)continue;const d=await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/commits/${c.sha}`);if(!d.ok)continue;const detail=await d.json();for(const f of detail.files||[]){if(f.filename?.toLowerCase().endsWith(".pdf"))recentPaths.add(f.filename);}}}catch(e){/* Recent badge is optional; PDF library still works. */}}
 async function loadPdfs(){$("#pdfStatus").textContent="Loading PDFs from GitHub…";try{const [res]=await Promise.all([fetch(treeUrl),loadRecentMaterials()]);if(!res.ok)throw Error("GitHub API response "+res.status);const data=await res.json();allPdfs=(data.tree||[]).filter(x=>x.type==="blob"&&x.path.toLowerCase().endsWith(".pdf")&&Object.keys(folders).some(k=>x.path.startsWith(k))).map(x=>({path:x.path}));renderPdfs();}catch(e){$("#pdfStatus").textContent="Could not load PDFs automatically. Check repository visibility and GitHub API availability.";$("#pdfList").innerHTML="";}}
-function openPreview(url,title){$("#pdfModalTitle").textContent=title;$("#pdfFrame").src=url+"#toolbar=1&navpanes=0";$("#openPdfTab").href=url;$("#downloadPdf").href=url;$("#pdfModal").classList.add("open");$("#pdfModal").setAttribute("aria-hidden","false");}
-function closePreview(){$("#pdfModal").classList.remove("open");$("#pdfModal").setAttribute("aria-hidden","true");$("#pdfFrame").src="about:blank";}
-$("#closePdf").addEventListener("click",closePreview);$("#pdfModal").addEventListener("click",e=>{if(e.target.id==="pdfModal")closePreview();});$("#subjectFilter").addEventListener("change",()=>{const q=new URLSearchParams(location.search);q.delete("material");history.replaceState({},"",location.pathname+(q.toString()?`?${q}`:"")+location.hash);renderPdfs();});$("#retryPdfs").addEventListener("click",loadPdfs);
+
+async function renderPdfPage(pageNum){
+ const wrap=$("#pdfViewerCanvasWrap");
+ if(!pdfDoc||!wrap)return;
+ if(pdfRenderTask?.cancel)pdfRenderTask.cancel();
+ const page=await pdfDoc.getPage(pageNum);
+ const containerWidth=Math.max(260,wrap.clientWidth-24);
+ const unscaled=page.getViewport({scale:1});
+ const scale=Math.min(1.8,containerWidth/unscaled.width);
+ const viewport=page.getViewport({scale});
+ const canvas=document.createElement("canvas");
+ const ctx=canvas.getContext("2d");
+ canvas.width=Math.floor(viewport.width);
+ canvas.height=Math.floor(viewport.height);
+ wrap.innerHTML="";
+ wrap.appendChild(canvas);
+ $("#pdfPageInfo").textContent=`Page ${pageNum} of ${pdfDoc.numPages}`;
+ $("#prevPdfPage").disabled=pageNum<=1;
+ $("#nextPdfPage").disabled=pageNum>=pdfDoc.numPages;
+ pdfRenderTask=page.render({canvasContext:ctx,viewport});
+ await pdfRenderTask.promise;
+}
+
+async function openPreview(url,title){
+ currentPdfUrl=url;
+ $("#pdfModalTitle").textContent=title||"PDF Preview";
+ $("#pdfPageInfo").textContent="Loading PDF preview…";
+ $("#openPdfTab").href=url;
+ $("#downloadPdf").href=url;
+ const wrap=$("#pdfViewerCanvasWrap");
+ const frame=$("#pdfFrame");
+ frame.hidden=true;
+ frame.src="about:blank";
+ wrap.hidden=false;
+ wrap.innerHTML=`<div class="pdf-viewer-status">Rendering PDF inside viewer…</div>`;
+ $("#prevPdfPage").disabled=true;
+ $("#nextPdfPage").disabled=true;
+ $("#pdfModal").classList.add("open");
+ $("#pdfModal").setAttribute("aria-hidden","false");
+ if(!history.state?.pdfPreview){
+  history.pushState({pdfPreview:true},"",location.pathname+location.search+"#pdf-preview");
+  openedPreviewHistory=true;
+ }
+ try{
+  if(!window.pdfjsLib)throw Error("PDF.js unavailable");
+  window.pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+  pdfDoc=await window.pdfjsLib.getDocument({url}).promise;
+  currentPdfPage=1;
+  await renderPdfPage(currentPdfPage);
+ }catch(err){
+  pdfDoc=null;
+  wrap.hidden=true;
+  frame.hidden=false;
+  frame.src=url+"#toolbar=1&navpanes=0";
+  $("#pdfPageInfo").textContent="Embedded browser preview";
+ }
+}
+
+function closePreview(fromPopState=false){
+ if(pdfRenderTask?.cancel)pdfRenderTask.cancel();
+ pdfDoc=null;
+ currentPdfUrl="";
+ $("#pdfModal").classList.remove("open");
+ $("#pdfModal").setAttribute("aria-hidden","true");
+ $("#pdfFrame").src="about:blank";
+ $("#pdfFrame").hidden=true;
+ const wrap=$("#pdfViewerCanvasWrap");
+ if(wrap){wrap.innerHTML="";wrap.hidden=false;}
+ if(!fromPopState&&openedPreviewHistory&&history.state?.pdfPreview){
+  openedPreviewHistory=false;
+  history.back();
+ }else{
+  openedPreviewHistory=false;
+ }
+}
+
+$("#backPdf").addEventListener("click",()=>closePreview(false));
+$("#closePdf").addEventListener("click",()=>closePreview(false));
+$("#prevPdfPage").addEventListener("click",()=>{if(pdfDoc&&currentPdfPage>1){currentPdfPage--;renderPdfPage(currentPdfPage);}});
+$("#nextPdfPage").addEventListener("click",()=>{if(pdfDoc&&currentPdfPage<pdfDoc.numPages){currentPdfPage++;renderPdfPage(currentPdfPage);}});
+$("#pdfModal").addEventListener("click",e=>{if(e.target.id==="pdfModal")closePreview(false);});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&$("#pdfModal").classList.contains("open"))closePreview(false);});
+window.addEventListener("popstate",()=>{if($("#pdfModal").classList.contains("open"))closePreview(true);});
+$("#subjectFilter").addEventListener("change",()=>{const q=new URLSearchParams(location.search);q.delete("material");history.replaceState({},"",location.pathname+(q.toString()?`?${q}`:"")+location.hash);renderPdfs();});$("#retryPdfs").addEventListener("click",loadPdfs);
 document.querySelectorAll(".subject-card").forEach(b=>b.addEventListener("click",()=>{$("#subjectFilter").value=b.dataset.subject;renderPdfs();document.querySelector(".library-panel").scrollIntoView({behavior:"smooth",block:"start"});}));
 $("#openPyq").addEventListener("click",()=>{$("#subjectFilter").value="pyq";renderPdfs();document.querySelector(".library-panel").scrollIntoView({behavior:"smooth",block:"start"});});
 $("#themeToggle").addEventListener("click",()=>{document.body.classList.toggle("dark-mode");localStorage.setItem("jkssb-theme",document.body.classList.contains("dark-mode")?"dark":"light");});if(localStorage.getItem("jkssb-theme")==="dark")document.body.classList.add("dark-mode");
