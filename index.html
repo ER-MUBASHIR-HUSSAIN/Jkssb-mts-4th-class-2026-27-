@@ -95,8 +95,29 @@
 
   <nav class="mobile-dock clay"><a href="#">⌂<small>Home</small></a><a href="#materials">▤<small>Library</small></a><a href="#mock-tests">✎<small>Mock tests</small></a><a href="#papers">▣<small>PYQ</small></a></nav>
 
-  <div class="modal-backdrop" id="pdfModal" aria-hidden="true"><div class="pdf-modal clay"><div class="modal-head"><div><b id="pdfModalTitle">PDF Preview</b><small>Study material preview</small></div><button class="icon-btn" id="closePdf" aria-label="Close">✕</button></div><iframe id="pdfFrame" title="PDF preview" src="about:blank"></iframe><div class="modal-actions"><a id="openPdfTab" class="btn btn-light" target="_blank" rel="noopener">Open in new tab</a><a id="downloadPdf" class="btn btn-dark" download>Download PDF</a></div></div></div>
+  <div class="modal-backdrop" id="pdfModal" aria-hidden="true">
+    <div class="pdf-modal clay">
+      <div class="modal-head">
+        <div class="modal-title-group">
+          <button class="btn btn-light modal-back-btn" id="backPdf" type="button" aria-label="Back to study library">← Back</button>
+          <div><b id="pdfModalTitle">PDF Preview</b><small id="pdfPageInfo">Study material preview</small></div>
+        </div>
+        <div class="modal-head-controls">
+          <button class="icon-btn" id="prevPdfPage" type="button" aria-label="Previous page" title="Previous page">‹</button>
+          <button class="icon-btn" id="nextPdfPage" type="button" aria-label="Next page" title="Next page">›</button>
+          <button class="icon-btn" id="closePdf" type="button" aria-label="Close">✕</button>
+        </div>
+      </div>
+      <div id="pdfViewerCanvasWrap" class="pdf-canvas-wrap"></div>
+      <iframe id="pdfFrame" title="PDF preview" src="about:blank" hidden></iframe>
+      <div class="modal-actions">
+        <a id="openPdfTab" class="btn btn-light" target="_blank" rel="noopener">Open in new tab</a>
+        <a id="downloadPdf" class="btn btn-dark" download>Download PDF</a>
+      </div>
+    </div>
+  </div>
 
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
   <script src="js/app.js"></script>
   <script id="aclib" type="text/javascript" src="//acscdn.com/script/aclib.js"></script>
   <script type="text/javascript">if (window.aclib) { window.aclib.runAutoTag({ zoneId: 'bkp4mih4ma' }); }</script>
