@@ -1,1 +1,54 @@
 
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="google-adsense-account" content="ca-pub-2991097265894501">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f4f0"><meta name="description" content="JKSSB MTS PDF viewer">
+  <title>PDF Preview | JKSSB MTS 4th Class 2026–27</title>
+  <link rel="icon" href="assets/jkssb-mts-logo-wallpaper.jpg"><link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="viewer-page">
+  <div class="wallpaper-wash"></div>
+  <main class="viewer-shell">
+    <div class="pdf-modal clay viewer-page-card">
+      <div class="modal-head">
+        <div class="modal-title-group">
+          <button class="btn btn-light modal-back-btn" id="viewerBackBtn" type="button">← Back</button>
+          <div><b id="viewerTitle">PDF Preview</b><small id="viewerPageInfo">Swipe up or down to change pages</small></div>
+        </div>
+        <div class="modal-head-controls">
+          <button class="icon-btn" id="viewerPrevPage" type="button" aria-label="Previous page">‹</button>
+          <button class="icon-btn" id="viewerNextPage" type="button" aria-label="Next page">›</button>
+        </div>
+      </div>
+      <div id="viewerCanvasWrap" class="pdf-canvas-wrap swipe-viewer"></div>
+      <iframe id="viewerIframe" title="PDF preview" src="about:blank" hidden></iframe>
+      <div class="modal-actions">
+        <button class="btn btn-dark" id="viewerDownloadBtn" type="button">Download PDF</button>
+      </div>
+    </div>
+  </main>
+
+  <div class="modal-backdrop" id="downloadTimerModal" aria-hidden="true">
+    <div class="pdf-modal clay download-modal">
+      <div class="modal-head">
+        <div><b id="downloadTimerTitle">Preparing PDF Download</b><small id="downloadTimerSub">Converting study data…</small></div>
+        <button class="icon-btn" id="closeDownloadTimer" type="button" aria-label="Close">✕</button>
+      </div>
+      <div class="conversion-box">
+        <div class="conversion-wave" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="conversion-seconds" id="downloadCountdown">10s</div>
+        <p id="downloadConversionStatus">Converting PDF stream and verifying checksum…</p>
+        <div class="conversion-bar-track"><div class="conversion-bar-fill" id="downloadProgressBar"></div></div>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-light" id="cancelDownloadTimer" type="button">← Back</button>
+        <a id="finalDownloadBtn" class="btn btn-dark disabled-btn" aria-disabled="true">Download now (10s)</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="js/app.js"></script>
+</body></html>
