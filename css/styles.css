@@ -21,13 +21,13 @@
 .feedback-panel{padding:24px;max-width:780px;margin:0 auto}.feedback-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.feedback-panel label{display:block;font-size:12px;font-weight:800;color:var(--ink);margin-bottom:14px}.feedback-panel input,.feedback-panel textarea{display:block;width:100%;margin-top:7px;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:#22283a;font:500 13px 'DM Sans',sans-serif;outline:none}.feedback-panel textarea{resize:vertical}.feedback-panel input:focus,.feedback-panel textarea:focus{border-color:#7186dc;box-shadow:0 0 0 3px #7186dc22}.feedback-status{font-size:11px;color:var(--muted);margin:12px 0 0}.feedback-status.error{color:#c0394b}.feedback-frame{position:absolute;width:1px;height:1px;border:0;left:-9999px}.website-trap{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}.footer-card>a{margin:0 3px}.dark-mode .feedback-panel input,.dark-mode .feedback-panel textarea{background:#343a50;color:#fff;border-color:#4a5065}
 @media(max-width:520px){.feedback-panel{padding:17px}.feedback-fields{grid-template-columns:1fr}}
 
-/* Separate PDF viewer page + swipe gestures + 10s conversion timer */
+/* Separate PDF viewer page + vertical hand-swipe + 10s conversion timer */
 .viewer-shell{width:min(1040px,94%);margin:22px auto 40px}
 .viewer-page-card{height:calc(100vh - 44px);min-height:520px}
-.modal-title-group,.modal-head-controls{display:flex;align-items:center;gap:8px}
+.modal-title-group{display:flex;align-items:center;gap:8px}
 .modal-back-btn{padding:9px 13px;font-size:12px;white-space:nowrap}
-.pdf-canvas-wrap{width:100%;flex:1;overflow:auto;border-radius:12px;background:#eef0f5;padding:12px;display:flex;flex-direction:column;align-items:center;gap:12px}
-..swipe-viewer{touch-action:pan-y;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch}
+.pdf-canvas-wrap{width:100%;flex:1;overflow-y:auto;overflow-x:hidden;border-radius:12px;background:#eef0f5;padding:12px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.swipe-viewer{touch-action:pan-y;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch}
 .pdf-canvas-wrap canvas{max-width:100%;height:auto;background:#fff;border-radius:8px;box-shadow:0 6px 18px rgba(17,24,39,.14)}
 .pdf-viewer-status{margin:auto;font-size:13px;color:var(--muted);text-align:center;padding:16px}
 .download-modal{height:auto;max-width:460px}
